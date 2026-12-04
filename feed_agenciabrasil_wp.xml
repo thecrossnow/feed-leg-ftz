@@ -4,7 +4,7 @@
     <title>Agência Brasil - Últimas Notícias</title>
     <link>https://agenciabrasil.ebc.com.br</link>
     <description>Notícias oficiais da Agência Brasil importadas automaticamente</description>
-    <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
     <language>pt-BR</language>
     <wp:wxr_version>1.2</wp:wxr_version>
     <wp:base_site_url>https://agenciabrasil.ebc.com.br</wp:base_site_url>
@@ -22,279 +22,38 @@
       <wp:cat_name>Notícias</wp:cat_name>
     </wp:category>
     <item>
-      <title>Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
+      <title>Mega-Sena acumula para R$ 130 milhões; confira os números sorteados</title>
+      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro#1000</guid>
-      <description>O governo federal vai antecipar e unificar os pagamentos do
-Secretaria de Comunicação Social (Secom)
-informou que o objetivo é reduzir os efeitos ass...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/ZXPoyGpBaX8tzADv83siwfnDemk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/20/saveclip.app_922292756_18653668591024728_6422918954471549980_n.jpg?itok=2AsYTfXo&quot; alt=&quot;Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;O governo federal vai antecipar e unificar os pagamentos do&lt;/p&gt;
-&lt;p&gt;Secretaria de Comunicação Social (Secom)&lt;/p&gt;
-&lt;p&gt;informou que o objetivo é reduzir os efeitos associados ao fenômeno climático&lt;/p&gt;
-&lt;p&gt;entre a população em situação de maior vulnerabilidade social.&lt;/p&gt;
-&lt;p&gt;Com a medida, todas as famílias beneficiárias do programa poderão movimentar os valores referentes ao pagamento do mês a partir da próxima quinta-feira (10), independentemente do final do Número de Identificação Social (NIS). A mudança não altera os valores dos benefícios nem gera impacto orçamentário adicional.&lt;/p&gt;
-&lt;p&gt;A alteração no calendário também visa a garantir maior segurança na operação de pagamento dos benefícios e preservar a capacidade de atendimento às famílias, tanto nos canais digitais quanto na rede bancária e lotérica neste final de ano.&lt;/p&gt;
-&lt;p&gt;O calendário anterior previa o pagamento de dezembro escalonado em três dias: 10, 11 e 14. Pelas regras operacionais, entretanto, os benefícios de cerca de 15 milhões de famílias, com pagamento previsto para o dia 14, estariam disponíveis para movimentação no dia 12, um sábado, quando as agências bancárias estão fechadas e as unidades lotéricas funcionam em horário reduzido.&lt;/p&gt;
-&lt;p&gt;“Com a unificação dos pagamentos no dia 10, busca-se reduzir os riscos de sobrecarga dos canais físicos, garantir a disponibilidade de recursos para saques e manter as mesmas condições de monitoramento e atendimento adotadas em outubro e novembro”, informou a Secom.&lt;/p&gt;
-&lt;p&gt;Os valores serão creditados nas contas dos responsáveis familiares e poderão ser movimentados preferencialmente pelos aplicativos Caixa Tem e Caixa, sem necessidade de comparecer a uma agência ou outro ponto de atendimento.&lt;/p&gt;
-&lt;p&gt;Pelos canais digitais, é possível consultar o saldo, pagar contas, fazer transferências, usaro Pix e acessar outros serviços disponíveis.&lt;/p&gt;
-&lt;p&gt;O cartão do programa também pode ser usado para compras na função débito e para saques em unidades lotéricas, correspondentes Caixa Aqui, terminais de autoatendimento e agências bancárias. Nos terminais de autoatendimento, o saque poderá ser feito sem cartão, mediante identificação biométrica.&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252336e46b01520f344000006%22]}&amp;page=1&amp;per_page=11348868666): failed to open stream: HTTP request failed! HTTP/1.1 502 Bad Gateway&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252408eb0b01520414d0000cf%22]}&amp;page=1&amp;per_page=11348868666): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252336e46b01520f344000004%22]}&amp;page=1&amp;per_page=11348868666): failed to open stream: HTTP request failed! HTTP/1.1 502 Bad Gateway&lt;/p&gt;
-&lt;p&gt;STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>O governo federal vai antecipar e unificar os pagamentos do
-Secretaria de Comunicação Social (Secom)
-informou que o objetivo é reduzir os efeitos ass...</excerpt:encoded>
-      <wp:post_id>1000</wp:post_id>
-      <wp:post_date>2026-12-03 11:45:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 11:45:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 11:45:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 11:45:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/ZXPoyGpBaX8tzADv83siwfnDemk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/20/saveclip.app_922292756_18653668591024728_6422918954471549980_n.jpg?itok=2AsYTfXo</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>SP: batida de caminhão com carros na Dutra deixa cinco mortos</title>
-      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-batida-de-caminhao-com-carros-na-dutra-deixa-cinco-mortos</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-batida-de-caminhao-com-carros-na-dutra-deixa-cinco-mortos#1001</guid>
-      <description>Cinco pessoas morreram na noite desta quarta-feira (3) após grave acidente envolvendo um caminhão e dois carros na Via Dutra, na altura de Arujá, mun...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png&quot; alt=&quot;SP: batida de caminhão com carros na Dutra deixa cinco mortos&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Cinco pessoas morreram na noite desta quarta-feira (3) após grave acidente envolvendo um caminhão e dois carros na Via Dutra, na altura de Arujá, município da Região Metropolitana de São Paulo.&lt;/p&gt;
-&lt;p&gt;Segundo o Corpo de Bombeiros, o choque entre os veículos aconteceu às 21h14 desta quarta. A batida ocorreu na altura do km 202 da Dutra.&lt;/p&gt;
-&lt;p&gt;Segundo a Polícia Rodoviária Federal (PRF), o caminhão ia em direção a São Paulo quando o motorista perdeu o controle e invadiu a pista no sentido contrário, atingindo dois carros de passeio&lt;/p&gt;
-&lt;p&gt;Os cinco passageiros de um dos veículos morreram na hora. O ocupante do outro carro saiu ileso.&lt;/p&gt;
-&lt;p&gt;De acordo com os bombeiros, duas viaturas foram enviadas para o local para fazer o resgate.&lt;/p&gt;
-&lt;p&gt;A rodovia teve de ser interditada para a retirada dos veículos e as vítimas foram encaminhadas para o Instituto Médico Legal (IML).&lt;/p&gt;
-&lt;p&gt;As causas do acidente estão sendo investigadas.&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252408eb0b01520414d0000cf%22]}&amp;page=1&amp;per_page=11673121954): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error&lt;/p&gt;
-&lt;p&gt;IBGE adota método internacional para classificar municípios&lt;/p&gt;
-&lt;p&gt;Sem Censura recebe Camilla de Lucas, Armandinho e Carla Jucá Amrein&lt;/p&gt;
-&lt;p&gt;STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia&lt;/p&gt;
-&lt;p&gt;Mutirão gratuito para identificar câncer de pele ocorre neste sábado&lt;/p&gt;
-&lt;p&gt;Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro&lt;/p&gt;
-&lt;p&gt;SP: batida de caminhão com carros na Dutra deixa cinco mortos&lt;/p&gt;
-&lt;p&gt;Produção industrial recua 0,2% em outubro&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-batida-de-caminhao-com-carros-na-dutra-deixa-cinco-mortos&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>Cinco pessoas morreram na noite desta quarta-feira (3) após grave acidente envolvendo um caminhão e dois carros na Via Dutra, na altura de Arujá, mun...</excerpt:encoded>
-      <wp:post_id>1001</wp:post_id>
-      <wp:post_date>2026-12-03 11:30:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 11:30:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 11:30:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 11:30:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Produção industrial recua 0,2% em outubro</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro#1002</guid>
-      <description>© REUTERS/Nacho Doce/Proibida reprodução
-A produção industrial registrou queda de 0,2% em outubro em relação ao mês anterior. Com o resultado, desde ...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/34HJ2q2IljlftBJreKdXPxU2LFM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/industria_automobilisticaautomovel_fabrica.jpg?itok=_LrySXfF&quot; alt=&quot;Produção industrial recua 0,2% em outubro&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© REUTERS/Nacho Doce/Proibida reprodução&lt;/p&gt;
-&lt;p&gt;A produção industrial registrou queda de 0,2% em outubro em relação ao mês anterior. Com o resultado, desde maio mantém o comportamento negativo. O desempenho foi verificado na Pesquisa Industrial Mensal (PIM), divulgada nesta quinta-feira (3), pelo Instituto Brasileiro de Geografia e Estatística (IBGE).&lt;/p&gt;
-&lt;p&gt;Conforme o gerente da pesquisa, André Macedo, neste período a produção industrial acumulou perda de 4,5% e eliminou o ganho acumulado nos quatro primeiros meses de 2026.&lt;/p&gt;
-&lt;p&gt;Se comparado a outubro de 2025, o recuo é de 2,8%, percentual acima das taxas negativas registradas em setembro (-2,6%), agosto (-1,2%) e julho de 2026 (-0,5%).&lt;/p&gt;
-&lt;p&gt;“A evolução do índice de média móvel trimestral para o total da indústria mostrou queda de 0,6% no trimestre encerrado em outubro de 2026 frente ao nível do mês anterior e permaneceu com a trajetória descendente iniciada em maio de 2026”, informou o IBGE.&lt;/p&gt;
-&lt;p&gt;No acumulado do ano de 2026, a indústria teve recuo de 0,1%, mas reduziu a magnitude de crescimento na comparação aos meses anteriores, além de apresentar predomínio de taxas negativas entre as atividades industriais investigadas.&lt;/p&gt;
-&lt;p&gt;O comportamento da indústria em outubro ficou ainda abaixo do patamar pré-pandemia em fevereiro de 2020, o que não se notava desde maio de 2024.&lt;/p&gt;
-&lt;p&gt;“Este menor dinamismo também se evidencia no maior número de atividades industriais com taxas negativas, movimento que ocorre pelo terceiro mês consecutivo”, disse André Macedo,em comunicado do IBGE.&lt;/p&gt;
-&lt;p&gt;Para Macedo, o menor dinamismo ao longo do ano pode ser explicado especialmente pelos efeitos da política monetária restritiva quevem provocando o encarecimento do crédito, o aumento do nível de endividamento, a elevação da inadimplência e a redução da renda disponível, pressionando negativamente as decisões de investimento e consumo de empresas e famílias.&lt;/p&gt;
-&lt;p&gt;Três das quatro grandes categorias econômicas e 15 dos 25 ramos industriais pesquisados apresentaram queda na produção, de setembro para outubro de 2026. A metalurgia (-3,4%) e veículos automotores, reboques e carrocerias (-2,0%) foram os destaques das influências negativas entre as atividades.&lt;/p&gt;
-&lt;p&gt;Também contribuíram negativamente sobre o total da indústria produtos químicos (-1,2%), equipamentos de informática, produtos eletrônicos e ópticos (-3,7%), artefatos de couro, artigos para viagem e calçados (-4,7%), produtos do fumo (-12,2%), indústrias extrativas (-0,3%), máquinas e equipamentos (-1,7%) e confecção de artigos do vestuário e acessórios (-2,8%).&lt;/p&gt;
-&lt;p&gt;Em movimento contrário, entre as nove atividades que tiveram crescimento na produção em outubro de 2026, estão a de coque, produtos derivados do petróleo e biocombustíveis (2,4%). Além de exercer a principal influência na média da indústria, essa atividade interrompeu dois meses consecutivos de queda, período em que acumulou redução de 3,6%.&lt;/p&gt;
-&lt;p&gt;Os setores de produtos alimentícios (0,7%), de impressão e reprodução de gravações (12,4%) e de outros equipamentos de transporte (4,5%) também contribuíram positivamente.&lt;/p&gt;
-&lt;p&gt;Já entre as grandes categorias econômicas, na mesma comparação com o mês anterior, bens de consumo duráveis apontou a queda mais elevada (-2,6%) em outubro de 2026. Com isso, eliminou a alta de 0,5% verificada em setembro. Na mesma direção de taxas negativas, ficaram os setores produtores de bens de capital (-0,8%) e de bens intermediários (-0,2%).&lt;/p&gt;
-&lt;p&gt;Com melhor desempenho, o segmento de bens de consumo semi e não duráveis registrou avanço de 0,4% e foi o único resultado positivo em outubro de 2026.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© REUTERS/Nacho Doce/Proibida reprodução
-A produção industrial registrou queda de 0,2% em outubro em relação ao mês anterior. Com o resultado, desde ...</excerpt:encoded>
-      <wp:post_id>1002</wp:post_id>
-      <wp:post_date>2026-12-03 10:48:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 10:48:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 10:48:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 10:48:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/34HJ2q2IljlftBJreKdXPxU2LFM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/industria_automobilisticaautomovel_fabrica.jpg?itok=_LrySXfF</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Pequenas Centrais Hidrelétricas custam R$ 2,37 bilhões em subsídios</title>
-      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pequenas-centrais-hidreletricas-custam-r-237-bilhoes-em-subsidios</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pequenas-centrais-hidreletricas-custam-r-237-bilhoes-em-subsidios#1003</guid>
-      <description>As Pequenas Centrais Hidrelétricas (PCHs) custaram, em 2025, aos cofres públicos R$ 2,37 bilhões ao ano, em subsídios e incentivos dados às concessio...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/8EqOBaiu9g4soawltJ-PUOSlsyY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/ae3c79ce-b712-4d2a-927e-16ca7ad611d9-compressed-scale-2_00x.jpeg?itok=dOIK6OpH&quot; alt=&quot;Pequenas Centrais Hidrelétricas custam R$ 2,37 bilhões em subsídios&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;As Pequenas Centrais Hidrelétricas (PCHs) custaram, em 2025, aos cofres públicos R$ 2,37 bilhões ao ano, em subsídios e incentivos dados às concessionárias.&lt;/p&gt;
-&lt;p&gt;Desse total, 89,51% – cerca de R$ 2,12 bilhões – foram pagos por consumidores, na conta de luz.&lt;/p&gt;
-&lt;p&gt;Por outro lado, essas concessionárias que operavam 433 usinas no ano passado, receberam a autorização para gerar 6,07 gigawatt (GW) de potência, o equivalente a 2,77% da geração nacional.&lt;/p&gt;
-&lt;p&gt;Os números foram levantados pelo estudo&lt;/p&gt;
-&lt;p&gt;Raio-X das PCHs no Brasil - Um Diagnóstico sobre os Riscos e Inconsistências Econômicas, Fiscais e Socioambientais das Pequenas Centrais Hidrelétricas&lt;/p&gt;
-&lt;p&gt;O estudo foi produzido pelo WWF-Brasil a partir da análise de&lt;/p&gt;
-&lt;p&gt;levantamentos anteriores sobre incentivos&lt;/p&gt;
-&lt;p&gt;, custo-benefício, contratos de energia e a cadeia financeira e institucional do segmento.&lt;/p&gt;
-&lt;p&gt;Para Silvia Zanatta, especialista em Infraestrutura do WWF-Brasil, é necessário qualificar o debate sobre o papel das PCHs na transição energética a partir de uma análise aprofundada sobre eficiência do gasto público, justiça climática e desenvolvimento.&lt;/p&gt;
-&lt;p&gt;“Quando incorporamos essas dimensões à análise, percebemos que a avaliação desses projetos precisa ir muito além dos indicadores tradicionais do setor elétrico”, diz.&lt;/p&gt;
-&lt;p&gt;Além de calcular os subsídios, o estudo analisou aspectos econômicos e sociais para avaliar se os benefícios aos consumidores superariam os impactos na vida da população que paga pelo serviço.&lt;/p&gt;
-&lt;p&gt;Para analisar a rentabilidade privada dos empreendimentos e seu retorno para a sociedade,&lt;/p&gt;
-&lt;p&gt;o estudo avaliou 59 projetos de PCHs planejadas para a Bacia do Alto Paraguai, no bioma Pantanal.&lt;/p&gt;
-&lt;p&gt;Os projetos foram submetidos à Análise Socioeconômica de Custo-Benefício (ACB), metodologia oficial do governo, e comparados a um conjunto de outras fontes renováveis (eólica, solar, biomassa e biogás) capaz de gerar a mesma quantidade de energia.&lt;/p&gt;
-&lt;p&gt;Na comparação, as PCHs foram desvantajosas para o consumidor em todas as análises: custos privados, benefícios, externalidades e fatores de riscos climáticos.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pequenas-centrais-hidreletricas-custam-r-237-bilhoes-em-subsidios&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>As Pequenas Centrais Hidrelétricas (PCHs) custaram, em 2025, aos cofres públicos R$ 2,37 bilhões ao ano, em subsídios e incentivos dados às concessio...</excerpt:encoded>
-      <wp:post_id>1003</wp:post_id>
-      <wp:post_date>2026-12-03 10:38:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 10:38:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 10:38:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 10:38:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/8EqOBaiu9g4soawltJ-PUOSlsyY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/ae3c79ce-b712-4d2a-927e-16ca7ad611d9-compressed-scale-2_00x.jpeg?itok=dOIK6OpH</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Entenda novo programa de incentivo à indústria química sustentável</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel#1004</guid>
-      <description>© Fernando Frazão/Agência Brasil
-O Programa Especial de Sustentabilidade da Indústria Química (Presiq) estabelecerá em todo o país regras para que em...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/hj-sljFN7xU_7TBMl5GGWSROo2o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/dji_0373-2.jpg?itok=OBzYdUL-&quot; alt=&quot;Entenda novo programa de incentivo à indústria química sustentável&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
-&lt;p&gt;O Programa Especial de Sustentabilidade da Indústria Química (Presiq) estabelecerá em todo o país regras para que empresas do setor possam acessar créditos financeiros vinculados a compromissos de&lt;/p&gt;
-&lt;p&gt;, inovação, manutenção de empregos e investimentos produtivos.&lt;/p&gt;
-&lt;p&gt;Decreto publicado nesta quinta-feira (3) regulamenta a&lt;/p&gt;
-&lt;p&gt;e define procedimentos para habilitação, aprovação de projetos de investimento e critérios de destinação obrigatória de recursos para pesquisa, desenvolvimento e inovação (P&amp;D).&lt;/p&gt;
-&lt;p&gt;O programa será coordenado pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços, em conjunto com a Receita Federal.&lt;/p&gt;
-&lt;p&gt;Para participar do programa, as empresas deverão passar por processo dividido em duas fases. A primeira é a pré-habilitação, a cargo da Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços do ministério. Em seguida, será necessária a habilitação junto à Receita Federal.&lt;/p&gt;
-&lt;p&gt;Entre os requisitos estão a comprovação do cumprimento de normas trabalhistas e ambientais, investimentos em pesquisa e inovação na cadeia química e a manutenção de quadro de empregados igual ou superior ao registrado em janeiro de 2025.&lt;/p&gt;
-&lt;p&gt;As empresas também deverão comprovar investimentos em pesquisa e desenvolvimento por meio de parcerias com instituições científicas, manutenção de centros de pesquisa, aportes em fundos de inovação ou realização de despesas próprias em P&amp;D.&lt;/p&gt;
-&lt;p&gt;Na modalidade industrial, as empresas habilitadas poderão apurar créditos financeiros com base em suas operações produtivas. O valor será estimado a partir da média das operações realizadas nos três anos anteriores ao pedido de habilitação.&lt;/p&gt;
-&lt;p&gt;Os recursos serão distribuídos de acordo com limites anuais previstos em lei e seguirão a ordem de protocolo dos pedidos. Caso os recursos disponíveis sejam insuficientes, os projetos poderão ser incluídos em lista de espera.&lt;/p&gt;
-&lt;p&gt;As empresas beneficiadas deverão informar mensalmente ao ministério os valores de créditos apurados e utilizados. A falta de prestação dessas informações poderá levar à suspensão ou ao cancelamento da habilitação.&lt;/p&gt;
-&lt;p&gt;O decreto também regulamenta a modalidade voltada à ampliação e modernização da capacidade produtiva da indústria química.&lt;/p&gt;
-&lt;p&gt;As empresas interessadas deverão apresentar projetos de investimento ao MDIC, que serão selecionados por meio de editais. Entre os critérios de avaliação está o alinhamento aos seguintes pontos:&lt;/p&gt;
-&lt;p&gt;estratégias de desenvolvimento nacional;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Fernando Frazão/Agência Brasil
-O Programa Especial de Sustentabilidade da Indústria Química (Presiq) estabelecerá em todo o país regras para que em...</excerpt:encoded>
-      <wp:post_id>1004</wp:post_id>
-      <wp:post_date>2026-12-03 09:52:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 09:52:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 09:52:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 09:52:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/hj-sljFN7xU_7TBMl5GGWSROo2o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/dji_0373-2.jpg?itok=OBzYdUL-</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Novo aplicativo da Caixa permite consultar saldos esquecidos</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos#1005</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados#1000</guid>
       <description>© Marcelo Camargo/Agência Brasil
-O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exibir saldos de contas e benefícios que m...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/Fsnc0PZC4luxcOWPLEVbb4tG7vk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/caixa_economica_federal0505202673.jpg?itok=gMIQopoX&quot; alt=&quot;Novo aplicativo da Caixa permite consultar saldos esquecidos&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+Nenhum apostador acertou as seis dezenas do Concurso 3.094da Mega-Sena, realizadonesta quinta-feira (3).
+O prêmio ac...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq&quot; alt=&quot;Mega-Sena acumula para R$ 130 milhões; confira os números sorteados&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;© Marcelo Camargo/Agência Brasil&lt;/p&gt;
-&lt;p&gt;O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exibir saldos de contas e benefícios que muitos clientes não lembravam que possuíam. Relatos publicados nas redes sociais mostram pessoas encontrando valores inesperados, em alguns casos de milhares de reais.&lt;/p&gt;
-&lt;p&gt;Lançada em novembro, junto com o novo logotipo do banco, a&lt;/p&gt;
-&lt;p&gt;ferramenta reúne em um único ambiente serviços antes distribuídos entre diferentes aplicativos do banco&lt;/p&gt;
-&lt;p&gt;Segundo a Caixa, os valores apresentados pertencem aos próprios clientes e já estavam disponíveis em suas contas. Portanto, não se trata de uma funcionalidade especial para liberar dinheiro esquecido.&lt;/p&gt;
-&lt;p&gt;Entre os possíveis recursos estão saldos de contas-correntes, poupanças e contas vinculadas a benefícios sociais, como abono salarial e seguro-desemprego.&lt;/p&gt;
-&lt;p&gt;O Novo App Caixa está disponível gratuitamente para celulares Android e iOS. Para verificar se há valores em seu nome, siga o passo a passo:&lt;/p&gt;
-&lt;p&gt;1. Baixe o aplicativo nas lojas oficiais do Google ou da Apple.&lt;/p&gt;
-&lt;p&gt;2. Confira se o desenvolvedor indicado é a Caixa Econômica Federal.&lt;/p&gt;
-&lt;p&gt;3. Abra o app e informe seu CPF.&lt;/p&gt;
-&lt;p&gt;4. Preencha os dados solicitados, como telefone e e-mail cadastrados.&lt;/p&gt;
-&lt;p&gt;5. Faça a validação de acesso, que pode incluir o recebimento de um código por WhatsApp ou e-mail e o reconhecimento facial.&lt;/p&gt;
-&lt;p&gt;6. Consulte os saldos exibidos na tela inicial.&lt;/p&gt;
-&lt;p&gt;Caso queira verificar um serviço específico, procure os respectivos ícones no aplicativo, como FGTS, Abono Salarial e Seguro-Desemprego.&lt;/p&gt;
-&lt;p&gt;A visualização de um saldo, porém, não significa que o dinheiro possa ser sacado imediatamente. As condições de movimentação dependem do tipo de conta ou benefício.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;Nenhum apostador acertou as seis dezenas do Concurso 3.094da Mega-Sena, realizadonesta quinta-feira (3).&lt;/p&gt;
+&lt;p&gt;O prêmio acumulou e está estimado em R$ 130milhões para o próximo sorteio.&lt;/p&gt;
+&lt;p&gt;Os números sorteados foram:01 -09 -17 -22 -28 -53&lt;/p&gt;
+&lt;p&gt;98 apostas acertaram cinco dezenas e irão receberR$20.333,05 cada&lt;/p&gt;
+&lt;p&gt;5.748 apostas acertaram quatro dezenas e irão receber R$495,23 cada&lt;/p&gt;
+&lt;p&gt;O próximo concurso será realizado no domingo (6), às 11h. As apostas podem ser feitas até às 22h de sábado (5)em qualquer lotérica do país ou&lt;/p&gt;
+&lt;p&gt;A aposta simples, com seis dezenas, custa R$ 6.&lt;/p&gt;
+&lt;p&gt;Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade&lt;/p&gt;
+&lt;p&gt;Rebeca Andrade e Lucas Braathen brilham na noite do esporte&lt;/p&gt;
+&lt;p&gt;Mega-Sena acumula para R$ 130 milhões; confira os números sorteados&lt;/p&gt;
+&lt;p&gt;Professor André Aires, espancado no Rio, deixa a CTI após 18 dias&lt;/p&gt;
+&lt;p&gt;PR: Cimi denuncia violência policial contra indígenas em reintegração&lt;/p&gt;
+&lt;p&gt;Governo cita desafios, mas vê conquistas para pessoas com deficiência&lt;/p&gt;
+&lt;p&gt;Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>© Marcelo Camargo/Agência Brasil
-O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exibir saldos de contas e benefícios que m...</excerpt:encoded>
-      <wp:post_id>1005</wp:post_id>
-      <wp:post_date>2026-12-03 09:38:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 09:38:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 09:38:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 09:38:00</wp:post_modified_gmt>
+Nenhum apostador acertou as seis dezenas do Concurso 3.094da Mega-Sena, realizadonesta quinta-feira (3).
+O prêmio ac...</excerpt:encoded>
+      <wp:post_id>1000</wp:post_id>
+      <wp:post_date>2026-12-03 21:42:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 21:42:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 21:42:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 21:42:00</wp:post_modified_gmt>
       <wp:comment_status>closed</wp:comment_status>
       <wp:ping_status>closed</wp:ping_status>
       <wp:status>publish</wp:status>
@@ -310,40 +69,40 @@ O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exib
       <category domain="post_tag" nicename="ebc">EBC</category>
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/Fsnc0PZC4luxcOWPLEVbb4tG7vk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/caixa_economica_federal0505202673.jpg?itok=gMIQopoX</wp:meta_value>
+        <wp:meta_value>https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq</wp:meta_value>
       </wp:postmeta>
     </item>
     <item>
-      <title>Eleitores que não votaram no 1º turno têm até hoje para se justificar</title>
-      <link>https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-justificar</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
+      <title>Professor André Aires, espancado no Rio, deixa a CTI após 18 dias</title>
+      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-justificar#1006</guid>
-      <description>© Rafa Neddermeyer/ Agência Brasil
-Eleitores que não compareceram às urnas no 1º turno das eleições presidenciais deste ano têm até esta quinta-feira...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/GEiO34s7GMobeBCnwRxAKo_AwP8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/30/img_1520-3.jpg?itok=NVAe4rjJ&quot; alt=&quot;Eleitores que não votaram no 1º turno têm até hoje para se justificar&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Rafa Neddermeyer/ Agência Brasil&lt;/p&gt;
-&lt;p&gt;Eleitores que não compareceram às urnas no 1º turno das eleições presidenciais deste ano têm até esta quinta-feira (3) para justificar a ausência junto à Justiça Eleitoral. A data correspondeao 60º dia após o pleito.&lt;/p&gt;
-&lt;p&gt;O pedido pode ser feito por meio do aplicativo e-Título, pelo serviço disponível nos portais do Tribunal Superior Eleitoral (TSE) e dos tribunais regionais eleitorais (TREs) ou ainda em qualquer cartório eleitoral.&lt;/p&gt;
-&lt;p&gt;Em nota, o TSE destacou que a justificativa deve ser fundamentada e será analisada pelo juízo eleitoral responsável pela inscrição do eleitor. “Conforme a legislação eleitoral, a ausência sem justificativa dentro do prazo legal pode resultar na aplicação de multa”.&lt;/p&gt;
-&lt;p&gt;“Também está sujeito à multa o eleitor que teve o pedido de justificativa rejeitado por informações insuficientes ou incorretas que impeçam sua identificação no cadastro eleitoral, bem como nos casos em que a justificativa foi indeferida pela Justiça Eleitoral”, completou o tribunal.&lt;/p&gt;
-&lt;p&gt;A consulta da situação eleitoral e o envio da justificativa podem ser feitospelos canais oficiais da Justiça Eleitoral.&lt;/p&gt;
-&lt;p&gt;Para quem estava fora do país na data da eleição, o prazo para justificar a ausência é de até 30 dias após o retorno ao Brasil.&lt;/p&gt;
-&lt;p&gt;“No entanto, se for mais vantajoso, a eleitora ou o eleitor pode utilizar o prazo geral de 60 dias contados da realização da eleição”, reforçou o TSE.&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252408eb0b01520414d0000cf%22]}&amp;page=1&amp;per_page=11714179276): failed to open stream: HTTP request failed! HTTP/1.1 502 Bad Gateway&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252336e46b01520f344000004%22]}&amp;page=1&amp;per_page=11714179276): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error&lt;/p&gt;
-&lt;p&gt;IBGE adota método internacional para classificar municípios&lt;/p&gt;
-&lt;p&gt;Mutirão gratuito para identificar câncer de pele ocorre neste sábado&lt;/p&gt;
-&lt;p&gt;STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia&lt;/p&gt;
-&lt;p&gt;Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro&lt;/p&gt;
-&lt;p&gt;SP: batida de caminhão com carros na Dutra deixa cinco mortos&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-justificar&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Rafa Neddermeyer/ Agência Brasil
-Eleitores que não compareceram às urnas no 1º turno das eleições presidenciais deste ano têm até esta quinta-feira...</excerpt:encoded>
-      <wp:post_id>1006</wp:post_id>
-      <wp:post_date>2026-12-03 09:16:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 09:16:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 09:16:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 09:16:00</wp:post_modified_gmt>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias#1001</guid>
+      <description>© Fernando Frazão/Agência Brasil
+O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centr...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/fOhIlzb-o-YcS03LB9d41CfJGWo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013965.jpg?itok=rP0sveT4&quot; alt=&quot;Professor André Aires, espancado no Rio, deixa a CTI após 18 dias&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
+&lt;p&gt;O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centro de Tratamento Intensivo (CTI) do Hospital Miguel Couto, na Gávea, zona sul do Rio e já está na enfermaria.&lt;/p&gt;
+&lt;p&gt;Ele ficou internado em estado grave por 18 dias no CTI com traumatismo craniano, perfuração no pulmão, fraturas no rosto, uma costela quebrada e várias escoriações pelo corpo.&lt;/p&gt;
+&lt;p&gt;foi espancado no dia 15 de novembro&lt;/p&gt;
+&lt;p&gt;, quando passeava com o namorado e os cachorros.&lt;/p&gt;
+&lt;p&gt;Ao ver um homem gritando e arrastando uma mulher pela rua, acionou a Polícia Militar.&lt;/p&gt;
+&lt;p&gt;A patrulha esteve no local por alguns minutos e foi embora. Com a saída da polícia, começou o espancamento. Os bombeiros foram acionados e levaram o professor André Aires para o Hospital Miguel Couto em estado grave, onde ficou em coma induzido e precisou ser submetido a uma traqueostomia.&lt;/p&gt;
+&lt;p&gt;acusados da tentativa de homicídio&lt;/p&gt;
+&lt;p&gt;: Victor Hugo de Araújo Palmeira e Jair Estevam (conhecido como “Careca”). Os dois tiveram a prisão preventiva decretada pela Justiça. Careca é investigado também por tentativa de latrocínio em uma agressão anterior na mesma sequência.&lt;/p&gt;
+&lt;p&gt;A terceira pessoa presa em 26 de novembro é Kaylane Vitória Venceslau, companheira de Victor Hugo, investigada por tentativa de homicídio qualificado, injúria racial por homofobia e autuada por tráfico de drogas.&lt;/p&gt;
+&lt;p&gt;Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade&lt;/p&gt;
+&lt;p&gt;Rebeca Andrade e Lucas Braathen brilham na noite do esporte&lt;/p&gt;
+&lt;p&gt;Mega-Sena acumula para R$ 130 milhões; confira os números sorteados&lt;/p&gt;
+&lt;p&gt;Professor André Aires, espancado no Rio, deixa a CTI após 18 dias&lt;/p&gt;
+&lt;p&gt;PR: Cimi denuncia violência policial contra indígenas em reintegração&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Fernando Frazão/Agência Brasil
+O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centr...</excerpt:encoded>
+      <wp:post_id>1001</wp:post_id>
+      <wp:post_date>2026-12-03 21:25:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 21:25:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 21:25:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 21:25:00</wp:post_modified_gmt>
       <wp:comment_status>closed</wp:comment_status>
       <wp:ping_status>closed</wp:ping_status>
       <wp:status>publish</wp:status>
@@ -359,40 +118,38 @@ Eleitores que não compareceram às urnas no 1º turno das eleições presidenci
       <category domain="post_tag" nicename="ebc">EBC</category>
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/GEiO34s7GMobeBCnwRxAKo_AwP8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/30/img_1520-3.jpg?itok=NVAe4rjJ</wp:meta_value>
+        <wp:meta_value>https://imagens.ebc.com.br/fOhIlzb-o-YcS03LB9d41CfJGWo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013965.jpg?itok=rP0sveT4</wp:meta_value>
       </wp:postmeta>
     </item>
     <item>
-      <title>Brasil terá Semana Nacional de Educação Cidadã</title>
-      <link>https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-tera-semana-nacional-de-educacao-cidada</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
+      <title>PR: Cimi denuncia violência policial contra indígenas em reintegração</title>
+      <link>https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-tera-semana-nacional-de-educacao-cidada#1007</guid>
-      <description>A Semana Nacional de Educação Cidadã passa a integrar o calendário de eventos do
-a partir de 2027. A programação ocorrerá anualmente na segunda seman...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/nyOebmcbEwSimZnu4dQqiChSe3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_0948.jpg?itok=NsaIal5L&quot; alt=&quot;Brasil terá Semana Nacional de Educação Cidadã&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;A Semana Nacional de Educação Cidadã passa a integrar o calendário de eventos do&lt;/p&gt;
-&lt;p&gt;a partir de 2027. A programação ocorrerá anualmente na segunda semana de agosto.&lt;/p&gt;
-&lt;p&gt;, publicada nesta quinta-feira (3) no&lt;/p&gt;
-&lt;p&gt;, as ações têm a finalidade reconhecer a importância da educação cidadã na formação de uma sociedade mais consciente e participativa.&lt;/p&gt;
-&lt;p&gt;O texto estabelece que as atividades deverão observar o suprapartidarismo e estimular o desenvolvimento da consciência crítica como princípio pedagógico.&lt;/p&gt;
-&lt;p&gt;Entre as diretrizes previstas estão:&lt;/p&gt;
-&lt;p&gt;incentivo ao exercício da cidadania;&lt;/p&gt;
-&lt;p&gt;apoio ao letramento político como instrumento de fortalecimento da democracia;&lt;/p&gt;
-&lt;p&gt;compartilhamento de recursos entre instituições públicas e privadas.&lt;/p&gt;
-&lt;p&gt;Um dos principais pontos a serem abordados é o incentivo à compreensão da ética na política, da equidade entre homens e mulheres, de raça e etnia, da diversidade e da inclusão, do desenvolvimento sustentável e dos impactos desses temas para o sistema político e a sociedade em geral.&lt;/p&gt;
-&lt;p&gt;A lei prevê palestras, oficinas, debates, seminários e outras atividades abertas ao público. Também estão previstas visitas de estudantes a órgãos públicos e instituições dos poderes Legislativo e Judiciário, além de ações de formação voltadas para educadores, lideranças comunitárias, gestores públicos e demais agentes sociais.&lt;/p&gt;
-&lt;p&gt;A programação poderá incluir ainda a produção e distribuição de materiais educativos, campanhas de conscientização, concursos de redação e produções audiovisuais sobre cidadania e democracia.&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252336e46b01520f344000001%22]}&amp;page=1&amp;per_page=11269897800): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252336e46b01520f344000006%22]}&amp;page=1&amp;per_page=11269897800): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error&lt;/p&gt;
-&lt;p&gt;: file_get_contents(http://busca.ebc.com.br/fsearch/?q={%22days_ago%22:0,%22exclude_types%22:[%22ingles%22,%22espanhol%22,%22originalphoto%22],%22sites%22:[%2252408eb0b01520414d0000cf%22]}&amp;page=1&amp;per_page=11269897800): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-tera-semana-nacional-de-educacao-cidada&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>A Semana Nacional de Educação Cidadã passa a integrar o calendário de eventos do
-a partir de 2027. A programação ocorrerá anualmente na segunda seman...</excerpt:encoded>
-      <wp:post_id>1007</wp:post_id>
-      <wp:post_date>2026-12-03 09:02:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 09:02:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 09:02:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 09:02:00</wp:post_modified_gmt>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao#1002</guid>
+      <description>O Conselho Indigenista Missionário (Cimi) denunciou nesta quinta-feira (3) que o cumprimento de uma ordem de reintegração de posse contra indígenas d...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/k3eXVSmw8IeVRl11YTIygeu1Ei8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/policiais_destroem_moradias_de_familias_ava_guarani01.jpg?itok=nFcDQDQ3&quot; alt=&quot;PR: Cimi denuncia violência policial contra indígenas em reintegração&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;O Conselho Indigenista Missionário (Cimi) denunciou nesta quinta-feira (3) que o cumprimento de uma ordem de reintegração de posse contra indígenas do povo Avá Guarani, no interior do Paraná, foi realizada de forma violenta, com relatos de feridos e uso de armas de fogo.&lt;/p&gt;
+&lt;p&gt;A operação ocorreu na retomada Yakaju, localizada na Fazenda São Paulo, no município de Terra Roxa, região oeste do estado.&lt;/p&gt;
+&lt;p&gt;De acordo com a entidade, &quot;policiais avançaram com armas de fogo e tratores sobre a comunidade, destruindo barracos, moradias e pertences das famílias indígenas&quot;.&lt;/p&gt;
+&lt;p&gt;A retomada Yakaju, conforme o relato do Cimi, está situada no interior da&lt;/p&gt;
+&lt;p&gt;Terra Indígena Tekoha Guasu Guavirá&lt;/p&gt;
+&lt;p&gt;, território tradicional do povo Avá Guarani já delimitada pela Fundação Nacional dos Povos Indígenas (Funai).&lt;/p&gt;
+&lt;p&gt;As áreas de retomada são territórios que uma comunidade indígena volta a ocupar, reivindicando o direito de viver em uma terra que considera tradicionalmente sua, mas da qual foi expulsa, afastada ou impedida de usufruir ao longo do tempo. O termo retomada é utilizado pelos próprios povos indígenas e por organizações que acompanham suas reivindicações territoriais.&lt;/p&gt;
+&lt;p&gt;&quot;A ação policial foi marcada por violência e truculência. Durante a operação, houve disparos de armas de fogo, que não chegaram a atingir os indígenas. Também foram utilizadas balas de borracha contra os moradores que protestavam diante da destruição de suas moradias e de seu território. Os disparos de munição de borracha atingiram e feriram integrantes da comunidade&quot;, relatou o Cimi.&lt;/p&gt;
+&lt;p&gt;De acordo com a entidade, a indignação dos indígenas que protestaram foi em decorrência da truculência policial e da destruição de seus espaços de vida. Barracos, moradias e pertences teriam sido atingidos pelos tratores.&lt;/p&gt;
+&lt;p&gt;O conselho indigenista informou que a ordem de reintegração de posse foi determinada pela 2ª Vara Federal de Umuarama, no âmbito de divergências envolvendo uma área da Fazenda São Paulo ocupada por famílias Avá Guarani.&lt;/p&gt;
+&lt;p&gt;Ainda segundo o relato, a Defensoria Pública da União (DPU) recorreu ao Tribunal Regional Federal da 4ª Região (TRF-4), questionando os fundamentos jurídicos da decisão e apontando controvérsias quanto à delimitação da área, à situação do território indígena e à presença de um cemitério tradicional no local.&lt;/p&gt;
+&lt;p&gt;Apesar da tentativa da DPU de reverter a reintegração da área, na decisão proferida em 12 de novembro de 2026, a desembargadora federal Gisele Lemke manteve a ordem. O Tribunal acolheu apenas parcialmente o pedido da defensoria para ampliar de 10 para 15 dias corridos o prazo para a desocupação voluntária, contado a partir da intimação da decisão, sem a suspensão da reintegração até o julgamento definitivo do recurso.&lt;/p&gt;
+&lt;p&gt;O Cimi também denunciou, na nota publicada em seu portal, que os protocolos de cumprimento da decisão de primeira instância da reintegração de posse não teriam sido observados.&lt;/p&gt;
+&lt;p&gt;As medidas incluíam o acompanhamento da operação pela Assistência Social de Umuarama, com apoio da Funai, o respeito aos direitos dos indígenas envolvidos, especialmente idosos e crianças, e que, se fosse necessário, deveriam ser prestados auxílios materiais e humanos para a retirada dos pertences das famílias.&lt;/p&gt;
+&lt;p&gt;Também assegurava o livre acesso da comunidade ao local de sepultamento de seus familiares, em qualquer dia e horário. Porém, segundo a entidade, a Funai só teria sido comunicada sobre a reintegração de posse quando ela estava prestes a ser executada.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>O Conselho Indigenista Missionário (Cimi) denunciou nesta quinta-feira (3) que o cumprimento de uma ordem de reintegração de posse contra indígenas d...</excerpt:encoded>
+      <wp:post_id>1002</wp:post_id>
+      <wp:post_date>2026-12-03 21:07:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 21:07:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 21:07:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 21:07:00</wp:post_modified_gmt>
       <wp:comment_status>closed</wp:comment_status>
       <wp:ping_status>closed</wp:ping_status>
       <wp:status>publish</wp:status>
@@ -408,87 +165,40 @@ a partir de 2027. A programação ocorrerá anualmente na segunda seman...</exce
       <category domain="post_tag" nicename="ebc">EBC</category>
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/nyOebmcbEwSimZnu4dQqiChSe3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_0948.jpg?itok=NsaIal5L</wp:meta_value>
+        <wp:meta_value>https://imagens.ebc.com.br/k3eXVSmw8IeVRl11YTIygeu1Ei8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/policiais_destroem_moradias_de_familias_ava_guarani01.jpg?itok=nFcDQDQ3</wp:meta_value>
       </wp:postmeta>
     </item>
     <item>
-      <title>Cremerj cancela registro de organização social por falta de pagamento</title>
-      <link>https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
+      <title>Governo cita desafios, mas vê conquistas para pessoas com deficiência</title>
+      <link>https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento#1008</guid>
-      <description>O Conselho Regional de Medicina do Estado do Rio de Janeiro (Cremerj) cancelou o registro de Organização Social (OS) Instituto de Desenvolvimento, En...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/XlF375CpSxc83ZpzviwUwaQ0akg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/fachada_cremerj-848x477.jpg?itok=RLUlgwdC&quot; alt=&quot;Cremerj cancela registro de organização social por falta de pagamento&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;O Conselho Regional de Medicina do Estado do Rio de Janeiro (Cremerj) cancelou o registro de Organização Social (OS) Instituto de Desenvolvimento, Ensino e Assistência à Saúde (Ideas) por falta de pagamento a médicos que atuaram em duas unidades de saúde do estado.&lt;/p&gt;
-&lt;p&gt;O cancelamento definitivo do registro de inscrição da OSestá relacionado ao Hospital Estadual Alberto Torrese àsuspensão do registro da pessoa jurídica pelo prazo de um ano, em procedimento referente à Unidade de Pronto Atendimento (UPA) Colubandê, ambos situados em São Gonçalo.&lt;/p&gt;
-&lt;p&gt;As duas punições foram aplicadas após a apuração de denúncias de atrasos nos pagamentos dos profissionais, referentes aos meses de maio e junho de 2026. Durante os processos administrativos, a Secretaria de Saúde do Rio (SES-RJ) informou que os repasses financeiros à OS tinham sido integralmente feitos. Apesar de regularmente notificado, o Ideas não apresentou defesa prévia nem comprovou a quitação dos débitos.&lt;/p&gt;
-&lt;p&gt;O relator do Cremerj, Raphael Câmara, estabeleceu medidas administrativas contra pessoas jurídicas que atrasam o pagamento de salários ou honorários médicos por mais de cinco dias.&lt;/p&gt;
-&lt;p&gt;No caso da UPA Colubandê, a penalidade de suspensão do registro por um ano prevê a possibilidade de reativação mediante comprovação da quitação integral dos débitos, conforme o artigo 10, parágrafo 1º, da norma. No processo relativo ao Hospital Estadual Alberto Torres, o cancelamento definitivo foi aprovado por unanimidade pelos conselheiros presentes à sessão plenária.&lt;/p&gt;
-&lt;p&gt;O Ideas teve prazo de 10 dias corridos para apresentar recurso ao Conselho Federal de Medicina (CFM). Como não houve manifestação da instituição até 16 de novembro, os processos foram encaminhados, no dia seguinte(17), ao setor de Registro de Pessoas Jurídicas do Cremerj, para adoção das providências necessárias ao cumprimento das penalidades.&lt;/p&gt;
-&lt;p&gt;Como a OS recebeu duas punições, prevalece a mais grave, que é a cassação. Dessa forma, o Ideas fica impedido de prestar serviços médicos em todo o estado, porque a sua inscrição no Cremerj fica definitivamente cancelada.&lt;/p&gt;
-&lt;p&gt;“É importante que os médicos saibam que todas as denúncias que estão chegando vêm sendo apuradas. E as empresas e OSs que continuarem com a prática de calotes contra médicos, se não se corrigirem, também serão punidas a seu tempo, disse o conselheiro do Cremerj Raphael Câmara.&lt;/p&gt;
-&lt;p&gt;Segundo ele, desde o início a instituição garantiuque aresolução havia sido publicada para ser cumprida. &quot;E é isso que estamos fazendo”, acrescentou.&lt;/p&gt;
-&lt;p&gt;O cumprimento da resolução do Cremerj é uma prioridade, segundo o presidente do Conselho, Antônio Braga.&lt;/p&gt;
-&lt;p&gt;“As empresas ou OSs que estiverem sem pagar os médicos devem ficaratentas e se adequarem o quanto antes, porque, se continuarem com isso, vão perder o direito de prestar serviço na área médica no estado do Rio. O conselho está atuando com rigor nessa situação”, afirmou.&lt;/p&gt;
-&lt;p&gt;Casa onde Clarice Lispector viveu vai virar museu no Recife&lt;/p&gt;
-&lt;p&gt;Sem Censura recebe Camilla de Lucas, Armandinho e Carla Jucá Amrein&lt;/p&gt;
-&lt;p&gt;STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia&lt;/p&gt;
-&lt;p&gt;Mutirão gratuito para identificar câncer de pele ocorre neste sábado&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>O Conselho Regional de Medicina do Estado do Rio de Janeiro (Cremerj) cancelou o registro de Organização Social (OS) Instituto de Desenvolvimento, En...</excerpt:encoded>
-      <wp:post_id>1008</wp:post_id>
-      <wp:post_date>2026-12-03 08:28:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 08:28:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 08:28:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 08:28:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/XlF375CpSxc83ZpzviwUwaQ0akg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/fachada_cremerj-848x477.jpg?itok=RLUlgwdC</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Frente fria aumenta volume de chuvas no Centro-Oeste e Sudeste do país</title>
-      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-aumenta-volume-de-chuvas-no-centro-oeste-e-sudeste-do-pais</link>
-      <pubDate>Thu, 03 Dec 2026 15:27:54 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-aumenta-volume-de-chuvas-no-centro-oeste-e-sudeste-do-pais#1009</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia#1003</guid>
       <description>© Valter Campanato/Agência Brasil
-Grandes acumulados de chuva atingem, nesta quinta-feira (3), a região entre o litoral paulista, sudeste de Minas Ge...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/kuZZqk8PwVY6tuf-a04GRKw8fto=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/940962-chuvas%20brasilia_dsc_9086.jpg?itok=hGr4NBUB&quot; alt=&quot;Frente fria aumenta volume de chuvas no Centro-Oeste e Sudeste do país&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+Ex-caminhoneiro e ex-cobrador de ônibus, Benedito Pazinatti, de 58 anos, morador de Campinas (SP), ficou cego depoi...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/Gwglz6Ia5d4DuM3EwHTejWCifss=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/0d7a4184-4.jpg?itok=d-LqPmt1&quot; alt=&quot;Governo cita desafios, mas vê conquistas para pessoas com deficiência&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;© Valter Campanato/Agência Brasil&lt;/p&gt;
-&lt;p&gt;Grandes acumulados de chuva atingem, nesta quinta-feira (3), a região entre o litoral paulista, sudeste de Minas Gerais e o Rio de Janeiro, podendo alcançar o Espírito Santo durante a noite.&lt;/p&gt;
-&lt;p&gt;As chuvas também alcançam o Centro-Oeste do país com menos intensidade.&lt;/p&gt;
-&lt;p&gt;Segundo o Instituto Nacional de Meteorologia (Inmet),&lt;/p&gt;
-&lt;p&gt;uma frente fria se desloca pela região aumentando as instabilidades no tempo.&lt;/p&gt;
-&lt;p&gt;No Sudeste do país há um aviso laranja de perigo para tempestades no leste de São Paulo, Rio de Janeiro, sudeste de Minas Gerais e sul do Espírito Santo.&lt;/p&gt;
-&lt;p&gt;Nas demais áreas de São Paulo, centro do Espírito Santo, Triângulo Mineiro e na região central de Minas Gerais, o aviso é de perigo potencial.&lt;/p&gt;
-&lt;p&gt;Os termômetros variam, nas capitais, entre a temperatura mínima de 15 °C, em São Paulo, e a máxima de 34 °C, em Vitória.&lt;/p&gt;
-&lt;p&gt;Na Região Centro-Oeste, o aviso amarelo de perigo potencial para tempestades alcança áreas de Mato Grosso, Mato Grosso do Sul e no centro e sul de Goiás.&lt;/p&gt;
-&lt;p&gt;A temperatura mínima é de 19 °C, em Brasília, e a máxima de 35 °C, em Cuiabá.&lt;/p&gt;
-&lt;p&gt;No Norte brasileiro, há aviso de perigo potencial para tempestades no centro e sul do Amazonas, e no norte, centro, leste e sul de Rondônia.&lt;/p&gt;
-&lt;p&gt;O tempo fica nublado, com pancadas de chuva e trovoadas isoladas em toda a região.&lt;/p&gt;
-&lt;p&gt;Entre as capitais a temperatura mínima é de 24 °C, em Rio Branco, e a máxima de 35 °C, em Boa Vista.&lt;/p&gt;
-&lt;p&gt;Na Região Nordeste, chove com trovoadas isoladas entre o oeste do Ceará, o centro e norte do Piauí e o centro e leste do Maranhão.&lt;/p&gt;
-&lt;p&gt;Nas demais áreas do Ceará, no Rio Grande do Norte, em áreas da Paraíba e de Pernambuco, no leste de Sergipe e de Alagoas, e no nordeste, oeste e noroeste da Bahia também pode chover de forma isolada.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-aumenta-volume-de-chuvas-no-centro-oeste-e-sudeste-do-pais&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;Ex-caminhoneiro e ex-cobrador de ônibus, Benedito Pazinatti, de 58 anos, morador de Campinas (SP), ficou cego depois de ter um descolamento deretinana queda de um toboágua numa piscina em 2010. Desde então, resolveu se tornar ativista da causa das pessoas com deficiência. Particularmente, em defesa de moradores da periferia.&lt;/p&gt;
+&lt;p&gt;Nesta quinta (3), Dia da Pessoa com Deficiência, Benedito participou de um evento organizado pelo Ministério dos Direitos Humanos e da Cidadania, em Brasília, para avaliação de avanços e das demandas desse público.&lt;/p&gt;
+&lt;p&gt;A estimativa é que o Brasil tenha 8,6 milhões de pessoas com deficiência.Na ocasião, o ativistaenfatizou a necessidade de o poder público olhar além dos centros urbanos.&lt;/p&gt;
+&lt;p&gt;“As nossas maiores dificuldades estão nas ruas. Nas periferias, as pessoas com deficiência se sentem esquecidas”.&lt;/p&gt;
+&lt;p&gt;O ativista destacou que a oportunidade proporcionada pelo governo federal de ouvir as demandas é importante para a visualização completa do cenárioem todo o país, marcado ainda por desigualdades.&lt;/p&gt;
+&lt;p&gt;No evento, a secretária nacional dos Direitos da Pessoa com Deficiência, Isadora Nascimento, que também é cega, destacou que existem desafios, mas também defendeu que houve avanços nas políticas públicas em diferentes esferas que impactam a acessibilidade.&lt;/p&gt;
+&lt;p&gt;Para ela, o governo tem buscado atuar para que as diferentes esferas de poder atuem de forma articulada e as políticas públicas sejam integradas.&lt;/p&gt;
+&lt;p&gt;“Uma pessoa pode ter acesso à educação, conquistar uma oportunidade de trabalho e ainda assim não conseguir chegar ao seu emprego porque o transporte público não é acessível”, exemplificou.&lt;/p&gt;
+&lt;p&gt;Isadora Nascimentodefendeu que o Brasil tem adotado ações de enfrentamento ao capacitismo&lt;/p&gt;
+&lt;p&gt;Para isso, a secretária nacional reiterou a necessidade de mais informações sobre essa população para entender onde estão as maiores dificuldades e quais respostas o Estado precisa oferecer.&lt;/p&gt;
+&lt;p&gt;“Nós precisamos melhorar ainda mais as relações das pessoas com deficiência com os próprios serviços públicos, qualificar o atendimento e garantir que as pessoas não tenham que percorrer caminhos tão longos e desgastantes para poder acessar direitos básicos”.&lt;/p&gt;
+&lt;p&gt;Isadora Nascimento disse que não se pode naturalizar situações em que uma pessoa com deficiência tem as suas escolhas desconsideradas.&lt;/p&gt;
+&lt;p&gt;“O que a gente quer é que as pessoas tenham a liberdade de viver suas vidas sem que a ausência de acessibilidade, discriminação ou insuficiência das políticas públicas determinem até onde elas podem chegar”.&lt;/p&gt;
+&lt;p&gt;A ministra dos Direitos Humanos e da Cidadania, Janine Mello, disse que o encontro simbolizaa renovação do compromisso de ampliar direitos e promover a inclusão. Ela discursou que as entidades da sociedade civil têm sido fundamentais para as conquistas.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>© Valter Campanato/Agência Brasil
-Grandes acumulados de chuva atingem, nesta quinta-feira (3), a região entre o litoral paulista, sudeste de Minas Ge...</excerpt:encoded>
-      <wp:post_id>1009</wp:post_id>
-      <wp:post_date>2026-12-03 08:19:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-03 08:19:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-03 08:19:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-03 08:19:00</wp:post_modified_gmt>
+Ex-caminhoneiro e ex-cobrador de ônibus, Benedito Pazinatti, de 58 anos, morador de Campinas (SP), ficou cego depoi...</excerpt:encoded>
+      <wp:post_id>1003</wp:post_id>
+      <wp:post_date>2026-12-03 20:59:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 20:59:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 20:59:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 20:59:00</wp:post_modified_gmt>
       <wp:comment_status>closed</wp:comment_status>
       <wp:ping_status>closed</wp:ping_status>
       <wp:status>publish</wp:status>
@@ -504,7 +214,292 @@ Grandes acumulados de chuva atingem, nesta quinta-feira (3), a região entre o l
       <category domain="post_tag" nicename="ebc">EBC</category>
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/kuZZqk8PwVY6tuf-a04GRKw8fto=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/940962-chuvas%20brasilia_dsc_9086.jpg?itok=hGr4NBUB</wp:meta_value>
+        <wp:meta_value>https://imagens.ebc.com.br/Gwglz6Ia5d4DuM3EwHTejWCifss=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/0d7a4184-4.jpg?itok=d-LqPmt1</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor</title>
+      <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor#1004</guid>
+      <description>A Empresa Brasil de Comunicação (EBC) promove, de 9 a 12 de dezembro, em Brasília (DF), o II Encontro da Rede Nacional de Comunicação Pública (RNCP) ...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/Co7i6zv58Ae6icgbezB84EPdwiM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/09/_mg_2059.jpg?itok=0H1s1HnK&quot; alt=&quot;Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;A Empresa Brasil de Comunicação (EBC) promove, de 9 a 12 de dezembro, em Brasília (DF), o II Encontro da Rede Nacional de Comunicação Pública (RNCP) deste ano.&lt;/p&gt;
+&lt;p&gt;Com o tema “Rumos da Comunicação Pública nos 20 anos da EBC”, a programação vai reunir representantes das emissoras parceiras para fazer um balanço da atuação da Rede, fortalecer a articulação institucional e discutir as perspectivas para o futuro da comunicação pública.&lt;/p&gt;
+&lt;p&gt;A agenda também marca o início das comemorações pelos 20 anos da EBC, celebrados em 2027.&lt;/p&gt;
+&lt;p&gt;As atividades de quinta-feira (10) e sexta-feira (11) pela manhã serão abertas ao público geral e acontecem na sala 3 do Cinesystem Caixa, no Casa Park. Na sexta-feira à tarde, a sede da EBC também recebe uma reunião aberta do Sistema Nacional de Participação Social na Comunicação Pública (Sinpas).&lt;/p&gt;
+&lt;p&gt;A programação se estende até sábado (12), quando as emissoras estão convidadas a acompanhar a final do Festival de Música Rádio Nacional, que integra as celebrações pelos 90 anos da emissora.&lt;/p&gt;
+&lt;p&gt;“A EBC chega aos seus 20 anos reafirmando o protagonismo da comunicação pública em um momento de profundas transformações tecnológicas e sociais. A expansão da RNCP e a liderança da EBC na implantação da TV 3.0 nos colocam diante de uma oportunidade histórica de ressignificar o papel da comunicação pública no Brasil. Queremos que essa nova etapa seja construída coletivamente, com a participação das emissoras parceiras e da sociedade, tendo como horizonte a democratização do acesso à informação e à cultura, a valorização da diversidade brasileira e o fortalecimento da democracia”, afirma a diretora-presidente da EBC, Antonia Pellegrino.&lt;/p&gt;
+&lt;p&gt;A expansão e o fortalecimento da RNCP também são destacados pelo diretor-geral da EBC, Thiago Regotto.&lt;/p&gt;
+&lt;p&gt;“Fizemos história ao longo deste ano com a expansão recorde da RNCP, que atualmente conta com 119 parceiras de televisão e outras 172 de rádio distribuídas em todo o Brasil, parte delas já em funcionamento e outras em implantação. Essa integração funciona nos dois sentidos: a EBC leva a programação de seus veículos a novas localidades, enquanto conteúdos produzidos pelas emissoras parceiras podem ganhar projeção nacional por meio da TV Brasil, da Rádio Nacional e da Rádio MEC. Uma das estratégias foi a reorganização das nossas grades para facilitar essa troca e ampliar a participação das parceiras em nossas emissoras. A cobertura das eleições, que mobilizou dezenas de emissoras de rádio e TV de todas as regiões do país, é um dos exemplos que mostrou a força dessa união”, ressalta Regotto.&lt;/p&gt;
+&lt;p&gt;O diretor-geral complementa que o II Encontro da RNCP deste ano deve ajudar a transformar o diálogo entre as emissoras e a sociedade em caminhos para o futuro. “Queremos reunir diferentes experiências, identificar mais possibilidades de cooperação e construir uma visão comum para os próximos anos. É dessa conexão que podem surgir novas formas de fortalecer a rede, a comunicação pública e a própria democracia”, diz Regotto.&lt;/p&gt;
+&lt;p&gt;As atividades começam na quarta-feira (9), com duas agendas de articulação institucional. Às 10h30, no auditório do segundo andar da Agência Nacional de Telecomunicações (Anatel), será lançada a trilha de cursos “Comunicação Pública e Audiovisual”, desenvolvida pela EBC em parceria com a Escola Solano Trindade de Cultura e Economia Criativa (Escult), do Ministério da Cultura (MinC).&lt;/p&gt;
+&lt;p&gt;À tarde, às 14h30, no mesmo auditório, será realizado o evento anual de encerramento do Programa Brasil Digital. Coordenada pelo Ministério das Comunicações, a política pública implanta estações de televisão digital e amplia a presença dos canais da EBC e Câmara dos Deputados em municípios ainda não atendidos. Foi graças ao programa Brasil Digital que a RNCP avançou de forma histórica em 2026.&lt;/p&gt;
+&lt;p&gt;Na quinta-feira (10), começam as atividades próprias do encontro da RNCP, com abertura oficial às 10h, no Cinesystem Caixa, Casa Park, sala 3. A programação aberta ao público inclui o lançamento do Selo EBC 20 anos e o painel “EBC 3.0: Perspectivas para o futuro da Empresa Brasil de Comunicação”.&lt;/p&gt;
+&lt;p&gt;O painel de abertura tratará das perspectivas para a empresa e da transição para um novo ciclo. Serão apresentados documentos preparados para contribuir com esse debate, entre eles o relatório do Grupo de Trabalho EBC 3.0, elaborado com a participação de mais de 400 profissionais da Empresa. As propostas englobam temas relacionados à modernização institucional, transformação digital, sustentabilidade financeira, valorização dos profissionais e fortalecimento da RNCP.&lt;/p&gt;
+&lt;p&gt;Às 14h30 da quinta-feira (10), os integrantes da RNCP se reúnem na Sala de Capacitação da sede da EBC para fazer um balanço da atuação da rede e discutir perspectivas para o próximo período.&lt;/p&gt;
+&lt;p&gt;Na sexta-feira (11), a partir das 10h, também no Cinesystem Caixa, acontece o debate “Rumos da Comunicação Pública nos 20 anos da EBC”, aberto à sociedade. No mesmo dia, às 14h30, a sede da EBC recebe reunião aberta do Sistema Nacional de Participação Social na Comunicação Pública (Sinpas). Às 16h30, a programação prevê visita à estação de TV 3.0 e outras instalações da empresa.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>A Empresa Brasil de Comunicação (EBC) promove, de 9 a 12 de dezembro, em Brasília (DF), o II Encontro da Rede Nacional de Comunicação Pública (RNCP) ...</excerpt:encoded>
+      <wp:post_id>1004</wp:post_id>
+      <wp:post_date>2026-12-03 20:23:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 20:23:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 20:23:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 20:23:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/Co7i6zv58Ae6icgbezB84EPdwiM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/05/09/_mg_2059.jpg?itok=0H1s1HnK</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Incêndio de grandes proporções destrói supermercado em Belo Horizonte</title>
+      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte#1005</guid>
+      <description>© Corpo de Bombeiros Militar - MG
+Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3)....</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/VGOt09Pn4V8V_u5MAYp4xlZn7YA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/incendio_destroi_supermercado_em_belo_horizonte.jpg?itok=oVmhP8yG&quot; alt=&quot;Incêndio de grandes proporções destrói supermercado em Belo Horizonte&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Corpo de Bombeiros Militar - MG&lt;/p&gt;
+&lt;p&gt;Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3).&lt;/p&gt;
+&lt;p&gt;Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h07 em uma academia que funcionava no mesmo prédio, localizado no bairro Santa Efigênia, e se espalhou pelo supermercado.&lt;/p&gt;
+&lt;p&gt;Ao menos três pessoas foram levadas ao hospital devido àinalação de fumaça. Não há informações sobre mortos.&lt;/p&gt;
+&lt;p&gt;Dez viaturas do Corpo de Bombeiros forampara o local. Perto das 17h, as equipes ainda combatiam o fogo. A densa fumaça escura podia ser vista de vários pontos da cidade, de acordo com vídeos postados nas redes sociais.&lt;/p&gt;
+&lt;p&gt;A Polícia Militar (PM) chegou no local antes dos bombeiros e isolou a área. “Ajudamos na retirada das pessoas que ainda estavam próximas ao supermercado ou ao local do incêndio”, explicou à imprensa o capitão da PM Franco Assunção.&lt;/p&gt;
+&lt;p&gt;Segundo a imprensa local, o Hospital das Clínicas da Universidade Federal de Minas Gerais, localizado próximo ao supermercado, teve que ser evacuado parcialmente.&lt;/p&gt;
+&lt;p&gt;Com o incêndio, parte do teto do prédio onde ficam o supermercado e a academia cedeu&lt;/p&gt;
+&lt;p&gt;. As autoridadesinvestigam as causas do incêndio.&lt;/p&gt;
+&lt;p&gt;Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade&lt;/p&gt;
+&lt;p&gt;Rebeca Andrade e Lucas Braathen brilham na noite do esporte&lt;/p&gt;
+&lt;p&gt;Mega-Sena acumula para R$ 130 milhões; confira os números sorteados&lt;/p&gt;
+&lt;p&gt;Professor André Aires, espancado no Rio, deixa a CTI após 18 dias&lt;/p&gt;
+&lt;p&gt;PR: Cimi denuncia violência policial contra indígenas em reintegração&lt;/p&gt;
+&lt;p&gt;Governo cita desafios, mas vê conquistas para pessoas com deficiência&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Corpo de Bombeiros Militar - MG
+Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3)....</excerpt:encoded>
+      <wp:post_id>1005</wp:post_id>
+      <wp:post_date>2026-12-03 20:21:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 20:21:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 20:21:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 20:21:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/VGOt09Pn4V8V_u5MAYp4xlZn7YA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/incendio_destroi_supermercado_em_belo_horizonte.jpg?itok=oVmhP8yG</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal</title>
+      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal#1006</guid>
+      <description>© REUTERS/Cheryl Ravelo/ Proibido reprodução
+O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dó...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/6x3f_psoPRtJ1JY345405EfKGlY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/30/2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg?itok=J0qTToum&quot; alt=&quot;Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© REUTERS/Cheryl Ravelo/ Proibido reprodução&lt;/p&gt;
+&lt;p&gt;O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dólar, queda da bolsa e recuo dos preços internacionais do petróleo.&lt;/p&gt;
+&lt;p&gt;A moeda norte-americana avançou quase 2% e fechou próxima de R$ 5,69.&lt;/p&gt;
+&lt;p&gt;O Ibovespa recuou pouco mais de 1%, perdendo os 171 mil pontos&lt;/p&gt;
+&lt;p&gt;. No cenário externo, o fortalecimento do dólar e as expectativas sobre os juros dos Estados Unidos também influenciaram os negócios.&lt;/p&gt;
+&lt;p&gt;Dólar comercial: R$ 5,6864 (+1,77%);&lt;/p&gt;
+&lt;p&gt;Ibovespa: 170.703,08 pontos (-1,11%);&lt;/p&gt;
+&lt;p&gt;Petróleo WTI (janeiro): US$ 84,36 (-3,02%);&lt;/p&gt;
+&lt;p&gt;Petróleo Brent (fevereiro): US$ 92,94 (-2,51%);&lt;/p&gt;
+&lt;p&gt;DXY (índice do dólar): 105,060 (+0,28%).&lt;/p&gt;
+&lt;p&gt;O dólar à vista encerrou a sessão com alta de 1,77%, cotado a R$ 5,686, na máxima do dia.&lt;/p&gt;
+&lt;p&gt;A divisa sobe 3,10% na semana e 3,46% em 2026.&lt;/p&gt;
+&lt;p&gt;A pressão sobre o câmbio se intensificou durante a tarde, após a publicação de uma notícia do jornal O Estado de S. Paulo sobre um possível recuo do presidente Luiz Inácio Lula da Silva nas discussões envolvendo limites para o crescimento das despesas com saúde e educação no novo pacote de ajuste fiscal.&lt;/p&gt;
+&lt;p&gt;A informação provocou uma piora na percepção de risco dos investidores em relação às contas públicas brasileiras. Posteriormente, a Secretaria de Comunicação da Presidência da República (Secom) divulgou nota afirmando que não houve recuo de Lula e que o presidente nunca cogitou submeter os recursos destinados à saúde e à educação ao teto do arcabouço fiscal.&lt;/p&gt;
+&lt;p&gt;O episódio ocorreu em meio à expectativa com a apresentação de novas medidas de contenção de despesas pelo governo federal. Lula reuniu-se nesta quinta-feira com os presidentes da Câmara dos Deputados, Hugo Motta, e do Senado, Davi Alcolumbre, para discutir o pacote fiscal.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© REUTERS/Cheryl Ravelo/ Proibido reprodução
+O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dó...</excerpt:encoded>
+      <wp:post_id>1006</wp:post_id>
+      <wp:post_date>2026-12-03 19:56:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 19:56:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 19:56:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 19:56:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/6x3f_psoPRtJ1JY345405EfKGlY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/30/2026-07-30t121533z_1_lynxmpem6t1aa_rtroptp_4_philippines-economy-reserves.jpg?itok=J0qTToum</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões</title>
+      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes#1007</guid>
+      <description>© Rafa Neddermeyer/Agência Brasil
+O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir ...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/zTWBe1hhUlVrZ4G3-wArRLN402A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/12/img_3623.jpg?itok=PD34A04B&quot; alt=&quot;Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Rafa Neddermeyer/Agência Brasil&lt;/p&gt;
+&lt;p&gt;O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir o impacto do&lt;/p&gt;
+&lt;p&gt;no custo dos voos e, consequentemente, contribuir para a redução no preço das passagens.&lt;/p&gt;
+&lt;p&gt;São três medidas de auxílio ao setor.&lt;/p&gt;
+&lt;p&gt;A primeira é a abertura de uma linha de crédito de até R$ 3 bilhões para capital de giro.&lt;/p&gt;
+&lt;p&gt;Essas linhas serão operadas pelo Banco do Brasil com garantia da União.&lt;/p&gt;
+&lt;p&gt;“A concessão dependerá do cumprimento dos critérios e de declarações das empresas sobre inexistência de impedimentos à contratação (inclusive judiciais e extrajudiciais, nacionais ou internacionais), impactos negativos da alta dos combustíveis, efeitos sobre a capacidade operacional e compatibilidade entre o fluxo de caixa previsto e as obrigações assumidas”, informou o Planalto.&lt;/p&gt;
+&lt;p&gt;A outra medida é a prorrogação de cobranças de tarifa de navegação aérea.&lt;/p&gt;
+&lt;p&gt;Foi postergada para dezembro, com previsão de uma nova postergação para dezembro de 2027. Essa tarifa é cobrada das empresas aéreas pelo uso das instalações e serviços do aeroporto, do ambiente aeroportuário, de navegação aérea ou segurança da aviação, incluindo instalações e serviços correlatos.&lt;/p&gt;
+&lt;p&gt;A terceira medida de auxílio ao setor aéreo diz respeito à alíquota no&lt;/p&gt;
+&lt;p&gt;A MP mantém, durante 2027, a alíquota de 3% do Imposto de Renda Retido na Fonte (IRRF) sobre pagamentos ao exterior referentes ao arrendamento mercantil (leasing) de aeronaves e motores.A MP evita o aumento para 15%, como estava previsto para janeiro de 2027.&lt;/p&gt;
+&lt;p&gt;é uma modalidade de arrendamento amplamente utilizada pelas companhias aéreas para compor e renovar suas frotas, atualizar tecnologias e adequar a capacidade de operação. Segundo dados do setor, os contratos de arrendamento de aeronaves e motores representam cerca de 12% a 15% dos custos operacionais das empresas.&lt;/p&gt;
+&lt;p&gt;“O que nós estamos fazendo hoje é mitigando o impacto sob a pressão dos preços das passagens, que cresceram por questões que fogem às definições do nosso governo, que são questões geopolíticas, da guerra, por exemplo, entre os Estados Unidos e o Irã, que fez com que nós tivéssemos o preço do querosene de aviação aumentado”, explicou o ministro de Portos e Aeroportos, Tomé Barros.&lt;/p&gt;
+&lt;p&gt;De acordo com o presidente da Associação Brasileira das Empresas Aéreas (Abear), Juliano Noman, o custo das empresas aéreas com combustível aumentou de 30% para 46%. Por isso, ele agradeceu o governo pelas medidas anunciadas hoje.&lt;/p&gt;
+&lt;p&gt;“O sentimento de confiança está renovado no setor. Confiança que nos faz, com todas as adversidades, continuar investindo”.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Rafa Neddermeyer/Agência Brasil
+O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir ...</excerpt:encoded>
+      <wp:post_id>1007</wp:post_id>
+      <wp:post_date>2026-12-03 19:46:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 19:46:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 19:46:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 19:46:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/zTWBe1hhUlVrZ4G3-wArRLN402A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/12/img_3623.jpg?itok=PD34A04B</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Políticas ampliam participação feminina e transformam instituições</title>
+      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes#1008</guid>
+      <description>A reserva de crédito rural para mulheres, a ampliação de programas de apoio à produção familiar e a criação de redes de suporte à maternidade são exe...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/p_fdwfL9OaBqJuNAJs-MYTNVeI8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/seminario_internacional_de_liderancas_feminina.jpg?itok=-6qpHM4j&quot; alt=&quot;Políticas ampliam participação feminina e transformam instituições&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;A reserva de crédito rural para mulheres, a ampliação de programas de apoio à produção familiar e a criação de redes de suporte à maternidade são exemplos de iniciativas que mostram como políticas públicas com perspectiva de gênero podem reduzir desigualdades.&lt;/p&gt;
+&lt;p&gt;As experiências foram apresentadas pela ministra do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, e pela secretária nacional de Mudança do Clima do Ministério do Meio Ambiente e diretora executiva da 30ª Conferência das Nações Unidas sobre Mudança do Clima&lt;/p&gt;
+&lt;p&gt;(COP30), Ana Toni, no 1º Seminário Internacional Women in Finance, realizado na sede do Banco do Brasil, em Brasília.&lt;/p&gt;
+&lt;p&gt;Ao abordar as mudanças promovidas no Ministério do Desenvolvimento Agrário (MDA), Fernanda Machiaveli destacou que&lt;/p&gt;
+&lt;p&gt;a ocupação de espaços de poder deve servir para transformar instituições e garantir que as políticas públicas não reproduzam desigualdades&lt;/p&gt;
+&lt;p&gt;. Segundo a ministra, esta éuma das responsabilidades de quem ocupa posições de liderança.&lt;/p&gt;
+&lt;p&gt;Entre as medidas citadas está a reformulação do acesso ao crédito rural. Antes, o limite de financiamento da unidade familiar frequentemente era utilizado integralmente pelos homens, impedindo que as mulheres contratassem recursos próprios.&lt;/p&gt;
+&lt;p&gt;Com a separação dos limites, o governo ampliou as possibilidades de financiamento feminino. O volume destinado às mulheres passou de R$ 20 bilhões para R$ 50 bilhões.&lt;/p&gt;
+&lt;p&gt;Outra iniciativa é o programa Quintais Produtivos, criado com base em reivindicações da Marcha das Margaridas. A ação, voltada ao incentivo da produção de alimentos e à geração de renda nas propriedades rurais, superou a meta inicial de 90 mil unidades e chegou a 180 mil quintais apoiados.&lt;/p&gt;
+&lt;p&gt;A ministra também relatou a organização de uma rede de apoio entre integrantes de sua equipe para conciliar as responsabilidades profissionais e a maternidade. Mãe de duas filhas, ela destacou a importância de estabelecer horários e dividir responsabilidades.&lt;/p&gt;
+&lt;p&gt;Para Fernanda, manter os próprios projetos e ambições profissionais também representa um exemplo para as novas gerações. “Exemplo para as meninas”, afirmou ao tratar da importância de demonstrar que carreira e vida pessoal podem coexistir.&lt;/p&gt;
+&lt;p&gt;Ana Toni destacou que a inclusão precisa estar presente não apenas nos objetivos das políticas públicas, mas também nos processos de tomada de decisão&lt;/p&gt;
+&lt;p&gt;. Segundo ela, a participação de diferentes grupos e a escuta de perspectivas diversas ainda enfrentam resistência em ambientes tradicionalmente masculinos.&lt;/p&gt;
+&lt;p&gt;A secretária citou as enchentes no Rio Grande do Sul como exemplo dos efeitos da ausência de um recorte de gênero na gestão de emergências. Entre os problemas identificados estavam a falta de espaços separados para acolher mulheres com segurança e a ausência de itens de higiene menstrual nos&lt;/p&gt;
+&lt;p&gt;distribuídos à população atingida.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>A reserva de crédito rural para mulheres, a ampliação de programas de apoio à produção familiar e a criação de redes de suporte à maternidade são exe...</excerpt:encoded>
+      <wp:post_id>1008</wp:post_id>
+      <wp:post_date>2026-12-03 19:40:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 19:40:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 19:40:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 19:40:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/p_fdwfL9OaBqJuNAJs-MYTNVeI8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/seminario_internacional_de_liderancas_feminina.jpg?itok=-6qpHM4j</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Brasil conhece adversários no Mundial de vôlei masculino de 2027</title>
+      <link>https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027</link>
+      <pubDate>Fri, 04 Dec 2026 08:48:47 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027#1009</guid>
+      <description>A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha e...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/wMPEW6CPhNzMyG4g19ema4SlRkM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/20/_dha6323.jpg?itok=U3EWN79r&quot; alt=&quot;Brasil conhece adversários no Mundial de vôlei masculino de 2027&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha enfrentará Cuba, Sérvia e Tunísia, pela chave E, após sorteio realizado nesta quinta-feira (3) no país anfitrião. O Mundial reunirá 32 seleçõese distribuirá três vagas às melhores equipes que ainda não garantiram presença na Olimpíada de Los Angeles 2028. O torneio será disputado entre9 e 26 de setembro.&lt;/p&gt;
+&lt;p&gt;A Amarelinha chega à Copa do Mundo já classificada para LA 2028 – a vaga foi assegurada em setembro, com o título no Sul-Americano. Em processo de renovação, o time comandado pelo técnico Bernardinho poderá aproveitar a disputa como preparação para os Jogos.&lt;/p&gt;
+&lt;p&gt;Na primeira fase do torneio, as seleções disputarão entre si na mesma chave. Os jogos serão na nacidade de Lodz. As duas melhores equipes avançam às oitavas de final. Pelo chaveamento, os classificados do grupo E, onde está o Brasil, enfrentarão na oitavas os dois primeiros colocados da chaveD (Japão, Argentina, Grécia e Porto Rico). As oitavas serão disputadas em Lodz e Gdansk. Já as semifinais, a disputa de bronze e a decisão de título ocorrerão em Cracóvia.&lt;/p&gt;
+&lt;p&gt;O Brasil coleciona três títulos mundiais (2002, 2006 e 2010), todos conquistados sob a batuta do técnico Bernardinho. O país também conquistou três medalhas de prata (1982, 2024 e 2018) e um bronze (2022). Naúltima edição (2025), a seleção parou na fase de grupos.&lt;/p&gt;
+&lt;p&gt;Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade&lt;/p&gt;
+&lt;p&gt;Rebeca Andrade e Lucas Braathen brilham na noite do esporte&lt;/p&gt;
+&lt;p&gt;Mega-Sena acumula para R$ 130 milhões; confira os números sorteados&lt;/p&gt;
+&lt;p&gt;Professor André Aires, espancado no Rio, deixa a CTI após 18 dias&lt;/p&gt;
+&lt;p&gt;PR: Cimi denuncia violência policial contra indígenas em reintegração&lt;/p&gt;
+&lt;p&gt;Governo cita desafios, mas vê conquistas para pessoas com deficiência&lt;/p&gt;
+&lt;p&gt;Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor&lt;/p&gt;
+&lt;p&gt;Incêndio de grandes proporções destrói supermercado em Belo Horizonte&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha e...</excerpt:encoded>
+      <wp:post_id>1009</wp:post_id>
+      <wp:post_date>2026-12-03 19:35:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-03 19:35:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-03 19:35:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-03 19:35:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/wMPEW6CPhNzMyG4g19ema4SlRkM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/20/_dha6323.jpg?itok=U3EWN79r</wp:meta_value>
       </wp:postmeta>
     </item>
   </channel>
