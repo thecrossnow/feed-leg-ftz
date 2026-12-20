@@ -4,7 +4,7 @@
     <title>Agência Brasil - Últimas Notícias</title>
     <link>https://agenciabrasil.ebc.com.br</link>
     <description>Notícias oficiais da Agência Brasil importadas automaticamente</description>
-    <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
+    <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
     <language>pt-BR</language>
     <wp:wxr_version>1.2</wp:wxr_version>
     <wp:base_site_url>https://agenciabrasil.ebc.com.br</wp:base_site_url>
@@ -22,11 +22,446 @@
       <wp:cat_name>Notícias</wp:cat_name>
     </wp:category>
     <item>
+      <title>Maioria dos consumidores deixa compras de Natal para a última semana</title>
+      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana#1000</guid>
+      <description>O maior volume de vendas no varejo natalino deve ser registraado na próxima semana.
+Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem ...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/m6pegF0URI83fij1x2AmbDXZEko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8129.jpg?itok=HmrFm0mh&quot; alt=&quot;Maioria dos consumidores deixa compras de Natal para a última semana&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;O maior volume de vendas no varejo natalino deve ser registraado na próxima semana.&lt;/p&gt;
+&lt;p&gt;Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem presentear ainda não fecharam a lista de compras, outros 40,9% nem começaram a pesquisar e 35,7% precisam complementar os itens já adquiridos.&lt;/p&gt;
+&lt;p&gt;De acordo com a pesquisa, apenas 23,3% anteciparam tudo e estão com a lista encerrada.&lt;/p&gt;
+&lt;p&gt;Os sites, aplicativos e marketplaces lideram os canais de compra, com 64,4%, as lojas online via redes sociais têm 26,7%&lt;/p&gt;
+&lt;p&gt;, superando numericamente tanto as grandes redes físicas (25,6%) quanto o comércio de bairro (25,6%).&lt;/p&gt;
+&lt;p&gt;Os itens que lideram a lista de compras são:&lt;/p&gt;
+&lt;p&gt;Produtos de beleza e cosméticos (25,9%)&lt;/p&gt;
+&lt;p&gt;Tênis e artigos esportivos (17,9%),&lt;/p&gt;
+&lt;p&gt;Alimentos e bebidas típicos da época (17,5%),&lt;/p&gt;
+&lt;p&gt;Entre os consumidores que ainda não iniciaram as compras, 55,3% planejam comprar até o dia 20 de dezembro e 33,1% nos dias 21, 22 e 23. As compras na véspera (dia 24) ou no próprio dia 25 somam 3,1%. Já 8,4% afirmam que vão deixar para comprar após o Natal.&lt;/p&gt;
+&lt;p&gt;“Deixar para a última semana neste ano tem menos a ver com esquecimento e mais com cautela e pesquisa. O consumidor segurou a compra para analisar, comparar preços, esperar o dinheiro de dezembro cair na conta e ajustar a lista ao orçamento antes de passar no caixa”, afirma o CEO e cofundador do Reclame Aqui, Edu Neves.&lt;/p&gt;
+&lt;p&gt;Lula anuncia nomes para ministérios durante live com Janones&lt;/p&gt;
+&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;
+&lt;p&gt;Maioria dos consumidores deixa compras de Natal para a última semana&lt;/p&gt;
+&lt;p&gt;Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>O maior volume de vendas no varejo natalino deve ser registraado na próxima semana.
+Segundo pesquisa do Reclame Aqui 76,7% das pessoas que pretendem ...</excerpt:encoded>
+      <wp:post_id>1000</wp:post_id>
+      <wp:post_date>2026-12-20 14:16:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 14:16:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 14:16:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 14:16:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/m6pegF0URI83fij1x2AmbDXZEko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8129.jpg?itok=HmrFm0mh</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia</title>
+      <link>https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia#1001</guid>
+      <description>© Reuters/Leonhard Foeger/Proibida reprodução
+Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/WCht3Q7z6H-GU8AoiFxNuXVLfzU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-20t140929z_2130110806_up1emck12nwny_rtrmadp_3_alpine-skiing-men.jpg?itok=eCXbUOU5&quot; alt=&quot;Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Reuters/Leonhard Foeger/Proibida reprodução&lt;/p&gt;
+&lt;p&gt;Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido no esqui alpino mundial.&lt;/p&gt;
+&lt;p&gt;Na etapa de Alta Badia, na Itália, da Copa do Mundo da modalidade, ele levou o ouro no slalom gigante pela quarta vez em cinco oportunidades. Lucas foi o campeão fazendo o melhor tempo nas duas descidas.&lt;/p&gt;
+&lt;p&gt;O brasileiro - campeão olímpico na prova em fevereiro deste ano - registrou 53s06 na primeira descida, ficando apenas um centésimo à frente do suíço Loic Meillard.&lt;/p&gt;
+&lt;p&gt;Na segunda descida, ele fez novamente o melhor tempo entre todos os competidores, com 55s22.&lt;/p&gt;
+&lt;p&gt;No somatório geral, Lucas Pinheiro Braathen fez 1min48s28, levando o ouro, com Meillardconquistando a prata (1min48s45) e o austríaco Stefan Breensteinerficando com o bronze (1min48s57).&lt;/p&gt;
+&lt;p&gt;O brasileiro já havia sido campeão no slalom gigante nas etapas de Solden (Áustria), Cooper Mountain (Estados Unidos) e Val d'Isère (França). Quando não conquistou o título, levou a prata em Beaver Creek, nos Estados Unidos.&lt;/p&gt;
+&lt;p&gt;As boas performances também se acumulam na prova do slalom, com duas vitórias, em Levi, na Finlândia e em Val d'Isère. Nesta segunda, Lucas Pinheiro volta a competir em Alta Badia justamente no slalom, podendo repetir o feito alcançado na última semana na França e conquistar mais uma dobradinha.&lt;/p&gt;
+&lt;p&gt;Fazenda acolhe pedido para adiar reforma tributária para março&lt;/p&gt;
+&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;
+&lt;p&gt;Maioria dos consumidores deixa compras de Natal para a última semana&lt;/p&gt;
+&lt;p&gt;Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia&lt;/p&gt;
+&lt;p&gt;Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros&lt;/p&gt;
+&lt;p&gt;Exposição fotográfica em São Luís faz homenagem aos impérios africanos&lt;/p&gt;
+&lt;p&gt;Resgate em mina de carvão na Índia entra na fase final&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Reuters/Leonhard Foeger/Proibida reprodução
+Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido...</excerpt:encoded>
+      <wp:post_id>1001</wp:post_id>
+      <wp:post_date>2026-12-20 13:39:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 13:39:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 13:39:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 13:39:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/WCht3Q7z6H-GU8AoiFxNuXVLfzU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-20t140929z_2130110806_up1emck12nwny_rtrmadp_3_alpine-skiing-men.jpg?itok=eCXbUOU5</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros</title>
+      <link>https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros#1002</guid>
+      <description>O presidente Luiz Inácio Lula da Silvaanunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, qu...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox&quot; alt=&quot;Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;O presidente Luiz Inácio Lula da Silvaanunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027.&lt;/p&gt;
+&lt;p&gt;Os atuais ministros Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura) permanecerão nos cargos que ocupam. Já para o Ministério das Relações Exteriores, Lula indicou o embaixador Audo Araújo Faleiro, que substituirá o também embaixador Mauro Vieira.&lt;/p&gt;
+&lt;p&gt;“Conversei com o Mauro Vieira e estou indicando o Audo [Araújo Faleiro] para ser meu ministro das Relações Exteriores”, declarou Lula durante uma transmissão ao vivo no YouTube, mediada pelo deputado federal André Janones (Rede-MG).&lt;/p&gt;
+&lt;p&gt;Segundo Lula, Faleiro, que hoje atua como assessor adjunto da Assessoria Especial do Presidente da República, é um “companheiro jovem, de muita qualidade e que nunca seria convidado para o cargo por um ministro conservador”.&lt;/p&gt;
+&lt;p&gt;Diplomata desde 1996, Faleiro tem 61 anos. Graduado em Agronomia pela Universidade Federal do Paraná (UFPR), foi ministro-conselheiro na Embaixada em Paris, serviu na Venezuela e no Equador e também na missão do Brasil junto aos organismos internacionais em Genebra, na Suíça.&lt;/p&gt;
+&lt;p&gt;Na Assessoria Especial, atua com o assessor-chefe, o embaixador e ex-ministro Celso Amorim, auxiliando o presidente, em especial em temas estratégicos relativos à política externa e à soberania nacional. Também participa do planejamento, da preparação e da execução de seus encontros internacionais, no País e no exterior, além de encaminhar e processar as proposições e os expedientes da área diplomática em tramitação na Presidência da República.&lt;/p&gt;
+&lt;p&gt;Ainda durante a live, Lula destacou a atuação da ministra da Cultura, Margareth Menezes, que manterá no cargo.&lt;/p&gt;
+&lt;p&gt;“Não vou mudar porque ela foi uma surpresa extraordinária. Ela cresceu muito. Entrou com quase vergonha de falar e está muito bem. Há divergências em alguns setores, mas não acredito que seja possível alguém viver sem ter divergência. Então, se houver [críticas], vamos conversar para tentar acertar”, comentou o presidente.&lt;/p&gt;
+&lt;p&gt;já tinha confirmado a permanência&lt;/p&gt;
+&lt;p&gt;no cargo do atual ministro da Saúde, Alexandre Padilha, e anunciado o banqueiro&lt;/p&gt;
+&lt;p&gt;Luiz Carlos Trabuco para comandar o Ministério da Fazenda&lt;/p&gt;
+&lt;p&gt;Além disso, o presidente já tinha revelado que convidou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC),&lt;/p&gt;
+&lt;p&gt;Márcio Elias Rosa, para assumir o Ministério da Defesa&lt;/p&gt;
+&lt;p&gt;, e o vice-presidente Geraldo Alckmin para&lt;/p&gt;
+&lt;p&gt;comandar o novo Ministério da Segurança Pública&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>O presidente Luiz Inácio Lula da Silvaanunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, qu...</excerpt:encoded>
+      <wp:post_id>1002</wp:post_id>
+      <wp:post_date>2026-12-20 13:36:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 13:36:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 13:36:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 13:36:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Exposição fotográfica em São Luís faz homenagem aos impérios africanos</title>
+      <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos#1003</guid>
+      <description>Na capital maranhense, a exposição fotográfica Preto Realcelebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impé...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/nN4cPIoyOhWX4Vz-QMbSvnNiROs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/16/expo-1-1024x720.jpg?itok=IEjlwLtF&quot; alt=&quot;Exposição fotográfica em São Luís faz homenagem aos impérios africanos&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Na capital maranhense, a exposição fotográfica Preto Realcelebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impérios africanos antes da invasão e da colonização europeia.&lt;/p&gt;
+&lt;p&gt;A iniciativa reúne 19 fotografias coloridas, sendo 18 retratos de crianças e jovens negros da comunidade do Cajueiro, localizada na zona rural litorânea de São Luís.&lt;/p&gt;
+&lt;p&gt;Cada um foi caracterizado com trajes e adornos étnicos.&lt;/p&gt;
+&lt;p&gt;As imagens homenageiam a realeza de civilizações ancestrais como Kush, Mali, Axum, Ashanti e Songhai, onde hoje é o Egito e o todo o sul do deserto do Saara.&lt;/p&gt;
+&lt;p&gt;Os trabalhos são do fotógrafo Ribamar Carvalho, que&lt;/p&gt;
+&lt;p&gt;usou a arte para combater o racismo e fortalecer a autoestima dos participantes.&lt;/p&gt;
+&lt;p&gt;Antes do ensaio fotográfico, feito em um estúdio montado dentro de uma escola municipal, os jovens e os pais participaram de aulas explicando o legado e a soberania dos antigos reinos africanos.&lt;/p&gt;
+&lt;p&gt;Segundo a curadora Patrícia Fonseca, o principal objetivo é reavaliar o ensino da História e desconstruir estereótipos.&lt;/p&gt;
+&lt;p&gt;A exposição Preto Realpermanece em cartaz até fevereiro no Espaço de Artes, na Procuradoria-Geral de Justiça de São Luís.&lt;/p&gt;
+&lt;p&gt;Lula anuncia nomes para ministérios durante live com Janones&lt;/p&gt;
+&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;
+&lt;p&gt;Maioria dos consumidores deixa compras de Natal para a última semana&lt;/p&gt;
+&lt;p&gt;Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia&lt;/p&gt;
+&lt;p&gt;Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros&lt;/p&gt;
+&lt;p&gt;Exposição fotográfica em São Luís faz homenagem aos impérios africanos&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-fotografica-em-sao-luis-faz-homenagem-aos-imperios-africanos&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Na capital maranhense, a exposição fotográfica Preto Realcelebra a nobreza de reinos africanos. A exposição resgata a memória e o imaginário dos impé...</excerpt:encoded>
+      <wp:post_id>1003</wp:post_id>
+      <wp:post_date>2026-12-20 13:16:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 13:16:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 13:16:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 13:16:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/nN4cPIoyOhWX4Vz-QMbSvnNiROs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/16/expo-1-1024x720.jpg?itok=IEjlwLtF</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas</title>
+      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas#1004</guid>
+      <description>© Fernando Frazão/Agência Brasil
+O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao ...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/WOCrnE0IZj--1mszlNHqY2oPt44=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/_mg_0077.jpg?itok=mnwZ9MQJ&quot; alt=&quot;Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
+&lt;p&gt;O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou diversas regiões com árvores derrubadas, pontos de desabamento e risco de alagamentos.&lt;/p&gt;
+&lt;p&gt;Desde às 17h de sábado (19), a capital fluminense opera em estágio 2 de vigilância, em uma escala que vai até 5.&lt;/p&gt;
+&lt;p&gt;De acordo com o Centro de Operações e Resiliência da Prefeitura do Rio (COR-Rio), o nível 2 representa riscos de ocorrências de alto impacto na cidade.&lt;/p&gt;
+&lt;p&gt;A cidade opera também no nível 3 de calor,&lt;/p&gt;
+&lt;p&gt;em uma gradação que vai até 5, o que representa índices de calor alto – de 36ºC a 40ºC ─ com previsão de permanência ou aumento por, ao menos, três dias seguidos.&lt;/p&gt;
+&lt;p&gt;De acordo com o Sistema Alerta Rio, serviço de meteorologia da prefeitura do Rio, áreas de instabilidade em diferentes níveis em conjunto com o calor vão influenciar o tempo neste domingo.&lt;/p&gt;
+&lt;p&gt;O resultado é a previsão de pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado (entre 18,6 km/h a 51,9 km/h).&lt;/p&gt;
+&lt;p&gt;O céu deve ficar de parcialmente nublado a nublado e as temperaturas devem ficar elevadas, com máxima prevista de 38ºC.&lt;/p&gt;
+&lt;p&gt;No sábado, houve registro de ventos de até 112,7 km/h na zona oeste da cidade.&lt;/p&gt;
+&lt;p&gt;Acima de 76 km/h, os ventos são classificados como “muito fortes”.&lt;/p&gt;
+&lt;p&gt;De acordo com a prefeitura, houve 50 registros de queda de árvores sobre fiação no sábado.&lt;/p&gt;
+&lt;p&gt;O governo do estado informou que o Corpo de Bombeiros precisou atender 206 ocorrências em 24 horas, sendo 156 pedidos de corte de árvores e seis de deslizamento/desabamento.&lt;/p&gt;
+&lt;p&gt;Até as 19h35 de sábado, a Defesa Civil Estadual emitiu 45 alertas severos para 41 cidades. Foram 31 alertas de chuvas intensas, 12 relacionados ao risco de alagamentos, um de inundação e um de enxurrada.&lt;/p&gt;
+&lt;p&gt;As mensagens orientavam a população sobre as condições de risco e reforçavam a importância de seguir as recomendações de segurança.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Fernando Frazão/Agência Brasil
+O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao ...</excerpt:encoded>
+      <wp:post_id>1004</wp:post_id>
+      <wp:post_date>2026-12-20 12:10:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 12:10:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 12:10:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 12:10:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/WOCrnE0IZj--1mszlNHqY2oPt44=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/_mg_0077.jpg?itok=mnwZ9MQJ</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV</title>
+      <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv#1005</guid>
+      <description>Para homenagear a cantora e compositora Nara Leão, que faria 85 anos em janeiro, a
+resgata de seu acervo um especial produzido com a artista no progr...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/KdkcQRmT2qTv7kV3a3Hv9x3GxJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/recordar-tv-nara-leao-1983-chao-de-estrelas-03-credito-acervo-tve-rj-2.jpg?itok=1-iur46y&quot; alt=&quot;TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Para homenagear a cantora e compositora Nara Leão, que faria 85 anos em janeiro, a&lt;/p&gt;
+&lt;p&gt;resgata de seu acervo um especial produzido com a artista no programa&lt;/p&gt;
+&lt;p&gt;deste domingo (20), às 19h. O conteúdo foge do retrato convencional da &quot;Musa da Bossa Nova&quot;.&lt;/p&gt;
+&lt;p&gt;A produção apresenta uma edição do programa&lt;/p&gt;
+&lt;p&gt;em 1983. Naquela ocasião, a convidada era acompanhada por sambistas do Cacique de Ramos, que daria origem ao grupo Fundo de Quintal, pela Camerata Carioca e pela cantora Teca Calazans.&lt;/p&gt;
+&lt;p&gt;Nara Leão canta repertório baseado no disco&lt;/p&gt;
+&lt;p&gt;(1983). Entre imagens no Arpoador, na Zona Sul carioca, e nos estúdios da&lt;/p&gt;
+&lt;p&gt;Com imagens raras e exclusivas, o tributo tem narração de Eloá Dias e Fernando Lobo. O conteúdo da atração fica disponível no&lt;/p&gt;
+&lt;p&gt;leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira, a partir de material preservado pelo canal público com os registros feitos na época da TVE do Rio de Janeiro.&lt;/p&gt;
+&lt;p&gt;Shows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvos da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.&lt;/p&gt;
+&lt;p&gt;Apresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.&lt;/p&gt;
+&lt;p&gt;A temporada resgata apresentações de personalidades preservadas no acervo da&lt;/p&gt;
+&lt;p&gt;. O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira.&lt;/p&gt;
+&lt;p&gt;Os episódios partem de um olhar atento sobre o material para revelar o que há de singular em cada registro. O programa convida o espectador a uma viagem pela televisão de outras épocas, com seus cenários, repertórios, conversas e maneiras de apresentar a música. A proposta é preservar a atmosfera e a espontaneidade dos encontros originais.&lt;/p&gt;
+&lt;p&gt;Oportunidade para que a memória da televisão brasileira ganhe vida e encontre o presente, o programa tem direção de Linei Lopes e roteiro de Paulo Fernandes. Nova produção semanal da emissora, o&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Para homenagear a cantora e compositora Nara Leão, que faria 85 anos em janeiro, a
+resgata de seu acervo um especial produzido com a artista no progr...</excerpt:encoded>
+      <wp:post_id>1005</wp:post_id>
+      <wp:post_date>2026-12-20 12:10:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 12:10:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 12:10:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 12:10:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/KdkcQRmT2qTv7kV3a3Hv9x3GxJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/recordar-tv-nara-leao-1983-chao-de-estrelas-03-credito-acervo-tve-rj-2.jpg?itok=1-iur46y</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais</title>
+      <link>https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais#1006</guid>
+      <description>O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de t...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/XLkQgayVdgSQ3hgO-JOClNilOCk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113820_copy.jpg?itok=lS1YuSAj&quot; alt=&quot;Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades pontuais em alguns setores.&lt;/p&gt;
+&lt;p&gt;A mudança começou a valer na última quarta-feira (16).&lt;/p&gt;
+&lt;p&gt;“Sei que vai haver problemas em algumas categorias, mas, qualquer problema que tiver, o Ministério do Trabalho e os sindicatos estão preparados para sentar com os empresários e encontrar a solução. Não tem problema que não tenha solução&quot;, declarou Lula neste domingo (20), durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG).&lt;/p&gt;
+&lt;p&gt;Lula classificou a escala 5x2 como uma “conquista que o povo brasileiro merece comemorar” e fruto de uma luta do movimento sindical que ganhou corpo na década de 1980, resultando na redução constitucional da carga semanal de trabalho de 48 horas para 44 horas.&lt;/p&gt;
+&lt;p&gt;“O que é desagradável é que alguns não compreenderam a necessidade das pessoas ficarem felizes”, disse Lula, criticando a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar retardar o fim da escala 6x1.&lt;/p&gt;
+&lt;p&gt;“O fato de as pessoas terem um dia a mais para descansar é uma coisa extraordinária”, acrescentou o presidente.&lt;/p&gt;
+&lt;p&gt;Segundo ele, o objetivo da medida aprovada por ampla maioria do Congresso Nacional é que as pessoas trabalhem felizes e se sintam compensadas “pelo esforço que fazem para ganhar o pão de cada dia”.&lt;/p&gt;
+&lt;p&gt;“E o importante desta conquista é que não vai diminuir o salário [dos trabalhadores] por causa da diminuição da quantidade de horas trabalhadas”, concluiu o presidente.&lt;/p&gt;
+&lt;p&gt;Com a entrada em vigor da escala 5x2,&lt;/p&gt;
+&lt;p&gt;os trabalhadores passam a ter direito&lt;/p&gt;
+&lt;p&gt;a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição de salário.&lt;/p&gt;
+&lt;p&gt;A alteração faz parte da Emenda Constitucional 141/2026, que prevê uma segunda redução: em 16 de dezembro de 2027, o limite semanal cairá para 40 horas.&lt;/p&gt;
+&lt;p&gt;A escala 6x1 deixa de ser o modelo geral, mas empresas poderão continuar funcionando aos fins de semana, desde que organizem as equipes de acordo com as novas regras.&lt;/p&gt;
+&lt;p&gt;Lula anuncia nomes para ministérios durante live com Janones&lt;/p&gt;
+&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de t...</excerpt:encoded>
+      <wp:post_id>1006</wp:post_id>
+      <wp:post_date>2026-12-20 11:48:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 11:48:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 11:48:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 11:48:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/XLkQgayVdgSQ3hgO-JOClNilOCk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113820_copy.jpg?itok=lS1YuSAj</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Uso do termo “tia” cresce apesar de lei que reconhece professores</title>
+      <link>https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores#1007</guid>
+      <description>Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no pri...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/3_89as1kmfExv_VhcjgqgNymQJ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/15/_rbr4227_0.jpg?itok=AbJnYZRj&quot; alt=&quot;Uso do termo “tia” cresce apesar de lei que reconhece professores&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no primeiro dia de aula, no ano passado. A diretora, desde o começo, a chama de “tia” ou “bonitinha”.&lt;/p&gt;
+&lt;p&gt;“Falou que eu iria brincar muito com minha turminha. Eu esperava que a escola me visse como professora”, lamenta.&lt;/p&gt;
+&lt;p&gt;Como ela considera o trabalho muito gratificante, nunca reclamou do tratamento da diretora até hoje.&lt;/p&gt;
+&lt;p&gt;“Mas não me formei para ser cuidadora. As crianças podem me chamar como quiserem, mas, quando ouço dos adultos, acho estranho”.&lt;/p&gt;
+&lt;p&gt;, sancionada em janeiro deste ano, reconhece os profissionais dessa etapa escolar como professores.&lt;/p&gt;
+&lt;p&gt;Segundo uma pesquisa da entidade Equidade.info, encomendada pela bancada da educação no Congresso Nacional, a legislação pode já estar dando resultados, que vão além do simbolismo.&lt;/p&gt;
+&lt;p&gt;O estudo aponta que o uso da denominação “professor(a)”, por parte de gestores das escolas para esses profissionais, cresceu de 53,8% para 59,7% entre 2025 e 2026. O tratamento de “tia” ou “tio” também aumentou: foi de 25,3% para 32,1%.&lt;/p&gt;
+&lt;p&gt;A pesquisa ocorreu em dois momentos: antes da aprovação da lei, com 222 gestores entrevistados, e depois da legislação, com 247 diretores de todo o Brasil.&lt;/p&gt;
+&lt;p&gt;Segundo o professor Guilherme Lichand, responsável pela supervisão técnica do Equidade.info e docente da Escola de pós-graduação em educação de Stanford (Estados Unidos), a pesquisa mostra uma evolução no ambiente escolar, mas com desafios permanentes.&lt;/p&gt;
+&lt;p&gt;“A denominação de 'tio' e 'tia' também aumentou ao longo do tempo nessa etapa. Obviamente isso não prova que os professores não recebem o piso da carreira. Mas mostra que tem riscos ainda para garantir o piso da profissão e as condições adequadas”, disse o pesquisador em entrevista à&lt;/p&gt;
+&lt;p&gt;A lei determina que os professores não sejam denominados como técnicos de desenvolvimento educacional (TDE) ou técnicos de desenvolvimento infantil (TDI). “Essas terminologias tendem a fragilizar o reconhecimento da carreira”, avalia Lichand.&lt;/p&gt;
+&lt;p&gt;Para ele, a pesquisa mostra o poder da legislação educacional baseada em evidência de políticas públicas informadas por dados que “escutam o chão da escola”.&lt;/p&gt;
+&lt;p&gt;A pesquisa também identificou diferenças regionais. Todos os gestores entrevistados nas regiões Norte e Sul utilizaram exclusivamente a denominação “professor(a)”.&lt;/p&gt;
+&lt;p&gt;No Nordeste, por outro lado, cerca de 65% dos gestores recorreram a outras nomenclaturas.&lt;/p&gt;
+&lt;p&gt;“É preciso monitorar a aplicação da legislação e garantir que os professores estejam recebendo o piso da carreira e com boas condições de fazer o seu trabalho”&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/uso-do-termo-tia-cresce-apesar-de-lei-que-reconhece-professores&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Cheia de planos e empolgada com o primeiro emprego como professora da educação infantil, Maria* trocou o sorriso por uma expressão de decepção no pri...</excerpt:encoded>
+      <wp:post_id>1007</wp:post_id>
+      <wp:post_date>2026-12-20 11:41:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 11:41:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 11:41:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 11:41:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/3_89as1kmfExv_VhcjgqgNymQJ8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/15/_rbr4227_0.jpg?itok=AbJnYZRj</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Sonoridades de Brasília embalam programa Meu Pedaço do Brasil</title>
+      <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil</link>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil#1008</guid>
+      <description>O sétimo programa inédito da nova temporada de
+, que vai ao ar neste domingo (20), às 18h30, na
+, mostra que Brasília ainda vibra ao som do rock dos ...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/HOyL13lXwIN54tJ8RgzqfXA9Vq0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-meu-pedaco-do-brasil-bruno-barros-e-ian-coury-divulgacao-tv-brasil.jpg?itok=wFxEI3Vr&quot; alt=&quot;Sonoridades de Brasília embalam programa Meu Pedaço do Brasil&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;O sétimo programa inédito da nova temporada de&lt;/p&gt;
+&lt;p&gt;, que vai ao ar neste domingo (20), às 18h30, na&lt;/p&gt;
+&lt;p&gt;, mostra que Brasília ainda vibra ao som do rock dos anos 1980, mas aprendeu a cultuar outros ritmos.&lt;/p&gt;
+&lt;p&gt;Choro, forró, funk, piseiro e música eletrônica completam a&lt;/p&gt;
+&lt;p&gt;A produção documental apresentada por Bruno Barros na emissora pública revela por que Brasília é a capital do rock. De lá, vieram nomes que mudaram para sempre a trilha sonora do país.&lt;/p&gt;
+&lt;p&gt;vai rodar por lugares históricos para o rock nacional, mas também visita a meca do choro brasiliense, o maior polo dedicado ao ritmo no Brasil.&lt;/p&gt;
+&lt;p&gt;O programa vai atrás ainda de outras sonoridades da capital, do eletrônico ao piseiro, do forró ao funk, e mostra que todos os ritmos cabem na&lt;/p&gt;
+&lt;p&gt;Durante aatração, Bruno Barros entrevista Philippe Seabra, integrante da Plebe Rude e um dos fundadores da cena roqueira de Brasília; Ian Coury, músico bandolinista que dedica a carreira ao choro; e Bya Alves, cantora da noite, conhecida como a Diva do Piseiro.&lt;/p&gt;
+&lt;p&gt;A quarta temporada da produção documental&lt;/p&gt;
+&lt;p&gt;traz sete episódios em Brasília. Com apresentação de Bruno Barros, a atração do canal público embarca para o Distrito Federal e destaca as principais características e curiosidades da unidade federativa que abriga a capital brasileira.&lt;/p&gt;
+&lt;p&gt;acompanha o desenho arrojado das superquadras do Plano Piloto e desliza pelas curvas características do trabalho de Oscar Niemeyer e Lúcio Costa.&lt;/p&gt;
+&lt;p&gt;O programa destaca a arquitetura e o urbanismo da capital e também mostra as atividades ao ar livre realizadas nos espaços públicos.&lt;/p&gt;
+&lt;p&gt;Os pontos turísticos cívicos de Brasília, asartes e a música também marcam o Distrito Federal, e outro foco são as regiões administrativas.&lt;/p&gt;
+&lt;p&gt;Com direção de João Borsani, os episódios da nova temporada do seriado&lt;/p&gt;
+&lt;p&gt;. A produção ainda conta com horário alternativo na telinha da emissora às quintas, no horário nobre, às 22h.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>O sétimo programa inédito da nova temporada de
+, que vai ao ar neste domingo (20), às 18h30, na
+, mostra que Brasília ainda vibra ao som do rock dos ...</excerpt:encoded>
+      <wp:post_id>1008</wp:post_id>
+      <wp:post_date>2026-12-20 11:16:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-20 11:16:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-20 11:16:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-20 11:16:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/HOyL13lXwIN54tJ8RgzqfXA9Vq0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-meu-pedaco-do-brasil-bruno-barros-e-ian-coury-divulgacao-tv-brasil.jpg?itok=wFxEI3Vr</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
       <title>Espetáculo natalino no Recife ressalta elementos da cultura nordestina</title>
       <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:10:33 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina#1000</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina#1009</guid>
       <description>© Espetáculo natalino de Recife/Divulgação
 Sem Papai Noel, renas, culto à neve ou outros elementos da cultura estrangeira, o espetáculo
 Baile do Meni...</description>
@@ -49,7 +484,7 @@ Baile do Meni...</description>
       <excerpt:encoded>© Espetáculo natalino de Recife/Divulgação
 Sem Papai Noel, renas, culto à neve ou outros elementos da cultura estrangeira, o espetáculo
 Baile do Meni...</excerpt:encoded>
-      <wp:post_id>1000</wp:post_id>
+      <wp:post_id>1009</wp:post_id>
       <wp:post_date>2026-12-20 10:21:00</wp:post_date>
       <wp:post_date_gmt>2026-12-20 10:21:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-20 10:21:00</wp:post_modified>
@@ -70,439 +505,6 @@ Baile do Meni...</excerpt:encoded>
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
         <wp:meta_value>https://imagens.ebc.com.br/Uv2CvkPF6YgfqnMI0Vt0G5FIM3c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/espetaculo_natalino_de_recife01.jpg?itok=XwJJTLS4</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Presente de Natal: vencedores do Jabuti compartilham dicas de livros</title>
-      <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros#1001</guid>
-      <description>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. ...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/GOAeAx2yOSGP4rD2i3ZtWfkX8XA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc9413_1.jpg?itok=qJRdsTd5&quot; alt=&quot;Presente de Natal: vencedores do Jabuti compartilham dicas de livros&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. Com tantos títulos nas prateleiras e nas livrarias online, é difícil saber por onde começar e acertar na escolha para cada perfil de leitor.&lt;/p&gt;
-&lt;p&gt;convidou autores brasileiros vencedores do Prêmio Jabuti 2026 para abrir suas estantes e compartilhar suas indicações de leituras.&lt;/p&gt;
-&lt;p&gt;Se você está à procura de um presente ou quer iniciar uma nova e cativante leitura, descubra abaixo os motivos que levaram consagrados autores a sugerir essas obras comopreferidas.&lt;/p&gt;
-&lt;p&gt;Ganhador na categoria livro do ano com a obra&lt;/p&gt;
-&lt;p&gt;Trincheira tropical: a Segunda Guerra Mundial no Rio&lt;/p&gt;
-&lt;p&gt;Lacerda - Coração de tempestade Vol. 1&lt;/p&gt;
-&lt;p&gt;(1914-1955), de MárioMagalhães; e&lt;/p&gt;
-&lt;p&gt;Brizola Vol. 1 - Lobisomem contra o império&lt;/p&gt;
-&lt;p&gt;, de Karla Monteiro (ambos da Companhia das Letras).&lt;/p&gt;
-&lt;p&gt;“A vida de Lacerda e Brizola não cabe num livro, precisa de dois. Cada qual foi decisivo na política brasileira em duas épocas diferentes. Admiro Mário e Karla por terem se disposto a enfrentar aquelas feras e estou aqui babando à espera dos segundos volumes”, destacou Ruy Castro.&lt;/p&gt;
-&lt;p&gt;(Companhia das Letras), a escritora Eliana AlvesCruz, primeira mulher negra a vencer o Prêmio Jabuti na categoria romance literário, indica sua atual leitura:&lt;/p&gt;
-&lt;p&gt;(Bertrand Brasil), de Isabel Allende.&lt;/p&gt;
-&lt;p&gt;“Ela é uma autora importante para a América Latina e agora publicou este livro onde mistura memórias e reflexões sobre o próprio ato de escrever. Lembro do impacto que A casa dos espíritosteve para mim quando era jovem e está sendo interessante entender o processo de criação da autora”, contou Eliana que foi apresentadora do programa Trilha de Letras, da&lt;/p&gt;
-&lt;p&gt;Vencedor do Prêmio Sesc de Literatura 2025 e da categoria conto no 68º Prêmio Jabuti 2026 com o seu livro de estreia&lt;/p&gt;
-&lt;p&gt;(Editora Senac RJ), o escritor baiano radicado em São Paulo Abáz recomenda&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>Com a chegada das festas de fim de ano, os livros ganham espaço entre as opções de presentes para o Natal e para confraternizações de amigo secreto. ...</excerpt:encoded>
-      <wp:post_id>1001</wp:post_id>
-      <wp:post_date>2026-12-20 08:32:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-20 08:32:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-20 08:32:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-20 08:32:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/GOAeAx2yOSGP4rD2i3ZtWfkX8XA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc9413_1.jpg?itok=qJRdsTd5</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Conversa com o Autor encerra 2026 com especial poético na Rádio MEC</title>
-      <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec#1002</guid>
-      <description>© Fernando Frazão/Agência Brasil
-Um especial poético preparado como presente de fim de ano para os ouvintes marca o último episódioda temporada de 20...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/1vHKipqGhQcv6QlOLVKQm70jH4I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/02/_d6a0757.jpg?itok=BthU-CoU&quot; alt=&quot;Conversa com o Autor encerra 2026 com especial poético na Rádio MEC&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
-&lt;p&gt;Um especial poético preparado como presente de fim de ano para os ouvintes marca o último episódioda temporada de 2026 do&lt;/p&gt;
-&lt;p&gt;leva ao ar neste domingo (20), às 12h30, a apresentadora Katy Navarro comanda uma seleção de leituras para festejar o Natal, o Ano Novo e as 36 edições com autores e autoras brasileiras que passaram pelo programa ao longo do ano.&lt;/p&gt;
-&lt;p&gt;A homenagem ganha forma por meio de versos de grandes nomes da literatura nacional, como Mário Quintana, Cora Coralina, Graça Graúna, Márcia Kambeba, Conceição Evaristo, Solano Trindade, Manoel de Barros, Alice Ruiz e Ruth Rocha.&lt;/p&gt;
-&lt;p&gt;Partindo do olhar de que cada escritor enxerga a poesia sob suas próprias experiências com a linguagem, o tempo e o momento vivido, a edição evidencia o gênero como um encontro entre som, sentido, memória e emoção.&lt;/p&gt;
-&lt;p&gt;O roteiro percorre versos que abordam o feminino, a ancestralidade indígena, a negritude, a esperança, o amor, a saudade, a dor e o olhar da criança, tocando temas universais com sensibilidade.&lt;/p&gt;
-&lt;p&gt;Apresentado e produzido pela jornalista Katy Navarro, são quase 30 minutos de uma conversa que gira em torno dos lançamentos, títulos, curiosidades, processo criativo, sugestões de obras, leituras e as diversas narrativas literárias dos autores brasileiros. Em 2023, o programa completou uma década.&lt;/p&gt;
-&lt;p&gt;Os episódios da nova temporada também ficam disponíveis em formato de&lt;/p&gt;
-&lt;p&gt;no canal da emissora pública no YouTube&lt;/p&gt;
-&lt;p&gt;Conhecida de norte a sul do país como &quot;A Rádio de Música Clássica do Brasil&quot;, a&lt;/p&gt;
-&lt;p&gt;é consagrada pelo público por sua vocação direcionada à música de concerto. A tradicional estação dedica 80% de sua programação à música clássica e leva ao ar compositores brasileiros e internacionais de todos os tempos.&lt;/p&gt;
-&lt;p&gt;oferece aos ouvintes a experiência de acompanhar repertórios segmentados, composições originais e produções qualificadas. Ainda há espaço também para faixas de jazz e música popular brasileira, combinação que garante a conquista de novos públicos e agrada a audiência cativa.&lt;/p&gt;
-&lt;p&gt;Os ouvintes têm participação garantida e podem colaborar com sugestões para a programação da&lt;/p&gt;
-&lt;p&gt;. O público pode interagir pelas redes sociais e pelo WhatsApp. Para isso, basta que os interessados enviem mensagens de texto para o número (21) 99710-0537.&lt;/p&gt;
-&lt;p&gt;Entenda a relactação e como ela estimula a produção de leite humano&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Fernando Frazão/Agência Brasil
-Um especial poético preparado como presente de fim de ano para os ouvintes marca o último episódioda temporada de 20...</excerpt:encoded>
-      <wp:post_id>1002</wp:post_id>
-      <wp:post_date>2026-12-20 08:01:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-20 08:01:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-20 08:01:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-20 08:01:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/1vHKipqGhQcv6QlOLVKQm70jH4I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/02/_d6a0757.jpg?itok=BthU-CoU</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Setor produtivo elogia adiamento da reforma tributária pelo governo</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo#1003</guid>
-      <description>As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da ref...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv&quot; alt=&quot;Setor produtivo elogia adiamento da reforma tributária pelo governo&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo,&lt;/p&gt;
-&lt;p&gt;o Ministério da Fazenda informou que concordou em postergaro cronograma de implementação em 60 dias&lt;/p&gt;
-&lt;p&gt;“Um gesto responsável e de atenção às reivindicações do setor produtivo”, disseram em nota conjunta as confederações nacionais da Indústria (CNI), do Comércio de Bens, Serviços e Turismo (CNC), da Agricultura e Pecuária do Brasil (CNA) e do Transporte (CNT)&lt;/p&gt;
-&lt;p&gt;A medida foi tomada pelo governo após o Supremo Tribunal Federal (STF) ter rejeitado um pedido das mesmas confederações para que o início da reforma,previsto para 1º de janeiro de 2027, fosse adiado.&lt;/p&gt;
-&lt;p&gt;os ministros do STF mantiveram o cronograma original&lt;/p&gt;
-&lt;p&gt;para o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS).&lt;/p&gt;
-&lt;p&gt;o governo informou ter comunicado ao STF que concorda em deixar o início da cobrança dos novos tributos para 1º de março de 2027&lt;/p&gt;
-&lt;p&gt;. A transição completa para o novo modelo tributário deve ocorrer de forma progressiva até 2033.&lt;/p&gt;
-&lt;p&gt;“Na avaliação das confederações, a decisão contribui para mitigar riscos e evitar prejuízos às atividades produtivas já nos primeiros dias de 2027”, diz o texto publicado pelas entidades.&lt;/p&gt;
-&lt;p&gt;O comunicado acrescenta que “parte da cadeia produtiva não teve tempo suficiente para se preparar para o cumprimento das novas exigências fiscais”.&lt;/p&gt;
-&lt;p&gt;As confederações dizem que o ideal seria um adiamento por seis meses&lt;/p&gt;
-&lt;p&gt;, mas que o prazo de60 dias a mais “reduzriscos e permiteque mais empresas possam se ajustar ao cumprimento das novas obrigações tributárias”.&lt;/p&gt;
-&lt;p&gt;Em nota, o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e o Programa de Integração Social (PIS), aContribuição para o Financiamento da Seguridade Social (Cofins), o Imposto sobre Produtos Industrializados (IPI) e o IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027.&lt;/p&gt;
-&lt;p&gt;Ou seja, o acordo não suspende a exigibilidade de tributos antigos.&lt;/p&gt;
-&lt;p&gt;Caso o STF dê o aval ao acordo proposto pelo governo, fica adiada a cobrança da CBS, do IBS e do Imposto Seletivo, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da ref...</excerpt:encoded>
-      <wp:post_id>1003</wp:post_id>
-      <wp:post_date>2026-12-19 18:20:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 18:20:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 18:20:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 18:20:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Avião monomotor com propaganda cai no mar e piloto se salva no Rio</title>
-      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio#1004</guid>
-      <description>Um avião monomotorcaiu no marno início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul doRio de Janeiro. A aeronave voav...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/FtKpT0Q2JoOSEvu560d38axys_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/aviao_monomotor_de_propaganda_cai_no_mar_de_copacabana_e_piloto_se_salva_nadando.jpg?itok=oA1bQLKM&quot; alt=&quot;Avião monomotor com propaganda cai no mar e piloto se salva no Rio&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Um avião monomotorcaiu no marno início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul doRio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e frequentadores das praias.&lt;/p&gt;
-&lt;p&gt;O Corpo de Bombeiros informou que foi acionado pouco depois das 12hpara atender à ocorrência, que foinas proximidades da Praia do Diabo, no Arpoador.&lt;/p&gt;
-&lt;p&gt;Equipes do 3º GMAR e do 17º GBM, ambos de Copacabana, atuaram com recursos terrestres e marítimos.&lt;/p&gt;
-&lt;p&gt;O piloto, de 28 anos, estava sozinho na aeronave, pulou no mar esaiu nadando até as proximidades do Forte de Copacabana. Em seguida, recebeu atendimento dos bombeiros e foi liberado no local, sem ferimentos.&lt;/p&gt;
-&lt;p&gt;O avião foi resgatado do mar e trazido pelos bombeiros para a areia da Praia de Copacabana.&lt;/p&gt;
-&lt;p&gt;Entenda a relactação e como ela estimula a produção de leite humano&lt;/p&gt;
-&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;
-&lt;p&gt;Espetáculo natalino no Recife ressalta elementos da cultura nordestina&lt;/p&gt;
-&lt;p&gt;Presente de Natal: vencedores do Jabuti compartilham dicas de livros&lt;/p&gt;
-&lt;p&gt;Conversa com o Autor encerra 2026 com especial poético na Rádio MEC&lt;/p&gt;
-&lt;p&gt;Setor produtivo elogia adiamento da reforma tributária pelo governo&lt;/p&gt;
-&lt;p&gt;Avião monomotor com propaganda cai no mar e piloto se salva no Rio&lt;/p&gt;
-&lt;p&gt;Fachin cria colegiado com poder de suspender pagamento de precatórios&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>Um avião monomotorcaiu no marno início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul doRio de Janeiro. A aeronave voav...</excerpt:encoded>
-      <wp:post_id>1004</wp:post_id>
-      <wp:post_date>2026-12-19 18:06:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 18:06:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 18:06:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 18:06:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/FtKpT0Q2JoOSEvu560d38axys_g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/aviao_monomotor_de_propaganda_cai_no_mar_de_copacabana_e_piloto_se_salva_nadando.jpg?itok=oA1bQLKM</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Fachin cria colegiado com poder de suspender pagamento de precatórios</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios#1005</guid>
-      <description>© Rafa Neddermeyer/Agência Brasil
-O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, crio...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg&quot; alt=&quot;Fachin cria colegiado com poder de suspender pagamento de precatórios&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Rafa Neddermeyer/Agência Brasil&lt;/p&gt;
-&lt;p&gt;O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18)a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias a respeitodesses pagamentos.&lt;/p&gt;
-&lt;p&gt;o novo colegiado teráo poder para suspender a inclusão no orçamento ou o desembolso de um precatório, que sairá da fila cronológica dequitação&lt;/p&gt;
-&lt;p&gt;Isso pode ser feito se o relator do caso decidir abrir um incidente de conformidade, novo procedimento criado para apurar indícios de irregularidades em precatórios. A abertura do processo provoca a imediata suspensão do crédito, de acordo com&lt;/p&gt;
-&lt;p&gt;a resolução assinada por Fachin&lt;/p&gt;
-&lt;p&gt;Precatórios são dívidas de órgãos públicos reconhecidas em processos já concluídospela Justiça. Os credores são pessoas físicas e jurídicas que cobraram esses débitos nos tribunais e obtiveram decisões favoráveis definitivas.&lt;/p&gt;
-&lt;p&gt;A criação da câmara e do incidente de conformidade são determinações da&lt;/p&gt;
-&lt;p&gt;, que contém medidas de ajuste fiscal e foi promulgada na semana passada.&lt;/p&gt;
-&lt;p&gt;Pela justificativa apresentada ao Congresso,&lt;/p&gt;
-&lt;p&gt;a ideia do governo é que a fiscalização mais acirrada sobre os precatórios possa trazer uma economia de ao menos R$ 15 bilhões no ano que vem&lt;/p&gt;
-&lt;p&gt;, somente com o que deixaria de ser desembolsado.&lt;/p&gt;
-&lt;p&gt;Os órgãos públicos devedores poderão apresentar na Câmara de Conformidade reclamações sobre suspeitas envolvendo precatórios, incluindo indícios de fraude, irregularidade com a lei, erro material eerros na identificação do beneficiário.&lt;/p&gt;
-&lt;p&gt;Ouvidos o beneficiário e o órgão devedor, o relator poderá decidir se há embasamento o bastante para abrir o processo e verificar a conformidade do precatório.&lt;/p&gt;
-&lt;p&gt;A suspensão no pagamento perdura até que o processo tenha um desfecho na Câmara de Conformidade, que deverá votar sobre o caso após uma &quot;breve instrução&quot;&lt;/p&gt;
-&lt;p&gt;Fachin, comopresidente do CNJ, presidirátambém o novo colegiado, que conta com mais seis integrantes&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Rafa Neddermeyer/Agência Brasil
-O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, crio...</excerpt:encoded>
-      <wp:post_id>1005</wp:post_id>
-      <wp:post_date>2026-12-19 17:54:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 17:54:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 17:54:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 17:54:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Governo aceita aumentar período de testes da reforma tributária</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria#1006</guid>
-      <description>© Fernando Frazão/Agência Brasil
-O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas ...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/Ca9X2xV2_Vws-2ASRWzhLXmLvQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a9016.jpg?itok=Pgmo3HEP&quot; alt=&quot;Governo aceita aumentar período de testes da reforma tributária&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
-&lt;p&gt;O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária, marcado para1º de janeiro de 2027.&lt;/p&gt;
-&lt;p&gt;A decisão foi tomada em conjunto com a Advocacia-Geral da União e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS), representante dos estados.&lt;/p&gt;
-&lt;p&gt;Caso o acordo seja acolhido pelo STF, o período de testes da reforma será prorrogado em dois meses, até 1º de março de 2027.&lt;/p&gt;
-&lt;p&gt;A transição para o novo modelo tributário ocorrerá de forma progressiva até 2033.&lt;/p&gt;
-&lt;p&gt;A data deve marcar o iníciopleno da cobrança da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo&lt;/p&gt;
-&lt;p&gt;, o chamado imposto do pecado, que será aplicado no consumo ou produção de bens e serviços considerados nocivos à saúde ou ao meio ambiente.&lt;/p&gt;
-&lt;p&gt;A CBS substituirá o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins), contribuições federais; além de parte do Imposto sobre Produtos Industrializados (IPI).&lt;/p&gt;
-&lt;p&gt;Já o IBS substituirá gradualmente o Imposto sobre a Circulação de Mercadorias e Serviços (ICMS), estadual, e o Imposto sobre Serviços (ISS), municipal.&lt;/p&gt;
-&lt;p&gt;A cobrança efetivapoderá variar conforme o produto ou serviço, em razão das reduções e dos regimes diferenciados previstos na reforma tributária.&lt;/p&gt;
-&lt;p&gt;o Comitê Gestor do IBS disse que, havendo a homologação do acordo, os testes permanecerão nos meses de janeiro e fevereiro, e PIS, Cofins, IPI e IOF-Seguros seguirão em vigor até 28 de fevereiro de 2027&lt;/p&gt;
-&lt;p&gt;. Ou seja, o acordo não suspende a exigibilidade de tributos.&lt;/p&gt;
-&lt;p&gt;“Até que o acordo seja eventualmente aprovado pelo Supremo Tribunal Federal, permanece valendo o calendário de início da reforma em 1º de janeiro de 2027. As empresas, portanto, precisam continuar se preparando para essa data”, diz a nota do comitê.&lt;/p&gt;
-&lt;p&gt;Na hipótese de confirmação do acordo, a prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais. A União e o Comitê Gestor do IBS continuarão dando as bases para a adaptação.&lt;/p&gt;
-&lt;p&gt;“Além disso, o acordo reitera a posição já adotada pelo Fisco: em 2027, serão priorizadas a orientação e a regularização de inconsistências”, finaliza a nota.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Fernando Frazão/Agência Brasil
-O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas ...</excerpt:encoded>
-      <wp:post_id>1006</wp:post_id>
-      <wp:post_date>2026-12-19 17:26:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 17:26:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 17:26:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 17:26:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/Ca9X2xV2_Vws-2ASRWzhLXmLvQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a9016.jpg?itok=Pgmo3HEP</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Defesa Civil do Rio alerta para possível chuva forte na capital</title>
-      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital#1007</guid>
-      <description>© Fernando Frazão/Agência Brasil
-A Defesa Civil da cidade do Rio de Janeiro enviouna tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos,...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/0Z-ITwUmIwHjeG9oy1OSEdmx0BQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/temporalrj_1.jpg?itok=1VPH7zQa&quot; alt=&quot;Defesa Civil do Rio alerta para possível chuva forte na capital&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
-&lt;p&gt;A Defesa Civil da cidade do Rio de Janeiro enviouna tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense.&lt;/p&gt;
-&lt;p&gt;A recomendação também pede que a população evite áreas alagadas.&lt;/p&gt;
-&lt;p&gt;Em um sábado abafado, omunicípio do Rio de Janeiro teve o Nível 3 de Caloracionado às 13h, pelo Centro de Operações e Resiliência da prefeitura do Rio (COR-Rio).O patamarindica temperatura entre 36 graus Celsius (º C) e 40º C, com previsão de permanência ou aumentopor, pelo menos, três dias seguidos.&lt;/p&gt;
-&lt;p&gt;O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade.&lt;/p&gt;
-&lt;p&gt;Rajadas de vento moderado a forte podem ocorrer, com a possibilidade deserem pontualmente muito fortes no período da noite&lt;/p&gt;
-&lt;p&gt;No domingo (20), a previsão é de céu nublado a parcialmente nublado, com pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado. As temperaturas estarão elevadas, variando entre a mínima de 24º C e a máxima de 38º C.&lt;/p&gt;
-&lt;p&gt;A Defesa Civil de Petrópolis, na Região Serrana do estado Rio, também divulgou um alerta, às 13h deste sábado (19), para previsão de chuva moderada a ocasionalmente forte, com raios e rajadas de vento.&lt;/p&gt;
-&lt;p&gt;Não trafegar em áreas inundadas;&lt;/p&gt;
-&lt;p&gt;Ficar atento aos sinais de deslizamento.&lt;/p&gt;
-&lt;p&gt;Em caso de raios: desligar aparelhos elétricos, ficar longe de tomadas e não ficar em áreasdescampadas.&lt;/p&gt;
-&lt;p&gt;Em caso de rajadas de vento:evitaráreas abertas eficar longe de árvores,estruturas metálicas ou objetos soltos.&lt;/p&gt;
-&lt;p&gt;Números de emergência:199 (Defesa Civil) ou 193 (Corpo de Bombeiros).&lt;/p&gt;
-&lt;p&gt;Acompanhar os comunicados oficiais da Defesa Civil.&lt;/p&gt;
-&lt;p&gt;Entenda a relactação e como ela estimula a produção de leite humano&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Fernando Frazão/Agência Brasil
-A Defesa Civil da cidade do Rio de Janeiro enviouna tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos,...</excerpt:encoded>
-      <wp:post_id>1007</wp:post_id>
-      <wp:post_date>2026-12-19 17:05:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 17:05:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 17:05:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 17:05:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/0Z-ITwUmIwHjeG9oy1OSEdmx0BQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/temporalrj_1.jpg?itok=1VPH7zQa</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Brasil deve registrar menor número de casos de malária em 48 anos</title>
-      <link>https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos#1008</guid>
-      <description>O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Mal...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/6_Zdyp1jmnA5aqIJ3Tqja56ZL0U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/malaria_mosquito_anopheles260420212826.jpeg?itok=ntUnFHmo&quot; alt=&quot;Brasil deve registrar menor número de casos de malária em 48 anos&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos. O número indica a possibilidade de o país fechar o ano com menos de 100 mil notificações.&lt;/p&gt;
-&lt;p&gt;Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. Caso a tendência de redução continue, o Brasil poderá alcançar a eliminação da doença até 2035.&lt;/p&gt;
-&lt;p&gt;O Ministério da Saúde (MS) destaca que os resultados são fruto de um conjunto de iniciativas do Programa Nacional de Prevenção, Controle e Eliminação da Malária (PNCEM), desenvolvido em parceria com estados e municípios.&lt;/p&gt;
-&lt;p&gt;“Entre as principais ações estão a ampliação do acesso aos testes rápidos, a implementação da tafenoquina para adultos e da formulação pediátrica, o fortalecimento do diagnóstico oportuno, a busca ativa direcionada de casos e a qualificação dos profissionais de saúde”, informou o MS.&lt;/p&gt;
-&lt;p&gt;Os resultados também apontam avanços em áreas historicamente afetadas pela doença, como o Alto Rio Negro e o Distrito Sanitário Especial Indígena (DSEI) Yanomami. Os dados mostram uma redução de 34% dos casos entre a população indígena no período de 2023 a 2026, além de uma queda expressiva nos óbitos nesse grupo.&lt;/p&gt;
-&lt;p&gt;Para alcançar esse resultado, foi fundamental a parceria entre a Secretaria de Vigilância em Saúde e Ambiente (SVSA) e a Secretaria de Saúde Indígena (Sesai). A articulação envolveu o planejamento das atividades, a disponibilidade de medicamentos e insumos, a qualificação permanente dos profissionais e o aprimoramento do diagnóstico, respeitando as particularidades culturais e administrativas dos Distritos Sanitários Especiais Indígenas.&lt;/p&gt;
-&lt;p&gt;A pasta destaca que, apesar dos avanços, ainda existem muitos desafios para a eliminação da doença.&lt;/p&gt;
-&lt;p&gt;Entre os fatores que favorecem a transmissão estão a ocorrência de casos em áreas de garimpo, especialmente nas proximidades de territórios indígenas, as dificuldades de acesso a comunidades remotas, a mobilidade das populações e os efeitos das mudanças climáticas.&lt;/p&gt;
-&lt;p&gt;Segundo o Ministério, é necessário manter os resultados alcançados e ampliar a resposta à malária nos territórios onde a transmissão persiste para que o país consiga eliminar a doença até 2035.&lt;/p&gt;
-&lt;p&gt;Para o diretor do Departamento de Doenças Transmissíveis do ministério, Francisco Edilson, os resultados demonstram a importância da atuação conjunta e da continuidade das estratégias, especialmente nas regiões mais afetadas.&lt;/p&gt;
-&lt;p&gt;“Os resultados mostram um avanço importante na redução dos casos, mas não podemos baixar a guarda. A interrupção das ações pode favorecer o retorno da transmissão e comprometer todo o trabalho realizado até aqui”, afirmou.&lt;/p&gt;
-&lt;p&gt;Entenda a relactação e como ela estimula a produção de leite humano&lt;/p&gt;
-&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;
-&lt;p&gt;Espetáculo natalino no Recife ressalta elementos da cultura nordestina&lt;/p&gt;
-&lt;p&gt;Presente de Natal: vencedores do Jabuti compartilham dicas de livros&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos, segundo balanço apresentado durante a Reunião Nacional de Mal...</excerpt:encoded>
-      <wp:post_id>1008</wp:post_id>
-      <wp:post_date>2026-12-19 16:51:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 16:51:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 16:51:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 16:51:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/6_Zdyp1jmnA5aqIJ3Tqja56ZL0U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/malaria_mosquito_anopheles260420212826.jpeg?itok=ntUnFHmo</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí</title>
-      <link>https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai</link>
-      <pubDate>Sun, 20 Dec 2026 13:58:26 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai#1009</guid>
-      <description>© Frame Reuters/Proibida reprodução
-Pela nona vez nas últimas 12temporadas, o Brasil está no topo do surfe mundial.
-Na tarde deste sábado (19), Gabri...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/sB3s59PdAVzMaitgl8yYDOvRGVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/gabriel_medina_e_tetracampeao_mundial.jpg?itok=xAaNfGg7&quot; alt=&quot;Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Frame Reuters/Proibida reprodução&lt;/p&gt;
-&lt;p&gt;Pela nona vez nas últimas 12temporadas, o Brasil está no topo do surfe mundial.&lt;/p&gt;
-&lt;p&gt;Na tarde deste sábado (19), Gabriel Medinagarantiu matematicamente oquarto título mundial da carreirano Havaí, nosEstados Unidos&lt;/p&gt;
-&lt;p&gt;O brasileiro derrotou o australiano Ethan Ewing, pelas quartas de final da etapa de&lt;/p&gt;
-&lt;p&gt;se tornouo terceiro surfista com mais títulos da história&lt;/p&gt;
-&lt;p&gt;. Acima dele estãoMark Richards, com cinco, e Kelly Slater, com 11.&lt;/p&gt;
-&lt;p&gt;Medinafoi o primeiro brasileiro a vencer o Circuito Mundial de Surfe, em 2014, e foi campeão também em 2018, 2021 e2026. Depois dele, Adriano de Souza, Ítalo Ferreira, Filipe Toledoe Yago Dora também conquistaram o troféu.&lt;/p&gt;
-&lt;p&gt;O dia das finais no Havaí, programado para encerrar a etapa e a temporada, começou logo com a bateria de Medina, que sabia que uma vitória garantiria o título.&lt;/p&gt;
-&lt;p&gt;Contra Ewing, Medina conseguiu uma nota 7,83 logo em sua primeira onda. No entanto, num mar que não estava nas melhores condições, achar uma boa onda se mostrou uma tarefa difícil.&lt;/p&gt;
-&lt;p&gt;Ewing conseguiu a melhor nota da bateria (9,00), mas cada surfista só pontuou em três ondas, com Medina mantendo a liderança praticamente desde o começo, com vantagem de 12,50 contra 10,27, que acabou sendo a margem final.Ewing chegou ao minuto final precisando de 3,50 para vencer a bateria, pegou uma onda,mas não conseguiu a pontuação necessária.&lt;/p&gt;
-&lt;p&gt;Entenda a relactação e como ela estimula a produção de leite humano&lt;/p&gt;
-&lt;p&gt;Dados mostram que população quer reduzir tempo de uso do celular&lt;/p&gt;
-&lt;p&gt;Espetáculo natalino no Recife ressalta elementos da cultura nordestina&lt;/p&gt;
-&lt;p&gt;Presente de Natal: vencedores do Jabuti compartilham dicas de livros&lt;/p&gt;
-&lt;p&gt;Conversa com o Autor encerra 2026 com especial poético na Rádio MEC&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Frame Reuters/Proibida reprodução
-Pela nona vez nas últimas 12temporadas, o Brasil está no topo do surfe mundial.
-Na tarde deste sábado (19), Gabri...</excerpt:encoded>
-      <wp:post_id>1009</wp:post_id>
-      <wp:post_date>2026-12-19 16:49:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-19 16:49:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-19 16:49:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-19 16:49:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/sB3s59PdAVzMaitgl8yYDOvRGVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/gabriel_medina_e_tetracampeao_mundial.jpg?itok=xAaNfGg7</wp:meta_value>
       </wp:postmeta>
     </item>
   </channel>
