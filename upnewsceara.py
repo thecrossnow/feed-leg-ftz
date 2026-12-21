@@ -130,72 +130,128 @@ def clean_content(html_content):
 # BUSCA DA IMAGEM
 # ============================================================
 
-def get_image_url(post):
+def extract_image_from_content(raw_content):
     """
-    Tenta encontrar a imagem destacada usando _embedded.
-    Caso não encontre, tenta buscar diretamente pela API de mídia.
+    Procura imagens no HTML original da notícia, incluindo atributos
+    usados por WordPress e plugins de carregamento tardio (lazy loading).
+    """
+    if not raw_content:
+        return ""
+
+    img_tags = re.findall(
+        r"<img\b[^>]*>",
+        raw_content,
+        flags=re.IGNORECASE | re.DOTALL
+    )
+
+    preferred_attributes = [
+        "src", "data-src", "data-lazy-src",
+        "data-original", "data-large_image"
+    ]
+
+    for tag in img_tags:
+        for attribute in preferred_attributes:
+            match = re.search(
+                rf'\b{re.escape(attribute)}\s*=\s*["\']([^"\']+)["\']',
+                tag,
+                flags=re.IGNORECASE
+            )
+            if match:
+                image_url = html.unescape(match.group(1)).strip()
+                if image_url.startswith("//"):
+                    image_url = "https:" + image_url
+                if image_url.startswith(("https://", "http://")):
+                    return image_url
+
+        match = re.search(
+            r'\bsrcset\s*=\s*["\']([^"\']+)["\']',
+            tag,
+            flags=re.IGNORECASE
+        )
+        if match:
+            candidate = match.group(1).split(",")[0].strip().split(" ")[0]
+            image_url = html.unescape(candidate)
+            if image_url.startswith("//"):
+                image_url = "https:" + image_url
+            if image_url.startswith(("https://", "http://")):
+                return image_url
+
+    return ""
+
+
+def get_image_url(post, raw_content=""):
+    """
+    Ordem de recuperação:
+    1. Imagem destacada em _embedded.
+    2. API de mídia do WordPress.
+    3. Imagem encontrada no HTML do conteúdo.
+
+    Uma falha 401 na API de mídia não encerra a busca.
     """
 
-    # --------------------------------------------------------
     # 1. Tenta _embedded
-    # --------------------------------------------------------
-
     embedded = post.get("_embedded", {})
-
     featured_media = embedded.get("wp:featuredmedia", [])
 
     if featured_media:
         media = featured_media[0]
-
         source_url = media.get("source_url")
 
         if source_url:
+            print("   -> Imagem encontrada em _embedded")
             return source_url
 
-        # Alguns retornos podem ter source_url dentro de media_details
-        if media.get("media_details", {}).get("sizes"):
-            sizes = media["media_details"]["sizes"]
+        sizes = media.get("media_details", {}).get("sizes", {})
+        for size_name in ["large", "medium_large", "full"]:
+            if size_name in sizes:
+                image_url = sizes[size_name].get("source_url")
+                if image_url:
+                    print(f"   -> Imagem encontrada em _embedded ({size_name})")
+                    return image_url
 
-            for size_name in ["large", "medium_large", "full"]:
-                if size_name in sizes:
-                    url = sizes[size_name].get("source_url")
-                    if url:
-                        return url
-
-    # --------------------------------------------------------
-    # 2. Usa featured_media diretamente
-    # --------------------------------------------------------
-
+    # 2. Tenta a API de mídia
     media_id = post.get("featured_media")
 
-    if not media_id:
-        return ""
+    if media_id:
+        media_api = f"https://www.ce.gov.br/wp-json/wp/v2/media/{media_id}"
 
-    media_api = (
-        f"https://www.ce.gov.br/wp-json/wp/v2/media/{media_id}"
-    )
+        try:
+            req = urllib.request.Request(
+                media_api,
+                headers={
+                    "User-Agent": "Mozilla/5.0",
+                    "Accept": "application/json"
+                }
+            )
 
-    try:
-        req = urllib.request.Request(
-            media_api,
-            headers={
-                "User-Agent": "Mozilla/5.0"
-            }
-        )
+            with urllib.request.urlopen(req, timeout=30) as response:
+                media_data = json.loads(response.read())
 
-        with urllib.request.urlopen(req, timeout=30) as response:
-            media_data = json.loads(response.read())
+            source_url = media_data.get("source_url")
+            if source_url:
+                print("   -> Imagem encontrada pela API de mídia")
+                return source_url
 
-        source_url = media_data.get("source_url")
+            sizes = media_data.get("media_details", {}).get("sizes", {})
+            for size_name in ["large", "medium_large", "full"]:
+                if size_name in sizes:
+                    image_url = sizes[size_name].get("source_url")
+                    if image_url:
+                        print(f"   -> Imagem encontrada pela API de mídia ({size_name})")
+                        return image_url
 
-        if source_url:
-            return source_url
+        except Exception as e:
+            print(f"   Não foi possível buscar mídia {media_id}: {e}")
+            print("   -> Tentando recuperar imagem pelo HTML da notícia...")
 
-    except Exception as e:
-        print(
-            f"   Não foi possível buscar mídia {media_id}: {e}"
-        )
+    # 3. Tenta extrair imagem do HTML original
+    image_url = extract_image_from_content(raw_content)
 
+    if image_url:
+        print("   -> Imagem encontrada no conteúdo HTML")
+        return image_url
+
+    print("   -> Nenhuma imagem encontrada nas alternativas disponíveis")
     return ""
 
 
@@ -446,7 +502,7 @@ def generate_rss():
             # IMAGEM
             # ------------------------------------------------
 
-            image_url = get_image_url(post)
+            image_url = get_image_url(post, raw_content)
 
             if not image_url:
 
