@@ -4,7 +4,7 @@
     <title>Agência Brasil - Últimas Notícias</title>
     <link>https://agenciabrasil.ebc.com.br</link>
     <description>Notícias oficiais da Agência Brasil importadas automaticamente</description>
-    <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
+    <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
     <language>pt-BR</language>
     <wp:wxr_version>1.2</wp:wxr_version>
     <wp:base_site_url>https://agenciabrasil.ebc.com.br</wp:base_site_url>
@@ -22,11 +22,251 @@
       <wp:cat_name>Notícias</wp:cat_name>
     </wp:category>
     <item>
+      <title>Nigéria: tumulto mata 19 após boato sobre distribuição de comida</title>
+      <link>https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida</link>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida#1000</guid>
+      <description>Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma mu...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png&quot; alt=&quot;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal.&lt;/p&gt;
+&lt;p&gt;O porta-voz da polícia do estado de Cross River,Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade.&lt;/p&gt;
+&lt;p&gt;A polícia informou que moradores relataram que havia circulado a informação sobre distribuição de arroz, o que levou um grande número de pessoas a se reunir na expectativa de receber alimentos.&lt;/p&gt;
+&lt;p&gt;Mas Sunday Akata afirmou que não havia nenhuma distribuição de arroz ocorrendo, e que a polícia ainda não havia determinado o que provocou a confusão.&lt;/p&gt;
+&lt;p&gt;O porta-voz informou que um senador que havia organizado distribuições semelhantes no dia de Natal em anos anteriores estava sendo interrogado. A polícia ainda não determinou se ele havia planejado um evento este ano ou se os moradores simplesmente presumiram que haveria.&lt;/p&gt;
+&lt;p&gt;A polícia mobilizou agentes para controlar a multidão, que acabou sendo dispersada.O porta-vozafirmou que a situação estava calma, enquanto as investigações continuam para apurar as circunstâncias das mortes.&lt;/p&gt;
+&lt;p&gt;Onda de calor coloca 15 estados e DF em alerta vermelho&lt;/p&gt;
+&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;
+&lt;p&gt;Covid-19: nova variante já se espalhou para todas as regiões do Brasil&lt;/p&gt;
+&lt;p&gt;GDF cria estatal para administrar reestruturação do BRB&lt;/p&gt;
+&lt;p&gt;Brincar com as crianças pode ser o melhor presente, diz pesquisadora&lt;/p&gt;
+&lt;p&gt;Saiba regras para trocar e devolver compras de Natal em lojas&lt;/p&gt;
+&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma mu...</excerpt:encoded>
+      <wp:post_id>1000</wp:post_id>
+      <wp:post_date>2026-12-25 12:26:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-25 12:26:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-25 12:26:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-25 12:26:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Covid-19: nova variante já se espalhou para todas as regiões do Brasil</title>
+      <link>https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil</link>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil#1001</guid>
+      <description>Levantamento da Fiocruz, feitocom base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmiss...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/au9RXCffUSIBdvXKFxZivmaHFjA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8133.jpg?itok=0tFeE0jv&quot; alt=&quot;Covid-19: nova variante já se espalhou para todas as regiões do Brasil&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Levantamento da Fiocruz, feitocom base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país.&lt;/p&gt;
+&lt;p&gt;A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo todos os estados das regiões Sul, Sudeste e Centro-Oeste, Distrito Federal, Bahia, Sergipe, Paraíba, Pernambuco, Ceará e Rondônia.&lt;/p&gt;
+&lt;p&gt;A PJ.2.1 foi identificada pela primeira vez no Canadá em maio de 2026, chamando a atenção de especialistas por conta da presença de mutações no genoma do vírus e pela disseminação ampliada nas Américas, inicialmente no Canadá e nos Estados Unidos.&lt;/p&gt;
+&lt;p&gt;Além disso, análise do Instituto Oswaldo Cruz (IOC/Fiocruz) indica que essa se tornou a linhagem mais frequente entre as amostras do vírus da covid-19 sequenciadas no Brasil.&lt;/p&gt;
+&lt;p&gt;Conforme divulgou a Agência Fiocruz, de 15 de novembro a 12 de dezembro, entre 411 amostras analisadas no país, 273 apresentaram essa variante, ou seja, 66% do total. No mesmo período, linhagens da família XFG, que eram predominantes no país desde meados de 2025, responderam por 71 sequenciamentos, representando 17% do total.&lt;/p&gt;
+&lt;p&gt;“Vemos claramente a transição de linhagens do Sars-CoV-2 em circulação no país, com a variante PJ.2.1 superando as linhagens da família XFG a partir da última semana de outubro”, afirmou a virologista Paola Cristina Resende, pesquisadora do IOC/Fiocruz e integrante do Grupo Consultivo Técnico sobre Evolução de Vírus da OMS, em entrevista ao Portal Fiocruz.&lt;/p&gt;
+&lt;p&gt;Segundo a pesquisadora, o avanço da PJ.2.1 coincide com o período de aumento dos casos de covid-19 no Brasil. O mais recente Boletim InfoGripe da Fiocruz, desta quarta-feira (24)mostrou aumento de casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 no Sudeste, Sul, Centro-Oeste e em parte do Nordeste.&lt;/p&gt;
+&lt;p&gt;“A tendência de alta de casos de síndrome respiratória aguda grave por covid-19 vem sendo observada nos mesmos estados onde a PJ.2.1 foi detectada. No Norte, onde a variante foi identificada pontualmente em Rondônia, esse movimento não foi observado. Essa correlação não é suficiente para apontar a variante como a causadora do aumento da covid-19, mas sugere que ela pode estar contribuindo para esse cenário”, avaliou Paola.&lt;/p&gt;
+&lt;p&gt;Segundo a virologista, não há evidências de associação da variante PJ.2.1 com aumento da gravidade da doença e que as análises realizadas indicam que os testes de diagnóstico e vacinas atuais seguem eficazes.&lt;/p&gt;
+&lt;p&gt;“Ensaios em laboratório mostram maior facilidade de adesão e replicação dessa linhagem nas células e a coincidência do aumento de casos em diferentes países reforça a hipótese de maior transmissibilidade. Porém, ainda precisamos de estudos mais robustos para confirmar isso”, explicou.&lt;/p&gt;
+&lt;p&gt;Ela acrescenta que a disseminação da variante não é motivo para pânico e que não há expectativa de um cenário semelhante ao da pandemia. No entanto, ela reforçou a importância das medidas de prevenção, como lavar as mãos, usar máscaras e se vacinar.&lt;/p&gt;
+&lt;p&gt;*Com informações do Portal Fiocruz&lt;/p&gt;
+&lt;p&gt;Único Papai Noel negro dos shoppings do Rio emociona no Natal&lt;/p&gt;
+&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Levantamento da Fiocruz, feitocom base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmiss...</excerpt:encoded>
+      <wp:post_id>1001</wp:post_id>
+      <wp:post_date>2026-12-25 12:18:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-25 12:18:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-25 12:18:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-25 12:18:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/au9RXCffUSIBdvXKFxZivmaHFjA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8133.jpg?itok=0tFeE0jv</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>GDF cria estatal para administrar reestruturação do BRB</title>
+      <link>https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb</link>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb#1002</guid>
+      <description>© Rafa Neddermeyer/Agência Brasil
+A governadora do Distrito Federal, Celina Leão,
+que cria empresa responsável por reestruturar o Banco de Brasília (...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A&quot; alt=&quot;GDF cria estatal para administrar reestruturação do BRB&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Rafa Neddermeyer/Agência Brasil&lt;/p&gt;
+&lt;p&gt;A governadora do Distrito Federal, Celina Leão,&lt;/p&gt;
+&lt;p&gt;que cria empresa responsável por reestruturar o Banco de Brasília (BRB).&lt;/p&gt;
+&lt;p&gt;O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a&lt;/p&gt;
+&lt;p&gt;Sancionada nesta quarta-feira (24), a lei prevê que aempresa será responsável por administrar e liquidar obrigações relacionadas aos depósitos judiciais, administrativos e precatórios mantidos no BRB.&lt;/p&gt;
+&lt;p&gt;“Entre as atribuições previstas na legislação estão a administração, recuperação, renegociação e liquidação dos ativos transferidos, a cobrança de direitos, a execução de garantias e a adoção de medidas judiciais e extrajudiciais para recuperação de recursos”, explicou o governo do Distrito Federal, através de sua agência de notícias oficial.&lt;/p&gt;
+&lt;p&gt;Será uma empresa de caráter não financeiro, patrimônio próprio, autonomia administrativa e financeira, e atuação temporária. Após a liquidação de suas obrigações com o banco, será dissolvida e liquidada.&lt;/p&gt;
+&lt;p&gt;“Esse é o primeiro passo concreto de uma engenharia contábil inédita que traçamos para o banco. O nosso compromisso, desde o primeiro momento, foi salvar o BRB. Trabalhamos para construir uma solução que mantivesse o banco público, sob o controle do Governo do Distrito Federal, preservando os empregos e garantindo a segurança dos correntistas”, disse a governadora.&lt;/p&gt;
+&lt;p&gt;A possibilidade de privatizar o BRB (vendê-lo à iniciativa privada) ou federalizá-lo (entregá-lo à administração da União) chegou a ser cogitada pela governadora em&lt;/p&gt;
+&lt;p&gt;projetos encaminhados à Câmara Legislativa do DF&lt;/p&gt;
+&lt;p&gt;. Os servidores do BRB se mobilizaram contra os dois cenários.&lt;/p&gt;
+&lt;p&gt;Celina preferia a federalização, com a Caixa Econômica assumindo o controle do banco, mas a possibilidade foi descartada pelo ministro da Fazenda, Dario Durigan. “Quem causou o problema é que tem que lidar com a solução. O ônus do problema não pode ser nacionalizado pelo governo federal”, disse Durigan em 17 de dezembro.&lt;/p&gt;
+&lt;p&gt;O governo federal fechou as portas para a aquisição do BRB, mas ajudou na construção de um plano para salvá-lo.&lt;/p&gt;
+&lt;p&gt;que comprometem sua situação financeira e preservar a instituição como banco público sob controle do governo distrital.&lt;/p&gt;
+&lt;p&gt;A principal medida consiste em separar do patrimônio do banco um conjunto de obrigações estimado em R$ 24 bilhões, relacionado principalmente aos depósitos judiciais de tribunais e aos passivos decorrentes das operações com o Banco Master.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Rafa Neddermeyer/Agência Brasil
+A governadora do Distrito Federal, Celina Leão,
+que cria empresa responsável por reestruturar o Banco de Brasília (...</excerpt:encoded>
+      <wp:post_id>1002</wp:post_id>
+      <wp:post_date>2026-12-25 12:01:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-25 12:01:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-25 12:01:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-25 12:01:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Brincar com as crianças pode ser o melhor presente, diz pesquisadora</title>
+      <link>https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora</link>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora#1003</guid>
+      <description>Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por que...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/lhZQ9ArX9Pe2q5KhVik_6XDvHw4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/brincadeiras_de_criancas_3_0.jpeg?itok=Tzvo3-1W&quot; alt=&quot;Brincar com as crianças pode ser o melhor presente, diz pesquisadora&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por quem vive a pureza da infância em plena liberdade do tempo. O alerta é feito pela pesquisadora Águeda Barreto, especialista em proteção digital de crianças e adolescentes da organização não-governamental ChildFund Brasil.&lt;/p&gt;
+&lt;p&gt;Os pequenospodem estar no aguardo do presente de Natal, mas querem mesmo que alguém brinque junto.&lt;/p&gt;
+&lt;p&gt;“Brincar é coisa muito séria. O melhor presente de Natal é o tempo que a família consegue disponibilizar para estar com a criança”, dizÁgueda Barreto.&lt;/p&gt;
+&lt;p&gt;É “sério”, segundo ela, porque requer conscientização dos adultos e políticas públicas que garantam o que está previsto na&lt;/p&gt;
+&lt;p&gt;. A legislação instituiu a parentalidade positiva e o “direito ao brincar” como estratégias de prevenção à violência contra crianças.&lt;/p&gt;
+&lt;p&gt;Águeda Barreto explica que a ONG ChildFund iniciou mais uma temporada de campanha para que os adultos encontrem um caminho para se divertir na companhia dos pequenos e assim fortalecer os vínculos familiares.&lt;/p&gt;
+&lt;p&gt;A pesquisadora acrescenta que, diante das desigualdades históricas brasileiras, é preciso compreender que a valorização do brincar não deve se transformar em mais uma cobrança para as famílias.&lt;/p&gt;
+&lt;p&gt;“No Brasil, as mães solo, por exemplo, têm muitas responsabilidades nos ombros. Às vezes contar uma história antes de dormir pode ser oportunidade muito valiosa”.&lt;/p&gt;
+&lt;p&gt;Águeda Barreto pondera que a conscientização dos adultos deve passar por políticas públicas que garantam espaços públicos seguros para brincadeira de crianças, creches de qualidade e equipamentos que garantam a diversão.&lt;/p&gt;
+&lt;p&gt;A novidade do início da escala 5x2 é um exemplo de legislação que garante mais condições das famílias brincarem. “O direito ao brincar nos planos e políticas municipais de infância deve estar no orçamento público”, diz.&lt;/p&gt;
+&lt;p&gt;AChildFundcriou o projeto Casinha de Culturahá 30 anos. São 40 espaços culturais para apoiar mais de 200 comunidades e que é frequentada por mais de nove mil pessoas. São espaços onde as famílias podem deixar as crianças e que funcionam em contraturno escolar.&lt;/p&gt;
+&lt;p&gt;Nesses espaços, nada de celular ou outras telas, mas sim boneca de pano, objetos de pintura, brincadeira de amarelinha, queimada, peão e brinquedos com materiais recicláveis. “As que já sabem ler têm um adulto fazendo contação de histórias juntos”.&lt;/p&gt;
+&lt;p&gt;Onda de calor coloca 15 estados e DF em alerta vermelho&lt;/p&gt;
+&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Crianças de férias, mas sozinhas. Em tédio ou ansiosas diante de telas. Essas imagens não combinam com o período que deveria ser tão esperado por que...</excerpt:encoded>
+      <wp:post_id>1003</wp:post_id>
+      <wp:post_date>2026-12-25 11:01:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-25 11:01:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-25 11:01:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-25 11:01:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/lhZQ9ArX9Pe2q5KhVik_6XDvHw4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/brincadeiras_de_criancas_3_0.jpeg?itok=Tzvo3-1W</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Saiba regras para trocar e devolver compras de Natal em lojas</title>
+      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas</link>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas#1004</guid>
+      <description>© Fernando Frazão/Agência Brasil
+O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Par...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/xcT3wpiOvi7X1hVUQSHi-ind3YY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/comercioe_rj_ffraz_05072110194.jpg?itok=ZznVsLTd&quot; alt=&quot;Saiba regras para trocar e devolver compras de Natal em lojas&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
+&lt;p&gt;O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Para evitar transtornos e surpresas, é necessário estar atento às regras do Código de Defesa do Consumidor (CDC), que variam conforme o motivo da devolução e o local da compra.&lt;/p&gt;
+&lt;p&gt;O consumidor também deve guardar a nota fiscal, recibos, termos de garantia e manter a etiqueta do produto intacta.&lt;/p&gt;
+&lt;p&gt;Em casos de defeitos aparentes, as regras são as mesmas para vendas online e em lojas físicas.&lt;/p&gt;
+&lt;p&gt;Nas compras de bens duráveis, comoeletrodomésticos, o consumidor tem o prazo de 90 dias para comunicar a falha ao vendedor.&lt;/p&gt;
+&lt;p&gt;Para bens não duráveis, como cosméticos, o prazo é de 30 dias.&lt;/p&gt;
+&lt;p&gt;Caso o problema não seja solucionado dentro de 30 dias após a reclamação, o consumidor tem direito à troca, à devolução do valor ou ao abatimento do preço.&lt;/p&gt;
+&lt;p&gt;Para produtos considerados essenciais, é possível exigir troca, devolução ou abatimento do preço em outra compraimediatamente, sem aguardar o período de conserto do fornecedor.&lt;/p&gt;
+&lt;p&gt;Esse direito também é válido se o ajuste na mercadoria mudar as suas características originais.&lt;/p&gt;
+&lt;p&gt;Para as compras feitas em lojas físicas, o CDC indica que os estabelecimentos não são obrigados a realizar trocas baseadas no arrependimento ou no gosto dos clientes.&lt;/p&gt;
+&lt;p&gt;Nesses casos, que envolvem tamanhos ou cores de roupas, por exemplo, cada empresadetermina sua política de trocas.&lt;/p&gt;
+&lt;p&gt;É obrigação da loja, no entanto,informar com clareza suas próprias regras econdições, como prazo ou necessidade de nota fiscal.&lt;/p&gt;
+&lt;p&gt;Compra online pode ser devolvida?&lt;/p&gt;
+&lt;p&gt;Em compras online ou fora do estabelecimento comercial, como por telefone, o consumidor tem direito à devolução com reembolso dentro de uma semana após a entrega. E o vendedor deve arcar com os custos de frete e postagem&lt;/p&gt;
+&lt;p&gt;O secretário de Estado de Defesa do Consumidor do Rio de Janeiro, Rogério Pimenta, explica por que existe diferença entre trocas nas lojas físicas e online.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Fernando Frazão/Agência Brasil
+O dia 26 de dezembro é marcado pelo retorno de muitos consumidores às lojas para a troca dos presentes de Natal. Par...</excerpt:encoded>
+      <wp:post_id>1004</wp:post_id>
+      <wp:post_date>2026-12-25 10:19:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-25 10:19:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-25 10:19:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-25 10:19:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/xcT3wpiOvi7X1hVUQSHi-ind3YY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/comercioe_rj_ffraz_05072110194.jpg?itok=ZznVsLTd</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
       <title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</title>
       <link>https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets#1000</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets#1005</guid>
       <description>Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidenteLuiz Inácio Lula da Silvafez um balanço do seu mandato...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r&quot; alt=&quot;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidenteLuiz Inácio Lula da Silvafez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez.&lt;/p&gt;
@@ -45,7 +285,7 @@
 &lt;p&gt;Lula classificoucomo um &quot;feito extraordinário&quot; a geração de mais de 10 milhões de vagas de trabalho nos últimos quatro anos. O desafio agora, segundo ele, é melhorar a qualidade do emprego por meio da educação.&lt;/p&gt;
 &lt;p&gt;&quot;Reduzimos a evasão escolar com o Pé-de-Meia, que nos próximos anos vamos estender para toda a rede pública de ensino médio, além de universalizar o ensino em tempo integral&quot;, afirmou.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidenteLuiz Inácio Lula da Silvafez um balanço do seu mandato...</excerpt:encoded>
-      <wp:post_id>1000</wp:post_id>
+      <wp:post_id>1005</wp:post_id>
       <wp:post_date>2026-12-24 21:25:00</wp:post_date>
       <wp:post_date_gmt>2026-12-24 21:25:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-24 21:25:00</wp:post_modified>
@@ -71,9 +311,9 @@
     <item>
       <title>Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos</title>
       <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos#1001</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos#1006</guid>
       <description>O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas ...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u&quot; alt=&quot;Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário.&lt;/p&gt;
@@ -84,10 +324,15 @@
 &lt;p&gt;A Gol informou que as condições meteorológicas adversas, registradas na noite de quarta-feira, causaram impacto emsuas operações, resultando em voos cancelados e alternados, o que fez com que alguns passageiros perdessem suas conexões&lt;/p&gt;
 &lt;p&gt;&quot;A companhia criou voos extras para atender parte dos clientes afetados e segue atuando para minimizar os impactos, com a reacomodação dos passageiros,conforme a disponibilidade de voos próprios e das congêneres. Todas as ações em relação aos voos impactados foram tomadas com foco na segurança, valor número umda GOL&quot;, afirmou emnota.&lt;/p&gt;
 &lt;p&gt;Segundo a concessionária GRU Airport, a previsão é de que no período de Natalcirculem pelo aeroporto 833 mil passageiros, sendo 528 mil em voos domésticos e 305 mil em internacionais.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
-&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;Único Papai Noel negro dos shoppings do Rio emociona no Natal&lt;/p&gt;
+&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;
+&lt;p&gt;Covid-19: nova variante já se espalhou para todas as regiões do Brasil&lt;/p&gt;
+&lt;p&gt;GDF cria estatal para administrar reestruturação do BRB&lt;/p&gt;
+&lt;p&gt;Brincar com as crianças pode ser o melhor presente, diz pesquisadora&lt;/p&gt;
+&lt;p&gt;Saiba regras para trocar e devolver compras de Natal em lojas&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas ...</excerpt:encoded>
-      <wp:post_id>1001</wp:post_id>
+      <wp:post_id>1006</wp:post_id>
       <wp:post_date>2026-12-24 18:05:00</wp:post_date>
       <wp:post_date_gmt>2026-12-24 18:05:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-24 18:05:00</wp:post_modified>
@@ -113,9 +358,9 @@
     <item>
       <title>Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC</title>
       <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c#1002</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c#1007</guid>
       <description>A cidade de São Paulo registrounesta quinta-feira (24) a temperaturamais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual.
 ...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/yPa08CkY69mStY0Wv_8pLk2qsxQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/27/pint9944.jpg?itok=35hEi19S&quot; alt=&quot;Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
@@ -125,17 +370,17 @@
 &lt;p&gt;Mirante do Santana, aliás, tinha registrado a temperatura mais alta de 2025: 37,2ᵒC, em 28 de dezembro daquele ano.&lt;/p&gt;
 &lt;p&gt;Em diferentes regiões paulistas, a&lt;/p&gt;
 &lt;p&gt;previsão é de chuvas no fim desta quintadevido à combinação do aquecimento ao longo do dia com a elevada umidade na atmosfera.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
+&lt;p&gt;Único Papai Noel negro dos shoppings do Rio emociona no Natal&lt;/p&gt;
 &lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
-&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;
-&lt;p&gt;Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC&lt;/p&gt;
-&lt;p&gt;PGR pede que Fachin reassuma relatoria do caso Master&lt;/p&gt;
-&lt;p&gt;Governo divulga datas de pagamento do Bolsa Família 2027; confira&lt;/p&gt;
-&lt;p&gt;Mais 57 condenados pelos atos golpistas têm pena reduzida&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;
+&lt;p&gt;Covid-19: nova variante já se espalhou para todas as regiões do Brasil&lt;/p&gt;
+&lt;p&gt;GDF cria estatal para administrar reestruturação do BRB&lt;/p&gt;
+&lt;p&gt;Brincar com as crianças pode ser o melhor presente, diz pesquisadora&lt;/p&gt;
+&lt;p&gt;Saiba regras para trocar e devolver compras de Natal em lojas&lt;/p&gt;
+&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>A cidade de São Paulo registrounesta quinta-feira (24) a temperaturamais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual.
 ...</excerpt:encoded>
-      <wp:post_id>1002</wp:post_id>
+      <wp:post_id>1007</wp:post_id>
       <wp:post_date>2026-12-24 17:57:00</wp:post_date>
       <wp:post_date_gmt>2026-12-24 17:57:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-24 17:57:00</wp:post_modified>
@@ -161,9 +406,9 @@
     <item>
       <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
       <link>https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master#1003</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master#1008</guid>
       <description>O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/l610bzbYOeJw0_H8LndxFre0Lik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/09/54973808259_d312564208_o.jpg?itok=txt0VMqf&quot; alt=&quot;PGR pede que Fachin reassuma relatoria do caso Master&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão de todas as investigações relacionadas ao caso Master.&lt;/p&gt;
@@ -178,11 +423,11 @@
 &lt;p&gt;Ou que, caso os demais ministros rejeitem a proposta, seja sorteado um novo relator, excluindo do sorteio Alexandre de Moraes, André Mendonça, Dias Toffoli e Kassio Nunes Marques – cujos nomes Gonet não cita na petição.&lt;/p&gt;
 &lt;p&gt;O procurador afirma ainda que seria prejudicial para o Poder Judiciário e para os próprios investigados, que têm direito à presunção de inocência, se um processo longo e complexo acabasse anulado por vício formal diante de suspeitas de parcialidade do julgador.&lt;/p&gt;
 &lt;p&gt;“A Corte tem diante de si um muito rumoroso procedimento, com investigados presos, e que tem por objeto indícios de fraudes na casa das dezenas de bilhões de reais. Não se há de correr risco quanto ao modo como deve ser conduzido”, finaliza o procurador-geral.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
+&lt;p&gt;Onda de calor coloca 15 estados e DF em alerta vermelho&lt;/p&gt;
 &lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
-&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão...</excerpt:encoded>
-      <wp:post_id>1003</wp:post_id>
+      <wp:post_id>1008</wp:post_id>
       <wp:post_date>2026-12-24 17:50:00</wp:post_date>
       <wp:post_date_gmt>2026-12-24 17:50:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-24 17:50:00</wp:post_modified>
@@ -208,9 +453,9 @@
     <item>
       <title>Governo divulga datas de pagamento do Bolsa Família 2027; confira</title>
       <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 16:57:45 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas#1004</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas#1009</guid>
       <description>Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/5C5tIWKwLzqG6fBZvP8Z4ZkOzn4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/02/53627965394_380dd5f870_o.jpg?itok=Ezd0K5wE&quot; alt=&quot;Governo divulga datas de pagamento do Bolsa Família 2027; confira&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis.&lt;/p&gt;
@@ -219,16 +464,16 @@
 &lt;p&gt;De acordo com o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), a concentração dos pagamentos em quatro dias úteis tem como objetivo agilizar a disponibilização dos recursos, permitindo que as famílias tenham acesso ao benefício em um intervalo menor de tempo para atender às suas necessidades.&lt;/p&gt;
 &lt;p&gt;Veja o calendário de 2027, conforme o final do NIS:&lt;/p&gt;
 &lt;p&gt;Janeiro e fevereiro — período de transição&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
+&lt;p&gt;Onda de calor coloca 15 estados e DF em alerta vermelho&lt;/p&gt;
 &lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
-&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;
-&lt;p&gt;Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC&lt;/p&gt;
-&lt;p&gt;PGR pede que Fachin reassuma relatoria do caso Master&lt;/p&gt;
-&lt;p&gt;Governo divulga datas de pagamento do Bolsa Família 2027; confira&lt;/p&gt;
-&lt;p&gt;Mais 57 condenados pelos atos golpistas têm pena reduzida&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+&lt;p&gt;Nigéria: tumulto mata 19 após boato sobre distribuição de comida&lt;/p&gt;
+&lt;p&gt;Covid-19: nova variante já se espalhou para todas as regiões do Brasil&lt;/p&gt;
+&lt;p&gt;GDF cria estatal para administrar reestruturação do BRB&lt;/p&gt;
+&lt;p&gt;Brincar com as crianças pode ser o melhor presente, diz pesquisadora&lt;/p&gt;
+&lt;p&gt;Saiba regras para trocar e devolver compras de Natal em lojas&lt;/p&gt;
+&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram...</excerpt:encoded>
-      <wp:post_id>1004</wp:post_id>
+      <wp:post_id>1009</wp:post_id>
       <wp:post_date>2026-12-24 17:38:00</wp:post_date>
       <wp:post_date_gmt>2026-12-24 17:38:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-24 17:38:00</wp:post_modified>
@@ -249,248 +494,6 @@
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
         <wp:meta_value>https://imagens.ebc.com.br/5C5tIWKwLzqG6fBZvP8Z4ZkOzn4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/02/53627965394_380dd5f870_o.jpg?itok=Ezd0K5wE</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Mais 57 condenados pelos atos golpistas têm pena reduzida</title>
-      <link>https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida#1005</guid>
-      <description>© Marcello Casal JrAgência Brasil
-O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nestaquinta-feira (24), as penas de mai...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/-16nGZpchrAn5nuOOp88c1ymj4M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf_1908200973.jpg?itok=FIGJWHNl&quot; alt=&quot;Mais 57 condenados pelos atos golpistas têm pena reduzida&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Marcello Casal JrAgência Brasil&lt;/p&gt;
-&lt;p&gt;O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nestaquinta-feira (24), as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023.&lt;/p&gt;
-&lt;p&gt;Como relator das execuções penais, Moraes já revisou um total de 337 penas dos condenados pela invasão e depredação das sedes dos Três Poderes, em Brasília.&lt;/p&gt;
-&lt;p&gt;De acordo com nota divulgada pelo STF, as revisões priorizam as pessoas que estão presas e condenadas a penas menores. As novas publicações foram disponibilizadas no&lt;/p&gt;
-&lt;p&gt;O novo cálculo tem por base os critérios definidos no julgamento que validou a&lt;/p&gt;
-&lt;p&gt;,no qual prevaleceu o voto do relator, o ministro Alexandre deMoraes.&lt;/p&gt;
-&lt;p&gt;Ele aprovou parcialmente a tese de reunir as penas de diferentes crimes, derivados do mesmo ato, na punição do crime mais grave.&lt;/p&gt;
-&lt;p&gt;A soma da pena permanece apenas nos casos de crimesderivados de atos diferentes, garantindo assim que não haja a configuração de uma anistia, proibida pela Constituição Federal, em atos contra o Estado Democrático de Direito.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
-&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
-&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;
-&lt;p&gt;Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC&lt;/p&gt;
-&lt;p&gt;PGR pede que Fachin reassuma relatoria do caso Master&lt;/p&gt;
-&lt;p&gt;Governo divulga datas de pagamento do Bolsa Família 2027; confira&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Marcello Casal JrAgência Brasil
-O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nestaquinta-feira (24), as penas de mai...</excerpt:encoded>
-      <wp:post_id>1005</wp:post_id>
-      <wp:post_date>2026-12-24 17:32:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-24 17:32:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-24 17:32:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-24 17:32:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/-16nGZpchrAn5nuOOp88c1ymj4M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf_1908200973.jpg?itok=FIGJWHNl</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Plataforma P-79 atinge topo de produção diária de 180 mil barris</title>
-      <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris#1006</guid>
-      <description>© Stéferson Faria / Agência Petrobras
-A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, ne...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/ER1uaFjyIAiFTeEvaUUJJ7PhQmk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/conteudo1362.jpg?itok=rlFbnhKx&quot; alt=&quot;Plataforma P-79 atinge topo de produção diária de 180 mil barris&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Stéferson Faria / Agência Petrobras&lt;/p&gt;
-&lt;p&gt;A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal.&lt;/p&gt;
-&lt;p&gt;O topo de produção foi obtido com a entrada em operação do quarto poço produtor, dois meses antes do prazo previsto inicialmente.&lt;/p&gt;
-&lt;p&gt;A capacidade nominal de produção, no entanto, pode ser superada, como aconteceu com a P-78, também localizada em Búzios, em 30 de novembro.&lt;/p&gt;
-&lt;p&gt;Na ocasião, foi registrada pela P-78 a produção de 212 mil barris, 32 mil a mais do que sua capacidade nominal, que é a mesma da P-79 (180 mil).&lt;/p&gt;
-&lt;p&gt;O campo de Búzios, descoberto em 2010, é o maior do país, tanto em reservas quanto em volume de produção.&lt;/p&gt;
-&lt;p&gt;A P-79 foi a oitava e mais recente plataforma a entrar em operação na área.&lt;/p&gt;
-&lt;p&gt;Outras duas plataformas devem começar a produção em 2027: a P-80, que chegou este mês, e a P-82, que está a caminho do Brasil. Há ainda mais duas unidades previstas, a P-83, que está em construção, e a Búzios 12, que está em licitação.&lt;/p&gt;
-&lt;p&gt;Há dez dias, o campo bateu o recorde de produção, registrando a marca de 1,3 milhão de barris diários.&lt;/p&gt;
-&lt;p&gt;Búzios é operado por um consórcio que tem a Petrobras como operadora e as chinesas CNOOC e CNODC, como parceiras. A PPSA é parceira do campo, como estatal gestora dos contratos de partilha da produção.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
-&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
-&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;
-&lt;p&gt;Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Stéferson Faria / Agência Petrobras
-A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, ne...</excerpt:encoded>
-      <wp:post_id>1006</wp:post_id>
-      <wp:post_date>2026-12-24 17:17:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-24 17:17:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-24 17:17:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-24 17:17:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/ER1uaFjyIAiFTeEvaUUJJ7PhQmk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/conteudo1362.jpg?itok=rlFbnhKx</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Santarém volta a registrar fumaça e baixa qualidade do ar</title>
-      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar#1007</guid>
-      <description>A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/u9k7xC39Ne1j2ekqjKsUN5nzrdI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/santarem-pa-encoberta-por-densa-camada-de-fumaca-1796138468612_v2_900x506.png_copy.jpg?itok=22UsfzVU&quot; alt=&quot;Santarém volta a registrar fumaça e baixa qualidade do ar&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos&lt;/p&gt;
-&lt;p&gt;recorrentes nos últimos meses na região.&lt;/p&gt;
-&lt;p&gt;De acordo com o painel de acompanhamento da qualidade do ar da Universidade Federal do Oeste do Pará (Ufopa),&lt;/p&gt;
-&lt;p&gt;, durante a maior parte do dia a cidade manteve o nível roxo na escala de classificação, equivalente a muito prejudicial à saúde.&lt;/p&gt;
-&lt;p&gt;A concentração média de partículas poluentes no ar é de 212 microgramas por metro cúbico ao longo do dia.&lt;/p&gt;
-&lt;p&gt;De acordo com as informações disponíveis no sistema, essa condição indica sério risco de manifestações respiratórias e cardiovasculares agudas em toda a população, especialmente em grupos sensíveis e vulneráveis.&lt;/p&gt;
-&lt;p&gt;No último dia 14, a Secretaria Municipal de Saúdedisponibilizou um canal de atendimento às pessoas afetadas pela fumaça, com funcionamento das 8h às 20h, pelo WhatsApp (93) 99155-0192.&lt;/p&gt;
-&lt;p&gt;Para acessar, é necessário enviar uma mensagem com o relato dos sintomas e informar a localização da pessoa afetada. De acordo com as informações divulgadas pelo órgão, a equipe de atendimento avalia o caso e faz o encaminhamento necessário.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
-&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;
-&lt;p&gt;Em pronunciamento, Lula celebra fim da escala 6x1 e das bets&lt;/p&gt;
-&lt;p&gt;Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC&lt;/p&gt;
-&lt;p&gt;PGR pede que Fachin reassuma relatoria do caso Master&lt;/p&gt;
-&lt;p&gt;Governo divulga datas de pagamento do Bolsa Família 2027; confira&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos...</excerpt:encoded>
-      <wp:post_id>1007</wp:post_id>
-      <wp:post_date>2026-12-24 17:00:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-24 17:00:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-24 17:00:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-24 17:00:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/u9k7xC39Ne1j2ekqjKsUN5nzrdI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/santarem-pa-encoberta-por-densa-camada-de-fumaca-1796138468612_v2_900x506.png_copy.jpg?itok=22UsfzVU</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Ondas de calor são desastres silenciosos, alerta pesquisadora</title>
-      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora#1008</guid>
-      <description>© Fernando Frazão/Agência Brasil
-Longe da praia, o vendedor ambulante Selmir Cerqueirasente no corpo os efeitos da
-extremo que atinge o Rio de Janeir...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/-wWqSimuuxjRlfXHeNgMhxh1tuY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017563_0.jpg?itok=GLoUSKiI&quot; alt=&quot;Ondas de calor são desastres silenciosos, alerta pesquisadora&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
-&lt;p&gt;Longe da praia, o vendedor ambulante Selmir Cerqueirasente no corpo os efeitos da&lt;/p&gt;
-&lt;p&gt;extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24).&lt;/p&gt;
-&lt;p&gt;Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.&lt;/p&gt;
-&lt;p&gt;“Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à&lt;/p&gt;
-&lt;p&gt;Outro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito.&lt;/p&gt;
-&lt;p&gt;Para ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz.&lt;/p&gt;
-&lt;p&gt;Se Selmir conseguiu improvisar uma sombra, essa não foi a solução para Evelyn Raquel da Silva.&lt;/p&gt;
-&lt;p&gt;Depois do trabalho e na tentativa de comprar um presente de última hora, teve que enfrentar uma caminhada sob sol forte na Avenida Presidente Vargas, uma das principais da região.&lt;/p&gt;
-&lt;p&gt;“Está insuportável”, diz, repetidamente, enquanto usa um leque para tentar atenuar a sensação de abafamento.&lt;/p&gt;
-&lt;p&gt;Na mesma avenida, Luís Augusto de Oliveira Maciel, que vive há cerca de dez anos em situação de rua, procura um espaço sombreado sob algumas árvores&lt;/p&gt;
-&lt;p&gt;. Ao lado dele, a garrafa de plástico reserva a água potável que conseguiu em um posto de combustíveis.&lt;/p&gt;
-&lt;p&gt;“Tem que estar sempre procurando uma sombra e procurando tomar líquido”, resume.&lt;/p&gt;
-&lt;p&gt;Desde as 17h35 dequarta-feira (23), a cidade do Rio de Janeiro está no&lt;/p&gt;
-&lt;p&gt;, o maior da escala. É a primeira vez que o município chegou a essa condição desde que o protocolo foi criado, em 2024.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Fernando Frazão/Agência Brasil
-Longe da praia, o vendedor ambulante Selmir Cerqueirasente no corpo os efeitos da
-extremo que atinge o Rio de Janeir...</excerpt:encoded>
-      <wp:post_id>1008</wp:post_id>
-      <wp:post_date>2026-12-24 16:16:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-24 16:16:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-24 16:16:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-24 16:16:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/-wWqSimuuxjRlfXHeNgMhxh1tuY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017563_0.jpg?itok=GLoUSKiI</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo</title>
-      <link>https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo</link>
-      <pubDate>Fri, 25 Dec 2026 09:44:22 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo#1009</guid>
-      <description>© Valter Campanato/Agência Brasil
-A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alve...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_&quot; alt=&quot;Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;© Valter Campanato/Agência Brasil&lt;/p&gt;
-&lt;p&gt;A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda.&lt;/p&gt;
-&lt;p&gt;Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerência-Geral de Inspeção e Fiscalização Sanitária, publicadas no&lt;/p&gt;
-&lt;p&gt;, a Anvisa proíbe a fabricação, a distribuição, a comercialização, a propaganda e o uso de todos os lotes do saneante Persódio Bella Donna, da empresa Royal Marck Ltda. (CNPJ 01.487.054/0001-96), além de determinar o recolhimento do produto.&lt;/p&gt;
-&lt;p&gt;o alvejante, um percarbonato de sódio usado para tirar manchas de roupas e tecidos em geral, vinha sendo fabricado e comercializado sem registro junto aos órgãos competentes, o que impede que as autoridades atestem a eficácia e a segurança de uso.&lt;/p&gt;
-&lt;p&gt;, a Anvisa determina a suspensão da fabricação, distribuição, comercialização, propaganda e uso dos esmaltes Ki-Beleza, fabricados pela Bonatto Indústria e Comércio de Cosméticos Ltda. (CNPJ 05.644.090/0001-77).&lt;/p&gt;
-&lt;p&gt;Todos os lotes de esmaltes Ki-Beleza deverão ser recolhidos. A medida, segundo a Anvisa, deve-se ao fato de os esmaltes estarem sendo colocados à venda indevidamente, com indicações de servir a fins terapêuticos (“antimicótico” e “tratamentos”), bem como com informações relativas ao processo de regularização de outro produto.&lt;/p&gt;
-&lt;p&gt;, a agência proíbe a fabricação, a distribuição, a comercialização, a propaganda e o uso do&lt;/p&gt;
-&lt;p&gt;para cabelos Glow Day Nuance, fabricado pela Século Indústria de Cosméticos Ltda. (CNPJ 36.718.809/0001-09), ordenando também o recolhimento de todos os lotes.&lt;/p&gt;
-&lt;p&gt;Entre as irregularidades apontadas estão o uso de substância conservante não permitida para produtos sem enxágue (em desacordo com a RDC 528/2021), a menção à biotina no rótulo sem inclusão na formulação regularizada e a extensão do prazo de validade acima dos dois anos aprovados na regulamentação.&lt;/p&gt;
-&lt;p&gt;Exagerou na ceia? Nutricionista dá dicas para ajudar na digestão&lt;/p&gt;
-&lt;p&gt;Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>© Valter Campanato/Agência Brasil
-A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alve...</excerpt:encoded>
-      <wp:post_id>1009</wp:post_id>
-      <wp:post_date>2026-12-24 15:32:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-24 15:32:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-24 15:32:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-24 15:32:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_</wp:meta_value>
       </wp:postmeta>
     </item>
   </channel>
