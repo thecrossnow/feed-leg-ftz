@@ -4,7 +4,7 @@
     <title>Agência Brasil - Últimas Notícias</title>
     <link>https://agenciabrasil.ebc.com.br</link>
     <description>Notícias oficiais da Agência Brasil importadas automaticamente</description>
-    <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
     <language>pt-BR</language>
     <wp:wxr_version>1.2</wp:wxr_version>
     <wp:base_site_url>https://agenciabrasil.ebc.com.br</wp:base_site_url>
@@ -22,11 +22,101 @@
       <wp:cat_name>Notícias</wp:cat_name>
     </wp:category>
     <item>
+      <title>Cidade de São Paulo tem dia mais quente do ano, com 37,2°C</title>
+      <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc</link>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc#1000</guid>
+      <description>Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/ow8C9h-lMMhrcunMZqwoLOvAkZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=TLTIWz4u&quot; alt=&quot;Cidade de São Paulo tem dia mais quente do ano, com 37,2°C&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da capital paulista, às 15h.&lt;/p&gt;
+&lt;p&gt;Apesar da temperatura elevada, a máxima histórica ainda são os 37,8°C registrados em 2014.&lt;/p&gt;
+&lt;p&gt;A cidade de São Paulo vem quebrando recordes de calor nesta semana.&lt;/p&gt;
+&lt;p&gt;Na última quinta (25), os termômetros marcaram 36,6°C, que foi a maior temperatura para um dia de Natal em 83 anos, desde 1943.&lt;/p&gt;
+&lt;p&gt;Segundo a Defesa Civil de São Paulo, a onda de calor vai persistir em todo o estado até a próxima quinta-feira (31), mantendo temperaturas elevadas em praticamente todas as regiões.&lt;/p&gt;
+&lt;p&gt;As máximas devem chegar a pelo menos 35°C, com possibilidade de atingir 42°C em pontos isolados das regiões oeste e noroeste.&lt;/p&gt;
+&lt;p&gt;Ainda de acordo com a Defesa Civil, a passagem de uma frente fria no domingo (27) e segunda-feira (28) cria condições para tempestades com raios, granizo e rajadas de vento que podem chegar a 75 quilômetros por hora (km/h).&lt;/p&gt;
+&lt;p&gt;Kits da São Silvestre começam a ser entregues neste sábado&lt;/p&gt;
+&lt;p&gt;Tratamento do diabetes avança com novas tecnologias e apoio do SUS&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional...</excerpt:encoded>
+      <wp:post_id>1000</wp:post_id>
+      <wp:post_date>2026-12-26 17:08:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-26 17:08:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-26 17:08:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-26 17:08:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/ow8C9h-lMMhrcunMZqwoLOvAkZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=TLTIWz4u</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Polícia do Rio apura morte de jovem na Cidade de Deus</title>
+      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus</link>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
+      <dc:creator>Agência Brasil</dc:creator>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus#1001</guid>
+      <description>© Fernando Frazão/Agência Brasil
+A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido ...</description>
+      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT&quot; alt=&quot;Polícia do Rio apura morte de jovem na Cidade de Deus&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;© Fernando Frazão/Agência Brasil&lt;/p&gt;
+&lt;p&gt;A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio.&lt;/p&gt;
+&lt;p&gt;De acordo com a Secretaria de Estado da Polícia Civil (Sepol), as investigações estão sob responsabilidade da Delegacia de Homicídios da Capital (DHC). Segundo o órgão, a denúncia da família de que a bala que feriu o jovem teria saído da arma de um policial militar está sendo investigada.&lt;/p&gt;
+&lt;p&gt;“A arma de um policial militar envolvido foi recolhida e será submetida à perícia. Testemunhas são ouvidas e outras diligências estão em andamento para esclarecer os fatos.”&lt;/p&gt;
+&lt;p&gt;Em vídeos postados nas redes sociais, moradores e parentes mostram a revolta com a morte do jovem. Em áudio, uma mulher afirma que Daniel estava com amigos soltando bombinhas quando foi atingido.&lt;/p&gt;
+&lt;p&gt;“Ele estava soltando bombinha do lado do DPO [Destacamento de Policiamento Ostensivo da Polícia Militar]. Ele e mais umas crianças. Aí o policial atirou e o tiro pegou no tórax. O menino já caiu morto.”&lt;/p&gt;
+&lt;p&gt;A família quer que as imagens das câmeras ao redor do DPOsejam analisadas nas investigações.&lt;/p&gt;
+&lt;p&gt;“Tem três câmeras aqui,todasfuncionando. Dá para ver pelo infravermelho. Lá de cima soltaram um tiro e mataram o moleque. Aí eu pergunto para vocês. Como é que a favela não se revolta desse jeito?”, afirmou o parente indignado com a morte de Daniel.&lt;/p&gt;
+&lt;p&gt;Moradores da Cidade de Deus e familiares do adolescente protestaram pela morte do adolescentena madrugada deste sábado (26), em frente à Unidade de Polícia Pacificadora (UPP), da Cidade de Deus.&lt;/p&gt;
+&lt;p&gt;Os manifestantes atravessaram um ônibus na Estrada Miguel Salazar Mendes de Moraes, uma das principais vias da localidade, e atearam fogo em lixeiras.&lt;/p&gt;
+&lt;p&gt;Daniel foi levado para uma Unidade de Pronto Atendimento (UPA) da região, mas chegou sem vida.&lt;/p&gt;
+&lt;p&gt;“A coordenação da UPA Cidade de Deus informa que a vítima chegou à unidade na madrugada deste sábado (26) já sem vida. A equipe médica realizou manobras de reanimação, mas, infelizmente, não foi possível reverter o quadro”, informou em nota, acrescentando que o corpo foi encaminhado ao Instituto Médico Legal (IML).&lt;/p&gt;
+&lt;p&gt;Também em nota, a assessoria de imprensa da Secretaria de Estado de Polícia Militar (SEPM)informou que, conforme o comando do 18º BPM (Jacarepaguá), um adolescente foi atingido por disparo de arma de fogo na Cidade de Deus, na madrugada deste sábado (26). “Ele foi socorrido e encaminhado a uma Unidade de Pronto Atendimentoda região, mas não resistiu aos ferimentos”.&lt;/p&gt;
+&lt;p&gt;A nota destacaque a Corregedoria-Geral da Corporaçãotambém apura as circunstâncias do ocorrido. “Foi acionada e atua para esclarecer os fatos. A secretariacolabora integralmente com as investigações conduzidas pela Polícia Civil”, completou.&lt;/p&gt;
+&lt;p&gt;A SEPM acrescentouque durante a manifestação de parentes e moradores após o jovem ser atingido, equipes de Rondas Especiais e Controle de Multidão (Recom) e do 18º BPM atuaram no local, e a situação foi controlada. “O policiamento permanece reforçado na região.”&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
+      <excerpt:encoded>© Fernando Frazão/Agência Brasil
+A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido ...</excerpt:encoded>
+      <wp:post_id>1001</wp:post_id>
+      <wp:post_date>2026-12-26 17:00:00</wp:post_date>
+      <wp:post_date_gmt>2026-12-26 17:00:00</wp:post_date_gmt>
+      <wp:post_modified>2026-12-26 17:00:00</wp:post_modified>
+      <wp:post_modified_gmt>2026-12-26 17:00:00</wp:post_modified_gmt>
+      <wp:comment_status>closed</wp:comment_status>
+      <wp:ping_status>closed</wp:ping_status>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <wp:post_password/>
+      <wp:is_sticky>0</wp:is_sticky>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_parent>0</wp:post_parent>
+      <category domain="category" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="brasil">Brasil</category>
+      <category domain="post_tag" nicename="notícias">Notícias</category>
+      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
+      <category domain="post_tag" nicename="ebc">EBC</category>
+      <wp:postmeta>
+        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+        <wp:meta_value>https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT</wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
       <title>Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes</title>
       <link>https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes#1000</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes#1002</guid>
       <description>© Cesar Greco/Palmeiras/Direitos Reservados
 Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, ...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ&quot; alt=&quot;Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
@@ -47,7 +137,7 @@ Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez
 &lt;p&gt;Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>© Cesar Greco/Palmeiras/Direitos Reservados
 Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, ...</excerpt:encoded>
-      <wp:post_id>1000</wp:post_id>
+      <wp:post_id>1002</wp:post_id>
       <wp:post_date>2026-12-26 16:04:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 16:04:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 16:04:00</wp:post_modified>
@@ -73,9 +163,9 @@ Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez
     <item>
       <title>Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR</title>
       <link>https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr#1001</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr#1003</guid>
       <description>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 ...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE&quot; alt=&quot;Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master.&lt;/p&gt;
@@ -94,7 +184,7 @@ Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez
 &lt;p&gt;Polícia do Rio apura morte de jovem na Cidade de Deus&lt;/p&gt;
 &lt;p&gt;Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 ...</excerpt:encoded>
-      <wp:post_id>1001</wp:post_id>
+      <wp:post_id>1003</wp:post_id>
       <wp:post_date>2026-12-26 15:24:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 15:24:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 15:24:00</wp:post_modified>
@@ -120,9 +210,9 @@ Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez
     <item>
       <title>Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres</title>
       <link>https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres#1002</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres#1004</guid>
       <description>© Fabio Rodrigues-Pozzebom e Wilson Dias/Agência Brasil
 O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante
 nas redes sociais,...</description>
@@ -145,7 +235,7 @@ nas redes sociais,...</description>
       <excerpt:encoded>© Fabio Rodrigues-Pozzebom e Wilson Dias/Agência Brasil
 O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante
 nas redes sociais,...</excerpt:encoded>
-      <wp:post_id>1002</wp:post_id>
+      <wp:post_id>1004</wp:post_id>
       <wp:post_date>2026-12-26 14:51:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 14:51:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 14:51:00</wp:post_modified>
@@ -171,9 +261,9 @@ nas redes sociais,...</excerpt:encoded>
     <item>
       <title>Programação leva público ao Museu da Imagem e do Som no Rio</title>
       <link>https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio#1003</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio#1005</guid>
       <description>O Museu da Imagem e do Som do Rio (MIS) continuaaté 31 de janeirocom a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador,es...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/0D-ziEp8ToRXGJc7k00Salkqvdc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/0g0a9306.jpg?itok=avGWONlO&quot; alt=&quot;Programação leva público ao Museu da Imagem e do Som no Rio&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;O Museu da Imagem e do Som do Rio (MIS) continuaaté 31 de janeirocom a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador,escritor e compositorLuiz Antônio Simas apresenta a aula aberta&lt;/p&gt;
@@ -192,7 +282,7 @@ nas redes sociais,...</excerpt:encoded>
 &lt;p&gt;“A iniciativa fortalece a presença feminina na cadeia produtiva do samba carioca e leva às ruas a potência de suas vozes e criações”.&lt;/p&gt;
 &lt;p&gt;Em agenda antecipada, o clima decarnaval chega no dia 30 de janeiro, às 17h, com o ensaio geral do Bloco Quizomba, que foi criado no Rio de Janeiro, em 2001, a partir de uma oficina de percussão. Depois disso, foi para as ruas com a intenção de celebrar a diversidade da música brasileira.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>O Museu da Imagem e do Som do Rio (MIS) continuaaté 31 de janeirocom a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador,es...</excerpt:encoded>
-      <wp:post_id>1003</wp:post_id>
+      <wp:post_id>1005</wp:post_id>
       <wp:post_date>2026-12-26 14:37:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 14:37:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 14:37:00</wp:post_modified>
@@ -218,9 +308,9 @@ nas redes sociais,...</excerpt:encoded>
     <item>
       <title>Lula lamenta incêndio em lar de idosos de SC e promete fiscalização</title>
       <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao#1004</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao#1006</guid>
       <description>O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o
 trágico incêndio em um lar de idosos
 no município de Porto Belo (SC), ...</description>
@@ -243,7 +333,7 @@ no município de Porto Belo (SC), ...</description>
       <excerpt:encoded>O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o
 trágico incêndio em um lar de idosos
 no município de Porto Belo (SC), ...</excerpt:encoded>
-      <wp:post_id>1004</wp:post_id>
+      <wp:post_id>1006</wp:post_id>
       <wp:post_date>2026-12-26 12:44:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 12:44:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 12:44:00</wp:post_modified>
@@ -269,9 +359,9 @@ no município de Porto Belo (SC), ...</excerpt:encoded>
     <item>
       <title>Mobilidade urbana équestão de desigualdade social, diz especialista</title>
       <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista#1005</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista#1007</guid>
       <description>A mobilidade urbana équestão de desigualdade social. A conclusão édadiretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITD...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/k38oq_fs1AOHYd63cvfyKcSiSt0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/23/0g0a2583.jpg?itok=fj3MKHbq&quot; alt=&quot;Mobilidade urbana équestão de desigualdade social, diz especialista&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;A mobilidade urbana équestão de desigualdade social. A conclusão édadiretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke.&lt;/p&gt;
@@ -290,7 +380,7 @@ no município de Porto Belo (SC), ...</excerpt:encoded>
 &lt;p&gt;O planejamento inclui a implantação de rotas escolares seguras e a integração entre diferentes meios de transporte, como trens, ônibus, bicicletas, fretados e deslocamentos a pé. Um dos desafios históricos identificados na região são as barreiras físicas que dividem o território entre São Paulo e Osasco, com dificuldades de integração entre os meios de transporte.&lt;/p&gt;
 &lt;p&gt;A região enfrenta ainda a vulnerabilidade a alagamentos. Diante disso, no eixo ambiental do projeto, estão a recuperação da bacia do Córrego Continental, a criação de corredores verdes e parques lineares e soluções de drenagem para reduzir os impactos dos alagamentos. A proposta inclui também a criação de hortas comunitárias e pomares urbanos, apoio a cooperativas de reciclagem e iniciativas para reduzir o descarte irregular de resíduos.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>A mobilidade urbana équestão de desigualdade social. A conclusão édadiretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITD...</excerpt:encoded>
-      <wp:post_id>1005</wp:post_id>
+      <wp:post_id>1007</wp:post_id>
       <wp:post_date>2026-12-26 12:38:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 12:38:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 12:38:00</wp:post_modified>
@@ -316,9 +406,9 @@ no município de Porto Belo (SC), ...</excerpt:encoded>
     <item>
       <title>Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5</title>
       <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5#1006</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5#1008</guid>
       <description>© Fernando Frazão/Agência Brasil
 Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Oper...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC&quot; alt=&quot;Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
@@ -339,7 +429,7 @@ Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor
 &lt;p&gt;começam com o Encontro de Natal.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>© Fernando Frazão/Agência Brasil
 Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Oper...</excerpt:encoded>
-      <wp:post_id>1006</wp:post_id>
+      <wp:post_id>1008</wp:post_id>
       <wp:post_date>2026-12-26 11:55:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 11:55:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 11:55:00</wp:post_modified>
@@ -365,9 +455,9 @@ Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor
     <item>
       <title>Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura</title>
       <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:52:35 +0000</pubDate>
       <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura#1007</guid>
+      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura#1009</guid>
       <description>© Prefeitura de Porto Belo/Reprodução
 A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), qu...</description>
       <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/SRFMiBSIP1Pcmrjl25p7wUVp8M4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/coletiva.jpg?itok=08lgAFaL&quot; alt=&quot;Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
@@ -388,7 +478,7 @@ A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de
 &lt;p&gt;Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
       <excerpt:encoded>© Prefeitura de Porto Belo/Reprodução
 A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), qu...</excerpt:encoded>
-      <wp:post_id>1007</wp:post_id>
+      <wp:post_id>1009</wp:post_id>
       <wp:post_date>2026-12-26 11:31:00</wp:post_date>
       <wp:post_date_gmt>2026-12-26 11:31:00</wp:post_date_gmt>
       <wp:post_modified>2026-12-26 11:31:00</wp:post_modified>
@@ -409,100 +499,6 @@ A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de
       <wp:postmeta>
         <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
         <wp:meta_value>https://imagens.ebc.com.br/SRFMiBSIP1Pcmrjl25p7wUVp8M4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/coletiva.jpg?itok=08lgAFaL</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Vizinho de casa de repouso salvou cinco idosos em Porto Belo</title>
-      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo#1008</guid>
-      <description>Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batal...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py&quot; alt=&quot;Vizinho de casa de repouso salvou cinco idosos em Porto Belo&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26).&lt;/p&gt;
-&lt;p&gt;No local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25).&lt;/p&gt;
-&lt;p&gt;De acordo com a imprensa local, onome desse vizinho seria Paulo Tadeu Feldhaus. Segundo o coronel, ele entrou “algumas vezes” e acabou sendo um dos sete feridos que precisaram de hospitalização.&lt;/p&gt;
-&lt;p&gt;&quot;Cerca de cinco vítimas foram resgatadas por esse vizinho e alguns outros populares que estavam no local&quot;, diz.&lt;/p&gt;
-&lt;p&gt;Segundo o corpo de bombeiros, o vizinho foi encaminhado ao Hospital Ruth Cardoso e passa bem.&lt;/p&gt;
-&lt;p&gt;Na coletiva, o prefeito Joel Lucinda lamentou as mortes e destacou a mobilização imediata da rede municipal de apoio.&lt;/p&gt;
-&lt;p&gt;&quot;É uma fatalidade triste para o município de Porto Belo. É uma tristeza para mim como cidadão e como prefeito da cidade. No primeiro momento que eu fiquei sabendo, já acionei toda a equipe do município&quot;, afirmou.&lt;/p&gt;
-&lt;p&gt;De acordo com o tenente-coronel Martins, o chamado de emergência ocorreu às 19h22 de sexta-feira (25), e as primeiras viaturas chegaram ao local cerca de dez minutos depois.&lt;/p&gt;
-&lt;p&gt;No entanto, o fogo já havia tomado toda a estrutura de 240 metros quadrados. Embora a casa fosse de alvenaria, o forro de PVC, a estrutura de madeira do telhado e a presença de cilindros de oxigenoterapia teriam acelerado a propagação das chamas.&lt;/p&gt;
-&lt;p&gt;&quot;Por se tratar dessa estrutura de acolhimento, de cuidado com os idosos, havia também aqueles cilindros de oxigenoterapia. Então o oxigênio, como combustível, acaba acelerando também&quot;, explicou o comandante.&lt;/p&gt;
-&lt;p&gt;Ao todo, 24 pessoas estavam na casa de repouso no momento do incêndio, todas com algum grau de limitação de mobilidade. Das dez vítimas resgatadas com vida (além do vizinho), três foram encaminhadas diretamente aos familiares no local e sete precisaram de atendimento na Unidade de Pronto Atendimento da cidade.&lt;/p&gt;
-&lt;p&gt;Até a manhã deste sábado, apenas uma paciente seguia na unidade aguardando transporte da Assistência Social para um município vizinho.&lt;/p&gt;
-&lt;p&gt;Kits da São Silvestre começam a ser entregues neste sábado&lt;/p&gt;
-&lt;p&gt;Tratamento do diabetes avança com novas tecnologias e apoio do SUS&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo tem dia mais quente do ano, com 37,2°C&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batal...</excerpt:encoded>
-      <wp:post_id>1008</wp:post_id>
-      <wp:post_date>2026-12-26 11:24:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-26 11:24:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-26 11:24:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-26 11:24:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py</wp:meta_value>
-      </wp:postmeta>
-    </item>
-    <item>
-      <title>Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)</title>
-      <link>https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc</link>
-      <pubDate>Sun, 27 Dec 2026 03:44:27 +0000</pubDate>
-      <dc:creator>Agência Brasil</dc:creator>
-      <guid isPermaLink="false">https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc#1009</guid>
-      <description>Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catar...</description>
-      <content:encoded>&lt;p&gt;&lt;img src=&quot;https://imagens.ebc.com.br/iQJrrJD740RlC9ha4IBDSEJlzeQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendiosc.jpg?itok=hyXu-aFK&quot; alt=&quot;Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)&quot; class=&quot;aligncenter size-full&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região.&lt;/p&gt;
-&lt;p&gt;A remoção do último corpo ocorreu por volta das 2h30 da manhã deste sábado (26), com o auxílio do Corpo de Bombeiros e da Polícia Científica.&lt;/p&gt;
-&lt;p&gt;Segundo o comandante do 13º Batalhão de Bombeiros Militar de Santa Catarina, tenente-coronel Silva Martins, em entrevista à imprensa nesta manhã, a maioria das vítimas é de idosos moradores do local.&lt;/p&gt;
-&lt;p&gt;Entre os feridos estão uma funcionária, que recebeu atendimento sem gravidade e retornou ao local para auxiliar nos primeiros depoimentos,e um vizinho. O morador, que entrou no imóvel antes da chegada das equipes para ajudar no resgate, sofreu queimaduras e precisou ser transferido da UPA de Porto Belo para o Hospital Marieta, em Itajaí.&lt;/p&gt;
-&lt;p&gt;De acordo com o comandante, o fogo se alastrou de forma extremamente rápida e intensa devido à alta carga de incêndio do imóvel. Embora a estrutura fosse de alvenaria, o telhado era de madeira e o forro de PVC, além de haver cilindros de oxigênio no local, utilizados para terapia hospitalar dos idosos.&lt;/p&gt;
-&lt;p&gt;Segundo o oficial, a primeira viatura chegou ao local cerca de 10 minutos após o acionamento, na noite de sexta (25). Ele disseque é cedo para apontar a causa da tragédia.&lt;/p&gt;
-&lt;p&gt;O prazo legal para a conclusão da perícia é de 30 dias. O comandante informou que o trabalho de regaste foi iniciado durante a madrugada e retomado às 5h da manhã em uma força-tarefa conjunta entre o Corpo de Bombeiros, responsável pela perícia de incêndio,e a Polícia Científica, responsável pela perícia de local e identificação dos corpos.&lt;/p&gt;
-&lt;p&gt;Kits da São Silvestre começam a ser entregues neste sábado&lt;/p&gt;
-&lt;p&gt;Tratamento do diabetes avança com novas tecnologias e apoio do SUS&lt;/p&gt;
-&lt;p&gt;Cidade de São Paulo tem dia mais quente do ano, com 37,2°C&lt;/p&gt;
-&lt;p&gt;Polícia do Rio apura morte de jovem na Cidade de Deus&lt;/p&gt;
-&lt;p&gt;Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes&lt;/p&gt;
-&lt;p&gt;Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR&lt;/p&gt;
-&lt;p&gt;Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres&lt;/p&gt;
-&lt;p&gt;Programação leva público ao Museu da Imagem e do Som no Rio&lt;/p&gt;&lt;p&gt;&lt;em&gt;Fonte: &lt;a href=&quot;https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc&quot; rel=&quot;nofollow&quot;&gt;Agência Brasil - EBC&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-      <excerpt:encoded>Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catar...</excerpt:encoded>
-      <wp:post_id>1009</wp:post_id>
-      <wp:post_date>2026-12-26 10:25:00</wp:post_date>
-      <wp:post_date_gmt>2026-12-26 10:25:00</wp:post_date_gmt>
-      <wp:post_modified>2026-12-26 10:25:00</wp:post_modified>
-      <wp:post_modified_gmt>2026-12-26 10:25:00</wp:post_modified_gmt>
-      <wp:comment_status>closed</wp:comment_status>
-      <wp:ping_status>closed</wp:ping_status>
-      <wp:status>publish</wp:status>
-      <wp:post_type>post</wp:post_type>
-      <wp:post_password/>
-      <wp:is_sticky>0</wp:is_sticky>
-      <wp:menu_order>0</wp:menu_order>
-      <wp:post_parent>0</wp:post_parent>
-      <category domain="category" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="brasil">Brasil</category>
-      <category domain="post_tag" nicename="notícias">Notícias</category>
-      <category domain="post_tag" nicename="agência-brasil">Agência Brasil</category>
-      <category domain="post_tag" nicename="ebc">EBC</category>
-      <wp:postmeta>
-        <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
-        <wp:meta_value>https://imagens.ebc.com.br/iQJrrJD740RlC9ha4IBDSEJlzeQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendiosc.jpg?itok=hyXu-aFK</wp:meta_value>
       </wp:postmeta>
     </item>
   </channel>
